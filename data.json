@@ -3318,7 +3318,7 @@
         "yt": "2026-11-27"
       },
       "plataformasStatus": {
-        "ig": "programada",
+        "ig": "publicada",
         "tt": "pronto",
         "yt": "pronto"
       },
@@ -3445,7 +3445,7 @@
       ],
       "scenes": [],
       "data": "2026-11-27",
-      "status": "programada",
+      "status": "publicada",
       "plataformas": [
         "ig"
       ],
@@ -6847,5 +6847,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-11-27T01:28:26.119Z"
+  "_updatedAt": "2026-11-28T15:13:29.954Z"
 }
