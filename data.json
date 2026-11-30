@@ -3862,6 +3862,46 @@
       "parceiroId": null,
       "dificuldade": "3",
       "eventoId": null
+    },
+    {
+      "id": 125,
+      "titulo": "[reels] Aprendendo na prática: O que é Front-end ?",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-11-30",
+      "status": "pronto",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": {
+        "ig": "2026-11-30",
+        "tt": "2026-11-30",
+        "yt": "2026-11-30"
+      },
+      "plataformasStatus": {
+        "ig": "programada",
+        "tt": "pronto",
+        "yt": "pronto"
+      },
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [
+        "slot8"
+      ],
+      "parceiroId": null,
+      "dificuldade": "4",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -6847,5 +6887,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-11-30T17:15:24.461Z"
+  "_updatedAt": "2026-11-30T17:16:22.827Z"
 }
