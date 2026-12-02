@@ -3877,21 +3877,15 @@
         }
       ],
       "data": "2026-11-30",
-      "status": "pronto",
+      "status": "publicada",
       "plataformas": [
-        "ig",
-        "tt",
-        "yt"
+        "ig"
       ],
       "plataformasDatas": {
-        "ig": "2026-11-30",
-        "tt": "2026-12-02",
-        "yt": "2026-12-02"
+        "ig": "2026-11-30"
       },
       "plataformasStatus": {
-        "ig": "publicada",
-        "tt": "pronto",
-        "yt": "pronto"
+        "ig": "publicada"
       },
       "formato": "Reels",
       "inspiracoes": [],
@@ -7346,5 +7340,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:49:20.469Z"
+  "_updatedAt": "2026-12-02T23:32:05.216Z"
 }
