@@ -4052,45 +4052,6 @@
       "requiredTags": [
         "slot4"
       ]
-    },
-    {
-      "id": 131,
-      "titulo": "Vocabulário da programação (tech)",
-      "desc": "",
-      "carouselLegenda": "",
-      "slides": [
-        {
-          "titulo": "",
-          "texto": "",
-          "feito": false
-        },
-        {
-          "titulo": "",
-          "texto": "",
-          "feito": false
-        },
-        {
-          "titulo": "",
-          "texto": "",
-          "feito": false
-        }
-      ],
-      "scenes": [],
-      "data": "2026-12-02",
-      "status": "ideia",
-      "plataformas": [
-        "ig"
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "formato": "Carousel",
-      "inspiracoes": [],
-      "requiredTags": [
-        "slot9"
-      ],
-      "parceiroId": null,
-      "dificuldade": "",
-      "eventoId": null
     }
   ],
   "partners": [
@@ -7416,5 +7377,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:41:16.354Z"
+  "_updatedAt": "2026-12-02T16:44:13.669Z"
 }
