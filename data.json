@@ -3956,7 +3956,8 @@
       "formato": "Reels",
       "inspiracoes": [],
       "requiredTags": [
-        "slot8"
+        "slot8",
+        "slot9"
       ],
       "parceiroId": null,
       "dificuldade": "4",
@@ -4051,6 +4052,45 @@
       "requiredTags": [
         "slot4"
       ]
+    },
+    {
+      "id": 131,
+      "titulo": "Vocabulário da programação (tech)",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "data": "2026-12-02",
+      "status": "ideia",
+      "plataformas": [
+        "ig"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Carousel",
+      "inspiracoes": [],
+      "requiredTags": [
+        "slot9"
+      ],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -5623,7 +5663,7 @@
       },
       {
         "key": "slot9",
-        "title": "Vocabulário da programação",
+        "title": "Vocabulário da programação (tech)",
         "formato": "Carousel",
         "tag": "post",
         "fixed": true
@@ -5724,7 +5764,7 @@
     },
     {
       "key": "slot9",
-      "title": "Vocabulário da programação",
+      "title": "Vocabulário da programação (tech)",
       "formato": "Carousel",
       "tag": "post",
       "fixed": true
@@ -5794,6 +5834,110 @@
     "effectiveFrom": "2027-01"
   },
   "requiredPostsHistory": [
+    {
+      "date": "2026-12-02T16:40:24.019Z",
+      "monthKey": "2026-12",
+      "items": [
+        {
+          "key": "slot1",
+          "title": "Dump do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot2",
+          "title": "Um problema = uma solução",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot3",
+          "title": "Programa de estágio",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot4",
+          "title": "Trends",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot5",
+          "title": "3 projetos para iniciantes",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot7",
+          "title": "Vídeos grátis que eu pagaria caro para ver",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot8",
+          "title": "Conteúdo para te deixar inteligente",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot9",
+          "title": "Vocabulário da programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot11",
+          "title": "Calendário de eventos do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot12",
+          "title": "Verdades duras sobre programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot13",
+          "title": "Minha rotina como engenheira de software",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot14",
+          "title": "Achadinhos de setup",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot15",
+          "title": "Coisas legais que aprendi ou fiz no último mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "custommvzfmp7wggt8",
+          "title": "Divulgações",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        }
+      ]
+    },
     {
       "date": "2026-12-02T16:33:47.054Z",
       "monthKey": "2026-12",
@@ -7272,5 +7416,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:35:24.835Z"
+  "_updatedAt": "2026-12-02T16:41:16.354Z"
 }
