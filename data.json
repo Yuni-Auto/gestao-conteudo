@@ -4458,10 +4458,10 @@
       "Dez 26": {
         "seguidores": 8614,
         "views": 41932,
-        "alcance": 0,
-        "eng": 0,
+        "alcance": 17212,
+        "eng": 3749,
         "conteudo": 13,
-        "clicks": 0
+        "clicks": 8
       }
     },
     "tt": {
@@ -6895,5 +6895,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-01T10:27:11.964Z"
+  "_updatedAt": "2026-12-02T11:26:49.400Z"
 }
