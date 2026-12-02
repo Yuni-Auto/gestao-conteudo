@@ -704,8 +704,8 @@
     },
     {
       "id": 31,
-      "titulo": "[reels] Quando gastei para ter um setup nomadi",
-      "desc": " Não precisei de nada disso pra começar. Isso veio depois, com o trabalho.\n\nItens: \n\n* Notebook: da empresa**\n* Fone de ouvido (Headset Gamer Redragon Zeus X, H510-RGB): R$200 \n* Monitor Portátil Arzopa A1 Gamut 15.6 Fhd 1080p 60hz): R$ 523,87\n* Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico: R$ 300",
+      "titulo": "[reels] Meu setup de trabalho nômade custou menos de R$ 1.100",
+      "desc": " Todo mundo acha que pra trabalhar remoto com TI precisa de setup de 10 mil. O meu custou isso aqui:\n\nItens: \n\n* Notebook: da empresa\n* Fone de ouvido (Headset Gamer Redragon Zeus X, H510-RGB): R$200 \n* Monitor Portátil (Arzopa A1 Gamut 15.6 Fhd 1080p 60hz): R$ 523,87\n* Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico: R$ 300\n\nTotal: R$ 1.023,87.\n\nNão precisei de nada disso pra começar. Isso veio depois, com o trabalho.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
@@ -761,8 +761,8 @@
     {
       "id": 35,
       "titulo": "[carrousel] Achadinhos para meu novo setup no meu apto novo",
-      "desc": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisei de nada disso pra começar. Isso veio depois, com o trabalho.",
-      "carouselLegenda": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisei de nada disso pra começar. Isso veio depois, com o trabalho.",
+      "desc": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisa de nada disso pra começar. Isso vem depois, com o trabalho.",
+      "carouselLegenda": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisa de nada disso pra começar. Isso vem depois, com o trabalho.",
       "slides": [
         {
           "titulo": "Mousepad da Logi (30 x 70 cm)",
@@ -6912,5 +6912,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T13:40:09.618Z"
+  "_updatedAt": "2026-12-02T13:48:20.535Z"
 }
