@@ -2153,7 +2153,7 @@
       "formato": "Carousel",
       "inspiracoes": [],
       "requiredTags": [
-        "slot6"
+        "slot13"
       ],
       "parceiroId": null,
       "dificuldade": ""
@@ -2184,7 +2184,7 @@
       "formato": "Reels",
       "inspiracoes": [],
       "requiredTags": [
-        "slot6"
+        "slot13"
       ],
       "parceiroId": null,
       "dificuldade": ""
@@ -5608,13 +5608,6 @@
       "fixed": true
     },
     {
-      "key": "slot6",
-      "title": "Um dia comigo no home office",
-      "formato": "Reels",
-      "tag": "reel",
-      "fixed": true
-    },
-    {
       "key": "slot7",
       "title": "Vídeos grátis que eu pagaria caro para ver",
       "formato": "Carousel",
@@ -5651,7 +5644,7 @@
     },
     {
       "key": "slot13",
-      "title": "Minha rotina sendo engenheira de software",
+      "title": "Um dia comigo: minha rotina como engenheira de software",
       "formato": "Reels",
       "tag": "reel",
       "fixed": true
@@ -7068,5 +7061,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:26:26.754Z"
+  "_updatedAt": "2026-12-02T16:30:17.505Z"
 }
