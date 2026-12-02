@@ -4555,6 +4555,15 @@
         "conteudo": 3,
         "clicks": 0,
         "followers": 981
+      },
+      "Dez 26": {
+        "seguidores": 20,
+        "views": 1300,
+        "alcance": 105,
+        "eng": 10,
+        "conteudo": 3,
+        "clicks": 0,
+        "followers": 1017
       }
     },
     "li": {
@@ -6895,5 +6904,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T11:26:49.400Z"
+  "_updatedAt": "2026-12-02T11:30:52.067Z"
 }
