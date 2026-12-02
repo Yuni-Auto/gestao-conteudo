@@ -4731,6 +4731,14 @@
         "eng": 203,
         "conteudo": 1,
         "clicks": 0
+      },
+      "Dez 26": {
+        "seguidores": 14,
+        "views": 2900,
+        "alcance": 5,
+        "eng": 24,
+        "conteudo": 3,
+        "clicks": 0
       }
     }
   },
@@ -7003,5 +7011,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T14:29:07.008Z"
+  "_updatedAt": "2026-12-02T14:33:12.608Z"
 }
