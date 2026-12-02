@@ -532,6 +532,42 @@
   .akpi-delta.down { color: #e8445a; }
   .akpi-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 3px; border-radius: 0 0 var(--radius) var(--radius); }
 
+  /* ── Retrospectiva do ano (Analytics) ── */
+  .retro-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 18px; }
+  .retro-row { display: flex; gap: 28px; flex-wrap: wrap; align-items: flex-end; }
+  .retro-row-title { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--text-3); margin-bottom: 8px; }
+  .retro-nets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  @media (min-width: 900px) { .retro-nets { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .retro-net { padding: 12px; border: 1px solid var(--border); border-radius: 10px; min-width: 0; }
+  .retro-net-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .retro-net-name { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-2); }
+  .retro-net-delta { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: var(--bg); color: var(--text-3); white-space: nowrap; }
+  .retro-net-delta.up { background: rgba(47, 158, 110, .12); color: #2f9e6e; }
+  .retro-net-value { font-size: 22px; font-weight: 650; color: var(--text); line-height: 1.1; }
+  .retro-net-since { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+  .retro-goal-txt { font-size: 11.5px; font-weight: 600; color: #5b50c8; margin-top: 6px; }
+  .retro-goal-txt.done { color: #2f9e6e; }
+  .retro-wins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  @media (min-width: 900px) { .retro-wins { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .retro-win { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 1px solid var(--border); border-radius: 10px; min-width: 0; }
+  .retro-win-icon { flex-shrink: 0; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 16px; background: rgba(91, 80, 200, .1); }
+  .retro-win-main { min-width: 0; }
+  .retro-win-top { display: flex; align-items: baseline; gap: 6px; }
+  .retro-win-value { font-size: 20px; font-weight: 650; color: var(--text); line-height: 1.1; }
+  .retro-win-label { font-size: 12px; color: var(--text-2); }
+  .retro-win-detail { font-size: 11.5px; color: var(--text-3); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .retro-highlight { font-size: 12.5px; color: var(--text-2); padding-top: 12px; border-top: 1px solid var(--border); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #an-retro { overflow: visible; position: relative; z-index: 5; }
+  .retro-info { position: relative; display: inline-flex; align-self: center; }
+  .retro-info-btn { width: 15px; height: 15px; border-radius: 50%; border: 1px solid var(--text-3); color: var(--text-3); font-size: 10px; font-weight: 700; font-style: italic; font-family: Georgia, serif; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: help; background: none; padding: 0; }
+  .retro-info-btn:hover, .retro-info-btn:focus { border-color: #5b50c8; color: #5b50c8; outline: none; }
+  .retro-tip { display: none; position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 8px); z-index: 20; min-width: 180px; padding: 10px 12px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,.12); font-size: 12px; color: var(--text-2); }
+  .retro-info:hover .retro-tip, .retro-info-btn:focus + .retro-tip { display: block; }
+  .retro-tip-title { font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+  .retro-tip-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 2px 0; }
+  .retro-tip-row span:first-child { display: flex; align-items: center; gap: 6px; }
+  .retro-tip-row strong { color: var(--text); }
+  .retro-empty { font-size: 12px; color: var(--text-3); }
   .analytics-row-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; }
   .analytics-row-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .analytics-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
@@ -1831,6 +1867,14 @@
       </div>
 
       <div class="analytics-body">
+        <!-- Retrospectiva do ano -->
+        <div class="analytics-card" id="an-retro">
+          <div class="analytics-card-header">
+            <div class="analytics-card-title">🎉 Retrospectiva <span id="an-retro-year"></span></div>
+          </div>
+          <div class="retro-body" id="an-retro-body"></div>
+        </div>
+
         <!-- KPI cards -->
         <div class="analytics-kpi-row" id="an-kpis"></div>
 
@@ -9594,7 +9638,120 @@ function saveAnalyticsData() {
   if (plat === analyticsPlat) renderAnalytics();
 }
 
+/* ─── Retrospectiva do ano (card em Analytics) ─────────────────────────────
+   Junta num só lugar o que foi feito no ano: posts publicados, métricas da
+   plataforma selecionada, palestras, collabs, marcas e os melhores posts. */
+function retroCleanTitle(t) {
+  return String(t || '').replace(/^\s*\[[^\]]*\]\s*/, '');
+}
+function retroPlural(n, one, many) { return `${n.toLocaleString('pt-BR')} ${n === 1 ? one : many}`; }
+function renderAnalyticsRetro() {
+  const body = document.getElementById('an-retro-body');
+  if (!body) return;
+  // A retrospectiva só aparece em dezembro (fechamento do ano)
+  const card = document.getElementById('an-retro');
+  const isDecember = new Date().getMonth() === 11;
+  if (card) card.style.display = isDecember ? '' : 'none';
+  if (!isDecember) return;
+  const retroYear = new Date().getFullYear();
+  const y = String(retroYear);
+  const inYear = (s) => !!s && String(s).slice(0, 4) === y;
+  document.getElementById('an-retro-year').textContent = y;
+
+  // Posts publicados no ano (em qualquer rede)
+  const published = (posts || []).filter(p => (p.plataformas || []).some(pl =>
+    platEffectiveStatus(p, pl) === 'publicada' && inYear(platEffectiveDate(p, pl))));
+  const byFmt = {};
+  published.forEach(p => { const f = p.formato || 'Outro'; byFmt[f] = (byFmt[f] || 0) + 1; });
+  const fmtTxt = Object.entries(byFmt).sort((a, b) => b[1] - a[1]).map(([f, n]) => `${n} ${f}`).join(' · ');
+
+  // Seguidores por rede (TikTok usa o total "followers"; nas outras, "seguidores" já é o total)
+  const viewsByMonth = {};
+  const nets = PLAT_META.map(pm => {
+    const rows = getAnalyticsYearData(pm.key, retroYear).filter(r => r.status !== 'pendente');
+    rows.forEach(r => { viewsByMonth[r.month] = (viewsByMonth[r.month] || 0) + (Number(r.views) || 0); });
+    const field = pm.key === 'tt' ? 'followers' : 'seguidores';
+    const withF = rows.filter(r => Number(r[field]) > 0);
+    if (!withF.length) return null;
+    const start = Number(withF[0][field]), end = Number(withF[withF.length - 1][field]);
+    const goal = (getAnalyticsGoalsForYear(pm.key, retroYear) || {})[field];
+    const target = goal && goal.period === 'annual' ? Number(goal.target) || 0 : 0;
+    return { key: pm.key, label: pm.label, end, delta: end - start, since: withF[0].month, single: withF.length === 1, target };
+  }).filter(Boolean);
+  const bestEntry = Object.entries(viewsByMonth).sort((a, b) => b[1] - a[1])[0];
+  // Conquistas
+  const talks = (typeof lectures !== 'undefined' ? lectures : []).filter(l => l.status === 'realizada' && inYear(l.data));
+  const collabsDone = (typeof collaborations !== 'undefined' ? collaborations : []).filter(c => c.status === 'publicada' && inYear(c.data));
+  const brands = (typeof partners !== 'undefined' ? partners : []).filter(p => p.status !== 'naoaprovada' && p.status !== 'recusada' && (inYear(p.dataInicio) || inYear(p.dataFinal)));
+  const topPosts = published
+    .map(p => ({ p, v: postMetricsTotals(p).views }))
+    .filter(x => x.v > 0)
+    .sort((a, b) => b.v - a.v)
+    .slice(0, 3);
+
+  if (!published.length && !nets.length && !talks.length && !collabsDone.length && !brands.length) {
+    body.innerHTML = `<div class="retro-empty">Nada registrado em ${y} ainda.</div>`;
+    return;
+  }
+
+  const netsHtml = nets.map(n => {
+    const pct = n.target ? Math.min(100, Math.round(n.end / n.target * 100)) : 0;
+    const done = n.target && n.end >= n.target;
+    const goalHtml = n.target
+      ? `<div class="retro-goal-txt${done ? ' done' : ''}" title="Meta anual: ${n.target.toLocaleString('pt-BR')}">${done ? '🎉 Parabéns, meta batida!' : `${pct}% da meta`}</div>`
+      : '';
+    return `
+    <div class="retro-net">
+      <div class="retro-net-head">
+        <div class="retro-net-name">${platIcon(n.key, 14)} ${escapeHtml(n.label)}</div>
+        ${n.single ? '' : `<div class="retro-net-delta${n.delta > 0 ? ' up' : ''}">${n.delta > 0 ? '+' : ''}${n.delta.toLocaleString('pt-BR')}</div>`}
+      </div>
+      <div class="retro-net-value">${n.end.toLocaleString('pt-BR')}</div>
+      <div class="retro-net-since">${n.single ? 'primeiro registro' : `seguidores · desde ${escapeHtml(n.since)}`}</div>
+      ${goalHtml}
+    </div>`;
+  }).join('');
+  const shortList = (arr, max = 2) => {
+    const uniq = [...new Set(arr.filter(Boolean))];
+    if (!uniq.length) return '';
+    return uniq.slice(0, max).join(', ') + (uniq.length > max ? ` +${uniq.length - max}` : '');
+  };
+  const fmtLabel = { Carousel: 'carrosséis', Reels: 'Reels', Foto: 'fotos', Story: 'stories', Live: 'lives', Shorts: 'shorts' };
+  const byNetRows = PLAT_META.map(pm => [pm, published.filter(p => (p.plataformas || []).includes(pm.key)
+    && platEffectiveStatus(p, pm.key) === 'publicada' && inYear(platEffectiveDate(p, pm.key))).length])
+    .filter(([, n]) => n > 0);
+  const contentTip = byNetRows.length ? `
+      <div class="retro-tip" role="tooltip">
+        <div class="retro-tip-title">Conteúdos por rede</div>
+        ${byNetRows.map(([pm, n]) => `<div class="retro-tip-row"><span>${platIcon(pm.key, 13)} ${escapeHtml(pm.label)}</span><strong>${n.toLocaleString('pt-BR')}</strong></div>`).join('')}
+      </div>` : '';
+  const fmtDetail = Object.entries(byFmt).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([f, n]) => `${n} ${fmtLabel[f] || f}`).join(' · ');
+  const win = (icon, v, label, detail, detail2, tip) => `
+    <div class="retro-win">
+      <div class="retro-win-icon">${icon}</div>
+      <div class="retro-win-main">
+        <div class="retro-win-top"><span class="retro-win-value">${v.toLocaleString('pt-BR')}</span><span class="retro-win-label">${label}</span>${tip ? `<span class="retro-info"><button type="button" class="retro-info-btn" aria-label="Ver quantidade por rede">i</button>${tip}</span>` : ''}</div>
+        <div class="retro-win-detail" title="${escapeHtml(detail || '')}">${escapeHtml(detail || '—')}</div>
+        ${detail2 ? `<div class="retro-win-detail" title="${escapeHtml(detail2)}">${escapeHtml(detail2)}</div>` : ''}
+      </div>
+    </div>`;
+  const nums = [
+    win('🗂️', published.length, 'conteúdos', fmtDetail, '', contentTip),
+    win('🎤', talks.length, talks.length === 1 ? 'palestra' : 'palestras', shortList(talks.map(l => l.evento))),
+    win('🤝', collabsDone.length, collabsDone.length === 1 ? 'collab' : 'collabs', shortList(collabsDone.map(c => (c.nome || c.perfil || '').split(' ')[0]))),
+    win('💼', brands.length, brands.length === 1 ? 'marca' : 'marcas', shortList(brands.map(b => b.marca), 3)),
+  ].join('');
+  const hl = [];
+  if (topPosts.length) hl.push(`🏆 Mais visto: ${escapeHtml(retroCleanTitle(topPosts[0].p.titulo))} (${fmtNum(topPosts[0].v)})`);
+  if (bestEntry && bestEntry[1] > 0) hl.push(`📈 Melhor mês: ${escapeHtml(bestEntry[0])}`);
+  body.innerHTML = `
+    ${nets.length ? `<div><div class="retro-row-title">Seguidores</div><div class="retro-nets">${netsHtml}</div></div>` : ''}
+    <div><div class="retro-row-title">Conquistas</div><div class="retro-wins">${nums}</div></div>
+    ${hl.length ? `<div class="retro-highlight">${hl.join(' &nbsp;·&nbsp; ')}</div>` : ''}`;
+}
+
 function renderAnalytics() {
+  renderAnalyticsRetro();
   const data = getAnalyticsData();
   if (!data.length) return;
   const metricLabels = ANALYTICS_FIELD_LABELS[analyticsPlat] || ANALYTICS_FIELD_LABELS.default;
