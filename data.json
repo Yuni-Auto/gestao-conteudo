@@ -3147,7 +3147,9 @@
       "plataformasStatus": null,
       "formato": "Carousel",
       "inspiracoes": [],
-      "requiredTags": [],
+      "requiredTags": [
+        "slot13"
+      ],
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null,
@@ -7270,5 +7272,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:34:32.536Z"
+  "_updatedAt": "2026-12-02T16:35:24.835Z"
 }
