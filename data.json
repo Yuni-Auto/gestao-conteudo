@@ -2129,66 +2129,6 @@
       "dificuldade": "2"
     },
     {
-      "id": 75,
-      "titulo": "[carrossel] Dump do OpenAI DevDay Exchange",
-      "desc": "",
-      "carouselLegenda": "",
-      "slides": [
-        {
-          "titulo": "",
-          "texto": "",
-          "feito": false
-        }
-      ],
-      "scenes": [],
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "li"
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "formato": "Carousel",
-      "inspiracoes": [],
-      "requiredTags": [
-        "slot13"
-      ],
-      "parceiroId": null,
-      "dificuldade": ""
-    },
-    {
-      "id": 76,
-      "titulo": "[reels] Um dia comigo no OpenAI DevDay Exchange",
-      "desc": "",
-      "carouselLegenda": "",
-      "slides": [],
-      "scenes": [
-        {
-          "inicio": 0,
-          "fim": 0,
-          "cena": "",
-          "feito": false
-        }
-      ],
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "tt",
-        "yt"
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "formato": "Reels",
-      "inspiracoes": [],
-      "requiredTags": [
-        "slot13"
-      ],
-      "parceiroId": null,
-      "dificuldade": ""
-    },
-    {
       "id": 78,
       "titulo": "[reels] Um dia comigo no PrograMaria Summit",
       "desc": "",
@@ -7406,5 +7346,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:45:26.551Z"
+  "_updatedAt": "2026-12-02T16:49:20.469Z"
 }
