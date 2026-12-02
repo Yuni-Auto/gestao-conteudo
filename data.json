@@ -2048,7 +2048,18 @@
         "slot6"
       ],
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1242,
+          "reach": 466,
+          "followers": 0,
+          "comments": 7,
+          "reposts": 3,
+          "sends": 1,
+          "saves": 6
+        }
+      }
     },
     {
       "id": 73,
@@ -2971,7 +2982,18 @@
       ],
       "parceiroId": null,
       "eventoId": null,
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 76,
+          "reach": 942,
+          "followers": 0,
+          "comments": 12,
+          "reposts": 3,
+          "sends": 28,
+          "saves": 30
+        }
+      }
     },
     {
       "id": 102,
@@ -3341,7 +3363,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 3663,
+          "reach": 1391,
+          "followers": 0,
+          "comments": 1,
+          "reposts": 6,
+          "sends": 6,
+          "saves": 13
+        }
+      }
     },
     {
       "id": 110,
@@ -3470,7 +3503,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "1",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 39,
+          "reach": 319,
+          "followers": 0,
+          "comments": 2,
+          "reposts": 3,
+          "sends": 3,
+          "saves": 4
+        }
+      }
     },
     {
       "id": 114,
@@ -3913,7 +3957,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "4",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 468,
+          "reach": 409,
+          "followers": 0,
+          "comments": 4,
+          "reposts": 3,
+          "sends": 2,
+          "saves": 6
+        }
+      }
     },
     {
       "id": 126,
@@ -7011,5 +7066,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:14:05.113Z"
+  "_updatedAt": "2026-12-02T16:23:28.404Z"
 }
