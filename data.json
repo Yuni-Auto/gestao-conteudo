@@ -3581,7 +3581,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-03",
+      "data": "2026-12-23",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -3691,7 +3691,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-02",
+      "data": "2026-12-10",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -3809,7 +3809,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-02",
+      "data": "2026-12-08",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6912,5 +6912,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T13:48:49.932Z"
+  "_updatedAt": "2026-12-02T13:51:25.849Z"
 }
