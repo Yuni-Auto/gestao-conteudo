@@ -4052,6 +4052,35 @@
       "requiredTags": [
         "slot4"
       ]
+    },
+    {
+      "id": 132,
+      "titulo": "[carossel] Dump de Novembro",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "data": "2026-12-02",
+      "status": "publicada",
+      "plataformas": [
+        "ig"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Carousel",
+      "inspiracoes": [],
+      "requiredTags": [
+        "slot1"
+      ],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -7377,5 +7406,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:44:13.669Z"
+  "_updatedAt": "2026-12-02T16:44:57.301Z"
 }
