@@ -705,7 +705,7 @@
     {
       "id": 31,
       "titulo": "[reels] Quando gastei para ter um setup nomadi",
-      "desc": "Itens: \n\n* Notebook: da empresa**\n* Fone de ouvido (Headset Gamer Redragon Zeus X, H510-RGB): R$200 \n* Monitor Portátil Arzopa A1 Gamut 15.6 Fhd 1080p 60hz): R$ 523,87\n* Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico: R$ 300",
+      "desc": " Não precisei de nada disso pra começar. Isso veio depois, com o trabalho.\n\nItens: \n\n* Notebook: da empresa**\n* Fone de ouvido (Headset Gamer Redragon Zeus X, H510-RGB): R$200 \n* Monitor Portátil Arzopa A1 Gamut 15.6 Fhd 1080p 60hz): R$ 523,87\n* Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico: R$ 300",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
@@ -761,8 +761,8 @@
     {
       "id": 35,
       "titulo": "[carrousel] Achadinhos para meu novo setup no meu apto novo",
-      "desc": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".",
-      "carouselLegenda": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".",
+      "desc": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisei de nada disso pra começar. Isso veio depois, com o trabalho.",
+      "carouselLegenda": "Que comprei meu primeiro apto não é mais novidade pra vocês.\no que vocês não sabem é que precisei montar meu setup do zero.\n\nAqui reuni todos os principais itens do meu setup, se você quer o link \"Eu quero\".\n\nAh, você não precisei de nada disso pra começar. Isso veio depois, com o trabalho.",
       "slides": [
         {
           "titulo": "Mousepad da Logi (30 x 70 cm)",
@@ -1181,7 +1181,7 @@
     {
       "id": 47,
       "titulo": "[reels] Review do meu mouse Logi de 1 mês",
-      "desc": "",
+      "desc": "Não precisei de nada disso pra começar. Isso veio depois, com o trabalho. ",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
@@ -1204,7 +1204,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2026-12-02",
       "status": "gravando",
       "plataformas": [
         "ig",
@@ -6912,5 +6912,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T11:38:08.315Z"
+  "_updatedAt": "2026-12-02T13:40:09.618Z"
 }
