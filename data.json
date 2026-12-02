@@ -2045,7 +2045,8 @@
       },
       "parceiroId": null,
       "requiredTags": [
-        "slot6"
+        "slot6",
+        "slot13"
       ],
       "dificuldade": "3",
       "eventoId": null,
@@ -3478,7 +3479,7 @@
     },
     {
       "id": 113,
-      "titulo": "[post] Campanha de adoção - Dados para virar o jogo",
+      "titulo": "[post] Campanha de adoção: Dados para virar o jogo",
       "desc": "",
       "carouselLegenda": "",
       "slides": [
@@ -3492,7 +3493,8 @@
       "data": "2026-11-27",
       "status": "publicada",
       "plataformas": [
-        "ig"
+        "ig",
+        "li"
       ],
       "plataformasDatas": null,
       "plataformasStatus": null,
@@ -7066,5 +7068,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:23:28.404Z"
+  "_updatedAt": "2026-12-02T16:26:26.754Z"
 }
