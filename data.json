@@ -4070,6 +4070,437 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
+    },
+    {
+      "id": 135,
+      "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
+      "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "nast.dev",
+          "link": "https://www.instagram.com/reel/DePxi7yhwQ0/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: você olhando pra câmera, com drink na mão — 'Trabalha com TI, né?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 15,
+          "cena": "Cena 1 — sua mãe: 'minha filha faz TI' / você: 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 30,
+          "cena": "Cena 2 — alguém pedindo pra consertar impressora / celular / Wi-Fi",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'Acontece' + CTA seguir pra parte 3",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 136,
+      "titulo": "[carousel] 6 atributos HTML que quase ninguém usa",
+      "desc": "Carrossel educacional, alto potencial de save. 6 atributos: multiple, translate=\"no\", download, spellcheck, accesskey e poster — 1 por slide, com exemplo real seu em cada um. Fecha com: 'qual você já conhecia?'",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "OneBitCode",
+          "link": "https://www.instagram.com/p/CUXtUYcNehj/"
+        }
+      ],
+      "carouselLegenda": "Carrossel educacional, alto potencial de save. 6 atributos: multiple, translate=\"no\", download, spellcheck, accesskey e poster — 1 por slide, com exemplo real seu em cada um. Fecha com: 'qual você já conhecia?'",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 137,
+      "titulo": "[reels] Prompts que eu realmente uso no front-end",
+      "desc": "IA prática no dia a dia. Sua versão com seu stack (Angular / React / TypeScript): 3-4 prompts reais para revisar código, organizar ideias e acelerar processo — mostrar antes/depois do código. Não é 'gerar qualquer coisa', é acelerar revisão.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "yasmndev",
+          "link": "https://www.instagram.com/p/DYVimb3AAhh/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Esses prompts me salvam todo dia no front-end'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Mostrar 3 prompts reais na tela, com o resultado",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual prompt você quer que eu detalhe?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 138,
+      "titulo": "[carousel] 5 coisas que eu criei no Claude e uso toda semana",
+      "desc": "Carrossel com prints: capa de reel automática, roteiro no seu tom, revisão de código, cronograma de estudos e organização de ideias. Adaptar os workflows da inspiração (nutrição) para dev front-end.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "lalanutridaily",
+          "link": "https://www.instagram.com/p/Df9-3kQm0di/"
+        }
+      ],
+      "carouselLegenda": "Carrossel com prints: capa de reel automática, roteiro no seu tom, revisão de código, cronograma de estudos e organização de ideias. Adaptar os workflows da inspiração (nutrição) para dev front-end.",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 139,
+      "titulo": "[carousel] 4 certificações gratuitas de IA para o currículo",
+      "desc": "Card para o canal 'Cursos & Vagas'. 4 certificações gratuitas: Anthropic, OpenAI, Google Cloud e IBM, com duração e selo. ATENÇÃO: conferir os links antes de postar — o salvo não trazia os links no texto. CTA: comenta 'SELO' para receber os links na DM.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "apvictorio",
+          "link": "https://www.instagram.com/reel/DgQgrsqMbdx/"
+        }
+      ],
+      "carouselLegenda": "Card para o canal 'Cursos & Vagas'. 4 certificações gratuitas: Anthropic, OpenAI, Google Cloud e IBM, com duração e selo. ATENÇÃO: conferir os links antes de postar — o salvo não trazia os links no texto. CTA: comenta 'SELO' para receber os links na DM.",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 140,
+      "titulo": "[reels] Promessas de dev que eu não caio",
+      "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "taliacardosoa",
+          "link": "https://www.instagram.com/reel/DKFyrUGR8LY/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Promessas de dev que eu NÃO caio'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Lista rápida, 1 por cena, com sua reação",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual dessas você já ouviu?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 141,
+      "titulo": "[reels] Aprendendo na prática: array vs Set — conceitos que confundem",
+      "desc": "Série 'Aprendendo na prática' — conceito difícil explicado simples. Adaptar o crash course da inspiração (Python: list vs tuple, set vs dict) para JS/TS: array vs Set, == vs ===, let vs const ou map vs forEach. Formato curto, com exemplo de código na tela.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "vishakha.sadhwani",
+          "link": "https://www.instagram.com/reel/Df7eMBwxbLj/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Na entrevista: qual a diferença entre array e Set?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Explicação com analogia do dia a dia + código na tela",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual conceito confunde você?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 142,
+      "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
+      "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "pam.dev",
+          "link": "https://www.instagram.com/reel/DKM5MrKt5fr/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Cadê as meninas da tecnologia?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Rotina: café, trajeto, mesa de trabalho, código",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'a gente precisa se apoiar'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 143,
+      "titulo": "[reels] Trabalha com TI, então sabe tudo de computador",
+      "desc": "Humor dev relatable. Duas inspirações em uma: meme 'trabalha com TI, então sabe tudo de computador' + sátira de jargão (latência, concorrência, microserviço, k8s, TDD). Ideia: 'a primeira da família a ter um trabalho que ninguém sabe explicar, mas todo mundo pede ajuda com o celular'.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "lucysetup",
+          "link": "https://www.instagram.com/reel/DgN7OFOymCN/"
+        },
+        {
+          "creator": "dev.gbnunes",
+          "link": "https://www.instagram.com/reel/DaVUiVPIrHi/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: texto na tela com jargão de dev passando rápido",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 20,
+          "cena": "Você no PC, alguém da família pedindo ajuda com o celular",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 30,
+          "cena": "Fechamento: 'eu faço front-end, não milagre'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 144,
+      "titulo": "[reels] Como estou me organizando para chegar aos 10k",
+      "desc": "Carreira + meta 10k até dezembro de 2027 (de 8.618 em 06/12/2026). 3 mudanças pequenas e reais que você está fazendo agora — conteúdo, rotina e comunidade. Tom de bastidor, não de promessa.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "nauriescoto",
+          "link": "https://www.instagram.com/reel/DgRPbZARyk8/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Como estou me organizando pra chegar aos 10k'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "3 mudanças, 1 por cena",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'me acompanha que eu vou mostrando'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -7395,5 +7826,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T00:28:16.426Z"
+  "_updatedAt": "2026-12-07T02:30:00.000Z"
 }
