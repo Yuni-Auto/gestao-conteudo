@@ -568,6 +568,8 @@
   .retro-tip-row span:first-child { display: flex; align-items: center; gap: 6px; }
   .retro-tip-row strong { color: var(--text); }
   .retro-empty { font-size: 12px; color: var(--text-3); }
+  .retro-year-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; width: 26px; height: 26px; cursor: pointer; color: var(--text-2); font-size: 15px; line-height: 1; }
+  .retro-year-btn:hover { background: var(--bg); color: var(--text); }
   .analytics-row-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; }
   .analytics-row-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .analytics-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
@@ -1871,6 +1873,10 @@
         <div class="analytics-card" id="an-retro">
           <div class="analytics-card-header">
             <div class="analytics-card-title">🎉 Retrospectiva <span id="an-retro-year"></span></div>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <button type="button" class="retro-year-btn" title="Ano anterior" aria-label="Ano anterior" onclick="changeRetroYear(-1)">&#8249;</button>
+              <button type="button" class="retro-year-btn" title="Próximo ano" aria-label="Próximo ano" onclick="changeRetroYear(1)">&#8250;</button>
+            </div>
           </div>
           <div class="retro-body" id="an-retro-body"></div>
         </div>
@@ -9641,6 +9647,11 @@ function saveAnalyticsData() {
 /* ─── Retrospectiva do ano (card em Analytics) ─────────────────────────────
    Junta num só lugar o que foi feito no ano: posts publicados, métricas da
    plataforma selecionada, palestras, collabs, marcas e os melhores posts. */
+let retroYear = new Date().getFullYear();
+function changeRetroYear(dir) {
+  retroYear += dir;
+  renderAnalyticsRetro();
+}
 function retroCleanTitle(t) {
   return String(t || '').replace(/^\s*\[[^\]]*\]\s*/, '');
 }
@@ -9653,7 +9664,6 @@ function renderAnalyticsRetro() {
   const isDecember = new Date().getMonth() === 11;
   if (card) card.style.display = isDecember ? '' : 'none';
   if (!isDecember) return;
-  const retroYear = new Date().getFullYear();
   const y = String(retroYear);
   const inYear = (s) => !!s && String(s).slice(0, 4) === y;
   document.getElementById('an-retro-year').textContent = y;
