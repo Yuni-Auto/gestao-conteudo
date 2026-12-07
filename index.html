@@ -467,6 +467,7 @@
   .st-afazer         { background: #fce8ec; color: #a02040; } .st-afazer .status-dot         { background: #e8445a; }
   .st-pesquisar      { background: #e5eefe; color: #2a4db0; } .st-pesquisar .status-dot      { background: #4a7de8; }
   .st-roteiro        { background: #fce8f0; color: #a8224a; } .st-roteiro .status-dot        { background: #e84478; }
+  .st-roteiro-ia     { background: #e0f2f1; color: #0b6b6b; } .st-roteiro-ia .status-dot     { background: #0ea5a4; }
   .st-gravando       { background: #e4f7ee; color: #1a6b40; } .st-gravando .status-dot       { background: #2dbe6c; }
   .st-editando       { background: #f0eafe; color: #5b30b8; } .st-editando .status-dot       { background: #9b70e8; }
   .st-legenda        { background: #e5eefe; color: #2a4db0; } .st-legenda .status-dot        { background: #5882e8; }
@@ -3460,6 +3461,7 @@ const ALL_STATUS = [
   { key:'pesquisar',  label:'Pesquisar',            cls:'st-pesquisar',  dot:'#4a7de8', group:'todo',     formats: null },
   // In progress
   { key:'roteiro',    label:'Escrevendo roteiro',   cls:'st-roteiro',    dot:'#e84478', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
+  { key:'roteiro_ia', label:'Roteiro feito pela IA', cls:'st-roteiro-ia', dot:'#0ea5a4', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'gravando',   label:'Gravando',             cls:'st-gravando',   dot:'#2dbe6c', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'editando',   label:'Editando',             cls:'st-editando',   dot:'#9b70e8', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'legenda',    label:'Escrevendo legenda',   cls:'st-legenda',    dot:'#5882e8', group:'progress', formats: null },
@@ -4148,7 +4150,7 @@ function getProductionDaysConfig(post) {
 /* Calcula o cronograma de produção de um post contando pra trás a partir
    da data de publicação: a última etapa termina na véspera, e cada etapa
    anterior ocupa o número de dias configurado, encadeadas na ordem em que
-   aparecem em ALL_STATUS (roteiro → gravando → editando → legenda → design). */
+   aparecem em ALL_STATUS (roteiro → roteiro feito pela IA → gravando → editando → legenda → design). */
 function computeProductionSchedule(post) {
   if (!post.data) return [];
   const cfg = getProductionDaysConfig(post);
