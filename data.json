@@ -428,7 +428,7 @@
       "id": 21,
       "titulo": "[reels] Ninguém vai te querer estudando igual um doido desse jeito, vdd não quisero",
       "desc": "",
-      "data": "2026-12-04",
+      "data": "",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -1091,27 +1091,41 @@
       "carouselLegenda": "",
       "slides": [
         {
-          "titulo": "",
-          "texto": "",
-          "feito": false
+          "titulo": "Eventos tech/geek anuais que amo ir",
+          "texto": "Agora que trabalho na área e tenho condições de ir",
+          "feito": true
         },
         {
-          "titulo": "",
-          "texto": "",
-          "feito": false
+          "titulo": "TDC",
+          "texto": "(Setembro)",
+          "feito": true
         },
         {
-          "titulo": "",
-          "texto": "",
-          "feito": false
+          "titulo": "Programaria Summit",
+          "texto": "(Outubro)",
+          "feito": true
+        },
+        {
+          "titulo": "Womakers Code",
+          "texto": "Encontro de Mulheres e Carreira em Tecnologia (Setembro/Outubro)",
+          "feito": true
+        },
+        {
+          "titulo": "Anime Friends",
+          "texto": "(Julho)",
+          "feito": true
+        },
+        {
+          "titulo": "CCXP",
+          "texto": "(Dezembro)",
+          "feito": true
         }
       ],
       "scenes": [],
       "data": "2026-12-07",
-      "status": "design",
+      "status": "publicada",
       "plataformas": [
-        "ig",
-        "tt"
+        "ig"
       ],
       "formato": "Carousel",
       "inspiracoes": [],
@@ -1595,11 +1609,10 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-02",
+      "data": "2026-12-12",
       "status": "design",
       "plataformas": [
-        "ig",
-        "tt"
+        "ig"
       ],
       "formato": "Carousel",
       "inspiracoes": [
@@ -1608,14 +1621,8 @@
           "link": "https://www.instagram.com/p/DW9J67XEcXV/?igsh=MnozcGhoeDhjdDV2"
         }
       ],
-      "plataformasDatas": {
-        "ig": "2026-12-02",
-        "tt": "2026-12-02"
-      },
-      "plataformasStatus": {
-        "ig": "design",
-        "tt": "design"
-      },
+      "plataformasDatas": null,
+      "plataformasStatus": null,
       "requiredTags": [
         "slot7",
         "slot8"
@@ -1935,6 +1942,11 @@
       "carouselLegenda": "",
       "slides": [
         {
+          "titulo": "Como uso a IA no meu dia a dia",
+          "texto": "Trabalhando como Front-end",
+          "feito": false
+        },
+        {
           "titulo": "Criação de uma interface",
           "texto": "",
           "feito": false
@@ -1952,7 +1964,7 @@
       ],
       "scenes": [],
       "data": "2026-12-14",
-      "status": "design",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -2045,10 +2057,21 @@
       },
       "parceiroId": null,
       "requiredTags": [
-        "slot6"
+        "slot13"
       ],
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1242,
+          "reach": 466,
+          "followers": 0,
+          "comments": 7,
+          "reposts": 3,
+          "sends": 1,
+          "saves": 6
+        }
+      }
     },
     {
       "id": 73,
@@ -2116,66 +2139,6 @@
         "slot1"
       ],
       "dificuldade": "2"
-    },
-    {
-      "id": 75,
-      "titulo": "[carrossel] Dump do OpenAI DevDay Exchange",
-      "desc": "",
-      "carouselLegenda": "",
-      "slides": [
-        {
-          "titulo": "",
-          "texto": "",
-          "feito": false
-        }
-      ],
-      "scenes": [],
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "li"
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "formato": "Carousel",
-      "inspiracoes": [],
-      "requiredTags": [
-        "slot6"
-      ],
-      "parceiroId": null,
-      "dificuldade": ""
-    },
-    {
-      "id": 76,
-      "titulo": "[reels] Um dia comigo no OpenAI DevDay Exchange",
-      "desc": "",
-      "carouselLegenda": "",
-      "slides": [],
-      "scenes": [
-        {
-          "inicio": 0,
-          "fim": 0,
-          "cena": "",
-          "feito": false
-        }
-      ],
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "tt",
-        "yt"
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "formato": "Reels",
-      "inspiracoes": [],
-      "requiredTags": [
-        "slot6"
-      ],
-      "parceiroId": null,
-      "dificuldade": ""
     },
     {
       "id": 78,
@@ -2704,24 +2667,34 @@
       "carouselLegenda": "* Ter uma reserva de emergência\n* Estar mais ativa na comunidade\n* Palestrar em um grande evento\n* Viajar para um grande evento",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Metas que eu estabeleci para mês/ano",
           "texto": "",
           "feito": false
         },
         {
-          "titulo": "",
+          "titulo": "Ter uma reserva de emergência",
           "texto": "",
           "feito": false
         },
         {
-          "titulo": "",
+          "titulo": "Estar mais ativa na comunidade",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Palestrar em um grande evento",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Viajar para um grande evento",
           "texto": "",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -2971,7 +2944,18 @@
       ],
       "parceiroId": null,
       "eventoId": null,
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 76,
+          "reach": 942,
+          "followers": 0,
+          "comments": 12,
+          "reposts": 3,
+          "sends": 28,
+          "saves": 30
+        }
+      }
     },
     {
       "id": 102,
@@ -3125,7 +3109,9 @@
       "plataformasStatus": null,
       "formato": "Carousel",
       "inspiracoes": [],
-      "requiredTags": [],
+      "requiredTags": [
+        "slot13"
+      ],
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null,
@@ -3341,7 +3327,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 3663,
+          "reach": 1391,
+          "followers": 0,
+          "comments": 1,
+          "reposts": 6,
+          "sends": 6,
+          "saves": 13
+        }
+      }
     },
     {
       "id": 110,
@@ -3445,7 +3442,7 @@
     },
     {
       "id": 113,
-      "titulo": "[post] Campanha de adoção - Dados para virar o jogo",
+      "titulo": "[post] Campanha de adoção: Dados para virar o jogo",
       "desc": "",
       "carouselLegenda": "",
       "slides": [
@@ -3459,7 +3456,8 @@
       "data": "2026-11-27",
       "status": "publicada",
       "plataformas": [
-        "ig"
+        "ig",
+        "li"
       ],
       "plataformasDatas": null,
       "plataformasStatus": null,
@@ -3470,7 +3468,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "1",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 39,
+          "reach": 319,
+          "followers": 0,
+          "comments": 2,
+          "reposts": 3,
+          "sends": 3,
+          "saves": 4
+        }
+      }
     },
     {
       "id": 114,
@@ -3510,19 +3519,43 @@
     {
       "id": 115,
       "titulo": "[reels] nem todas as divas trabalham com beleza, alguém tinha que programar o app do de agendamento do bronze, unha e cabelo",
-      "desc": "",
+      "desc": "Nem toda diva trabalha com beleza 💅💻\nAlguém tinha que programar o app de agendamento do bronze, da unha e do cabelo... e essa alguém sou eu 😌✨\n\n#dev #tech #mulheresnati #programacao #frontend",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 3,
+          "cena": "Eu me arrumando na frente do espelho, passando batom. Texto na tela: \"Nem toda diva trabalha com beleza\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 8,
+          "cena": "Eu no computador com o VS Code aberto, tomando café. Texto na tela: \"Alguém tinha que programar o app do bronze, da unha e do cabelo\"",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 15,
+          "cena": "Close do celular mostrando o app de agendamento funcionando. Texto na tela: \"Bronze marcado ✓ Unha marcada ✓ Cabelo marcado ✓\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 22,
+          "cena": "Eu digitando e rindo. Fala: \"Enquanto elas fazem a beleza, eu faço o app funcionar.\"",
+          "feito": false
+        },
+        {
+          "inicio": 22,
+          "fim": 30,
+          "cena": "Eu olhando pra câmera, confiante. Texto na tela: \"Diva também programa 💻✨\" Fala: \"Comenta se você é a diva do código.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3582,19 +3615,43 @@
     {
       "id": 117,
       "titulo": "[reels] Não dar meu máximo é jogar meu dom no lixo",
-      "desc": "",
+      "desc": "Não dar o meu máximo é jogar o meu dom no lixo ✨\n\nA excelência não tá só no resultado, tá na dedicação de cada etapa.\n\n#carreira #tech #dev #motivacao #mulheresnati",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Eu falando pra câmera, tom sério. Texto na tela: \"Não dar meu máximo é jogar meu dom no lixo\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 18,
+          "cena": "Eu contando a história, com cortes e texto na tela: \"Um homem construiu cem casas, todas muito bem feitas. Na última, não se dedicou e entregou um trabalho inferior.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 28,
+          "cena": "Pausa dramática, eu olhando pra câmera. Texto na tela: \"O que ele não sabia: a última casa seria a dele.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Eu no computador, estudando e codando. Fala: \"Cada projeto, cada estudo, cada PR é uma casa que eu tô construindo. Eu não sei qual vai ser a minha.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 55,
+          "cena": "Eu falando pra câmera, fechamento. Fala: \"Excelência não é ser perfeita. É ter compromisso com cada etapa.\" Texto na tela: \"Dá o seu máximo, mesmo quando ninguém tá vendo.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3655,19 +3712,43 @@
     {
       "id": 119,
       "titulo": "[reels] você é dev e pediram sua playlist motivacional para resolver bug em prod",
-      "desc": "",
+      "desc": "Você é dev e pediram sua playlist motivacional pra resolver bug em prod 😅🎧\n\nQual música não pode faltar na sua? 👇\n\n#dev #tech #humordev #programacao #bug",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 4,
+          "cena": "Eu com o fone no ouvido, cara de missão. Texto na tela: \"Pediram minha playlist motivacional pra resolver bug em produção\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 12,
+          "cena": "Eu digitando concentrada, batendo a cabeça no ritmo. Texto na tela: \"Primeira música: rap motivacional no talo 🎧\"",
+          "feito": false
+        },
+        {
+          "inicio": 12,
+          "fim": 22,
+          "cena": "Corte: eu com expressão de desespero, o bug continua. Texto na tela: \"O bug: eu não vou sair daqui\"",
+          "feito": false
+        },
+        {
+          "inicio": 22,
+          "fim": 32,
+          "cena": "Eu aumentando o volume e voltando a digitar. Texto na tela: \"Se não resolve no código, resolve no volume 🔥\"",
+          "feito": false
+        },
+        {
+          "inicio": 32,
+          "fim": 40,
+          "cena": "Eu comemorando, o bug resolvido. Fala: \"Foi a playlist. Com certeza foi a playlist.\" Texto na tela: \"Comenta qual música não pode faltar na sua playlist de bug 👇\"",
           "feito": false
         }
       ],
       "data": "2026-12-25",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3698,13 +3779,37 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 3,
+          "cena": "Eu olhando pra câmera, séria. Texto na tela: \"Uma PRISÃO PSICOLÓGICA\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 7,
+          "cena": "Eu reagindo, revirando os olhos. Texto na tela: \"“TI não é curso de mulher”\"",
+          "feito": false
+        },
+        {
+          "inicio": 7,
+          "fim": 11,
+          "cena": "Eu rindo de ironia. Texto na tela: \"“Mulher que faz TI é masculina”\"",
+          "feito": false
+        },
+        {
+          "inicio": 11,
+          "fim": 15,
+          "cena": "Eu mostrando o computador com código aberto. Texto na tela: \"“TI é pra homem”\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 18,
+          "cena": "Eu sorrindo pra câmera, confiante. Texto na tela: \"E mesmo assim, tô aqui. Programando. 💜\"",
           "feito": false
         }
       ],
       "data": "2026-12-11",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3765,6 +3870,11 @@
       "carouselLegenda": "",
       "slides": [
         {
+          "titulo": "Os apps que eu uso pra construir meu app sozinha",
+          "texto": "",
+          "feito": false
+        },
+        {
           "titulo": "Claude code",
           "texto": "",
           "feito": false
@@ -3792,7 +3902,7 @@
       ],
       "scenes": [],
       "data": "2027-01-04",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3810,19 +3920,43 @@
     {
       "id": 123,
       "titulo": "[reels] pra estudar programação precisa ter um computador bom",
-      "desc": "",
+      "desc": "Pra estudar programação precisa ter um computador bom? 🤔💻\n\nNão. O melhor computador pra começar é o que você já tem.\n\nSalva pra lembrar disso quando bater a desculpa 😌\n\n#programacao #dev #tech #estudos #iniciantes",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 4,
+          "cena": "Eu falando pra câmera. Texto na tela: \"Pra estudar programação precisa ter um computador bom?\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 12,
+          "cena": "Eu balançando a cabeça, dizendo não. Texto na tela: \"Mito.\" Fala: \"Você começa com o que você tem.\"",
+          "feito": false
+        },
+        {
+          "inicio": 12,
+          "fim": 24,
+          "cena": "Eu mostrando meu setup simples, o notebook. Fala: \"O que você precisa de verdade: um navegador, um editor gratuito e internet.\"",
+          "feito": false
+        },
+        {
+          "inicio": 24,
+          "fim": 38,
+          "cena": "Eu falando pra câmera, analogia. Texto na tela: \"Aprender a dirigir não precisa de Ferrari, precisa de um carro que anda\" Fala: \"Com código é igual: os primeiros projetos são leves, o VS Code roda em quase tudo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 38,
+          "fim": 55,
+          "cena": "Fechamento, eu pra câmera. Texto na tela: \"O melhor computador pra começar é o que você já tem 💻\" Fala: \"Não espera ter o setup perfeito. Começa hoje.\"",
           "feito": false
         }
       ],
       "data": "2026-12-09",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3890,30 +4024,36 @@
         }
       ],
       "data": "2026-11-30",
-      "status": "pronto",
+      "status": "publicada",
       "plataformas": [
-        "ig",
-        "tt",
-        "yt"
+        "ig"
       ],
       "plataformasDatas": {
-        "ig": "2026-11-30",
-        "tt": "2026-12-02",
-        "yt": "2026-12-02"
+        "ig": "2026-11-30"
       },
       "plataformasStatus": {
-        "ig": "publicada",
-        "tt": "pronto",
-        "yt": "pronto"
+        "ig": "publicada"
       },
       "formato": "Reels",
       "inspiracoes": [],
       "requiredTags": [
-        "slot8"
+        "slot8",
+        "slot9"
       ],
       "parceiroId": null,
       "dificuldade": "4",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 468,
+          "reach": 409,
+          "followers": 0,
+          "comments": 4,
+          "reposts": 3,
+          "sends": 2,
+          "saves": 6
+        }
+      }
     },
     {
       "id": 126,
@@ -3993,6 +4133,517 @@
       "requiredTags": [
         "slot4"
       ]
+    },
+    {
+      "id": 132,
+      "titulo": "[carossel] Dump de Novembro",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "data": "2026-12-02",
+      "status": "publicada",
+      "plataformas": [
+        "ig"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Carousel",
+      "inspiracoes": [],
+      "requiredTags": [
+        "slot1"
+      ],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 133,
+      "titulo": "[reels] programar front é divertido até",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-02",
+      "status": "publicada",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [
+        "slot4"
+      ],
+      "parceiroId": null,
+      "dificuldade": "3",
+      "eventoId": null
+    },
+    {
+      "id": 134,
+      "titulo": "[reels] Engenheira de Software fora do escritório",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-08",
+      "status": "editando",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 135,
+      "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
+      "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "nast.dev",
+          "link": "https://www.instagram.com/reel/DePxi7yhwQ0/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: você olhando pra câmera, com drink na mão — 'Trabalha com TI, né?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 15,
+          "cena": "Cena 1 — sua mãe: 'minha filha faz TI' / você: 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 30,
+          "cena": "Cena 2 — alguém pedindo pra consertar impressora / celular / Wi-Fi",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'Acontece' + CTA seguir pra parte 3",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 136,
+      "titulo": "[carousel] 6 atributos HTML que quase ninguém usa",
+      "desc": "Carrossel educacional, alto potencial de save. 6 atributos: multiple, translate=\"no\", download, spellcheck, accesskey e poster — 1 por slide, com exemplo real seu em cada um. Fecha com: 'qual você já conhecia?'",
+      "data": "",
+      "status": "criado_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "OneBitCode",
+          "link": "https://www.instagram.com/p/CUXtUYcNehj/"
+        }
+      ],
+      "carouselLegenda": "Carrossel educacional, alto potencial de save. 6 atributos: multiple, translate=\"no\", download, spellcheck, accesskey e poster — 1 por slide, com exemplo real seu em cada um. Fecha com: 'qual você já conhecia?'",
+      "slides": [
+        {
+          "titulo": "6 atributos HTML que quase ninguém usa",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "multiple",
+          "texto": "input type=file multiple — escolher várias fotos de uma vez",
+          "feito": false
+        },
+        {
+          "titulo": "translate=\"no\"",
+          "texto": "não traduzir nomes de marca, tipo GitHub e VS Code",
+          "feito": false
+        },
+        {
+          "titulo": "download",
+          "texto": "link que baixa o arquivo direto, tipo o seu currículo em PDF",
+          "feito": false
+        },
+        {
+          "titulo": "spellcheck",
+          "texto": "spellcheck=\"false\" em campo de código, pra não sublinhar tudo de vermelho",
+          "feito": false
+        },
+        {
+          "titulo": "accesskey",
+          "texto": "atalho de teclado, tipo Alt + A pra focar um botão",
+          "feito": false
+        },
+        {
+          "titulo": "poster",
+          "texto": "capa do vídeo antes de dar play",
+          "feito": false
+        },
+        {
+          "titulo": "Qual você já conhecia?",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 137,
+      "titulo": "[reels] Prompts que eu realmente uso no front-end",
+      "desc": "IA prática no dia a dia. Sua versão com seu stack (Angular / React / TypeScript): 3-4 prompts reais para revisar código, organizar ideias e acelerar processo — mostrar antes/depois do código. Não é 'gerar qualquer coisa', é acelerar revisão.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "yasmndev",
+          "link": "https://www.instagram.com/p/DYVimb3AAhh/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Esses prompts me salvam todo dia no front-end'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Mostrar 3 prompts reais na tela, com o resultado",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual prompt você quer que eu detalhe?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 138,
+      "titulo": "[carousel] 5 coisas que eu criei no Claude e uso toda semana",
+      "desc": "Carrossel com prints: capa de reel automática, roteiro no seu tom, revisão de código, cronograma de estudos e organização de ideias. Adaptar os workflows da inspiração (nutrição) para dev front-end.",
+      "data": "",
+      "status": "criado_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "lalanutridaily",
+          "link": "https://www.instagram.com/p/Df9-3kQm0di/"
+        }
+      ],
+      "carouselLegenda": "Carrossel com prints: capa de reel automática, roteiro no seu tom, revisão de código, cronograma de estudos e organização de ideias. Adaptar os workflows da inspiração (nutrição) para dev front-end.",
+      "slides": [
+        {
+          "titulo": "5 coisas que eu criei no Claude e uso toda semana",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Capa de reel automática",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Roteiro no seu tom",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Revisão de código",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Cronograma de estudos",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Organização de ideias",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 139,
+      "titulo": "[carousel] 4 certificações gratuitas de IA para o currículo",
+      "desc": "Card para o canal 'Cursos & Vagas'. 4 certificações gratuitas: Anthropic, OpenAI, Google Cloud e IBM, com duração e selo. ATENÇÃO: conferir os links antes de postar — o salvo não trazia os links no texto. CTA: comenta 'SELO' para receber os links na DM.",
+      "data": "",
+      "status": "criado_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "apvictorio",
+          "link": "https://www.instagram.com/reel/DgQgrsqMbdx/"
+        }
+      ],
+      "carouselLegenda": "Card para o canal 'Cursos & Vagas'. 4 certificações gratuitas: Anthropic, OpenAI, Google Cloud e IBM, com duração e selo. ATENÇÃO: conferir os links antes de postar — o salvo não trazia os links no texto. CTA: comenta 'SELO' para receber os links na DM.",
+      "slides": [
+        {
+          "titulo": "4 certificações gratuitas de IA para o currículo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Anthropic · AI Fluency",
+          "texto": "cerca de 4h · certificado gratuito",
+          "feito": false
+        },
+        {
+          "titulo": "OpenAI · AI Foundations",
+          "texto": "60 a 75 min · selo gratuito (80% no quiz)",
+          "feito": false
+        },
+        {
+          "titulo": "Google Cloud · Introduction to Generative AI",
+          "texto": "45 min · selo do Google",
+          "feito": false
+        },
+        {
+          "titulo": "IBM · Artificial Intelligence Fundamentals",
+          "texto": "cerca de 10h · selo digital Credly",
+          "feito": false
+        },
+        {
+          "titulo": "Comenta 'SELO' para receber os links na DM",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 140,
+      "titulo": "[reels] Promessas de dev que eu não caio",
+      "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "taliacardosoa",
+          "link": "https://www.instagram.com/reel/DKFyrUGR8LY/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Promessas de dev que eu NÃO caio'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Lista rápida, 1 por cena, com sua reação",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual dessas você já ouviu?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 141,
+      "titulo": "[reels] Aprendendo na prática: array vs Set — conceitos que confundem",
+      "desc": "Série 'Aprendendo na prática' — conceito difícil explicado simples. Adaptar o crash course da inspiração (Python: list vs tuple, set vs dict) para JS/TS: array vs Set, == vs ===, let vs const ou map vs forEach. Formato curto, com exemplo de código na tela.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "vishakha.sadhwani",
+          "link": "https://www.instagram.com/reel/Df7eMBwxbLj/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Na entrevista: qual a diferença entre array e Set?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Explicação com analogia do dia a dia + código na tela",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'qual conceito confunde você?'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 142,
+      "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
+      "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "pam.dev",
+          "link": "https://www.instagram.com/reel/DKM5MrKt5fr/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook: 'Cadê as meninas da tecnologia?'",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 30,
+          "cena": "Rotina: café, trajeto, mesa de trabalho, código",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Fechamento: 'a gente precisa se apoiar'",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -5512,6 +6163,106 @@
         "tag": "reel",
         "fixed": true
       }
+    ],
+    "2026-12": [
+      {
+        "key": "slot1",
+        "title": "Dump do mês",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot2",
+        "title": "Um problema = uma solução",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot3",
+        "title": "Programa de estágio",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot4",
+        "title": "Trends",
+        "formato": "Reels",
+        "tag": "reel",
+        "fixed": true
+      },
+      {
+        "key": "slot5",
+        "title": "3 projetos para iniciantes",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot7",
+        "title": "Vídeos grátis que eu pagaria caro para ver",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot8",
+        "title": "Conteúdo para te deixar inteligente",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot9",
+        "title": "Vocabulário da programação (tech)",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot11",
+        "title": "Calendário de eventos do mês",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot12",
+        "title": "Verdades duras sobre programação",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot13",
+        "title": "Minha rotina como engenheira de software",
+        "formato": "Reels",
+        "tag": "reel",
+        "fixed": true
+      },
+      {
+        "key": "slot14",
+        "title": "Achadinhos de setup",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "slot15",
+        "title": "Coisas legais que aprendi ou fiz no último mês",
+        "formato": "Carousel",
+        "tag": "post",
+        "fixed": true
+      },
+      {
+        "key": "custommvzfmp7wggt8",
+        "title": "Divulgações",
+        "formato": "Reels",
+        "tag": "reel",
+        "fixed": true
+      }
     ]
   },
   "fixedRequiredPosts": [
@@ -5551,13 +6302,6 @@
       "fixed": true
     },
     {
-      "key": "slot6",
-      "title": "Um dia comigo no home office",
-      "formato": "Reels",
-      "tag": "reel",
-      "fixed": true
-    },
-    {
       "key": "slot7",
       "title": "Vídeos grátis que eu pagaria caro para ver",
       "formato": "Carousel",
@@ -5573,7 +6317,7 @@
     },
     {
       "key": "slot9",
-      "title": "Vocabulário da programação",
+      "title": "Vocabulário da programação (tech)",
       "formato": "Carousel",
       "tag": "post",
       "fixed": true
@@ -5594,7 +6338,7 @@
     },
     {
       "key": "slot13",
-      "title": "Minha rotina sendo engenheira de software",
+      "title": "Minha rotina como engenheira de software",
       "formato": "Reels",
       "tag": "reel",
       "fixed": true
@@ -5630,7 +6374,6 @@
       "slot3",
       "slot4",
       "slot5",
-      "slot6",
       "slot7",
       "slot8",
       "slot9",
@@ -5641,9 +6384,224 @@
       "slot15",
       "custommvzfmp7wggt8"
     ],
-    "effectiveFrom": "2026-12"
+    "effectiveFrom": "2027-01"
   },
   "requiredPostsHistory": [
+    {
+      "date": "2026-12-02T16:40:24.019Z",
+      "monthKey": "2026-12",
+      "items": [
+        {
+          "key": "slot1",
+          "title": "Dump do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot2",
+          "title": "Um problema = uma solução",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot3",
+          "title": "Programa de estágio",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot4",
+          "title": "Trends",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot5",
+          "title": "3 projetos para iniciantes",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot7",
+          "title": "Vídeos grátis que eu pagaria caro para ver",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot8",
+          "title": "Conteúdo para te deixar inteligente",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot9",
+          "title": "Vocabulário da programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot11",
+          "title": "Calendário de eventos do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot12",
+          "title": "Verdades duras sobre programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot13",
+          "title": "Minha rotina como engenheira de software",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot14",
+          "title": "Achadinhos de setup",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot15",
+          "title": "Coisas legais que aprendi ou fiz no último mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "custommvzfmp7wggt8",
+          "title": "Divulgações",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02T16:33:47.054Z",
+      "monthKey": "2026-12",
+      "items": [
+        {
+          "key": "slot1",
+          "title": "Dump do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot2",
+          "title": "Um problema = uma solução",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot3",
+          "title": "Programa de estágio",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot4",
+          "title": "Trends",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot5",
+          "title": "3 projetos para iniciantes",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot6",
+          "title": "Um dia comigo no home office",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": false
+        },
+        {
+          "key": "slot7",
+          "title": "Vídeos grátis que eu pagaria caro para ver",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot8",
+          "title": "Conteúdo para te deixar inteligente",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot9",
+          "title": "Vocabulário da programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot11",
+          "title": "Calendário de eventos do mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot12",
+          "title": "Verdades duras sobre programação",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot13",
+          "title": "Minha rotina como engenheira de software",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        },
+        {
+          "key": "slot14",
+          "title": "Achadinhos de setup",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "slot15",
+          "title": "Coisas legais que aprendi ou fiz no último mês",
+          "formato": "Carousel",
+          "tag": "post",
+          "fixed": true
+        },
+        {
+          "key": "custommvzfmp7wggt8",
+          "title": "Divulgações",
+          "formato": "Reels",
+          "tag": "reel",
+          "fixed": true
+        }
+      ]
+    },
     {
       "date": "2026-11-02T15:47:47.594Z",
       "monthKey": "2026-11",
@@ -7011,5 +7969,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-02T16:14:05.113Z"
+  "_updatedAt": "2026-12-07T21:56:02.800Z"
 }
