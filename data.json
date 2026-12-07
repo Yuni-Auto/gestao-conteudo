@@ -1123,7 +1123,7 @@
       ],
       "scenes": [],
       "data": "2026-12-07",
-      "status": "design",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1965,7 +1965,7 @@
       ],
       "scenes": [],
       "data": "2026-12-14",
-      "status": "design",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -2695,7 +2695,7 @@
       ],
       "scenes": [],
       "data": "",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3903,7 +3903,7 @@
       ],
       "scenes": [],
       "data": "2027-01-04",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4283,7 +4283,7 @@
       "titulo": "[carousel] 6 atributos HTML que quase ninguém usa",
       "desc": "Carrossel educacional, alto potencial de save. 6 atributos: multiple, translate=\"no\", download, spellcheck, accesskey e poster — 1 por slide, com exemplo real seu em cada um. Fecha com: 'qual você já conhecia?'",
       "data": "",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4397,7 +4397,7 @@
       "titulo": "[carousel] 5 coisas que eu criei no Claude e uso toda semana",
       "desc": "Carrossel com prints: capa de reel automática, roteiro no seu tom, revisão de código, cronograma de estudos e organização de ideias. Adaptar os workflows da inspiração (nutrição) para dev front-end.",
       "data": "",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4455,7 +4455,7 @@
       "titulo": "[carousel] 4 certificações gratuitas de IA para o currículo",
       "desc": "Card para o canal 'Cursos & Vagas'. 4 certificações gratuitas: Anthropic, OpenAI, Google Cloud e IBM, com duração e selo. ATENÇÃO: conferir os links antes de postar — o salvo não trazia os links no texto. CTA: comenta 'SELO' para receber os links na DM.",
       "data": "",
-      "status": "ideia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -7970,5 +7970,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T18:40:17.000Z"
+  "_updatedAt": "2026-12-07T18:52:21.000Z"
 }
