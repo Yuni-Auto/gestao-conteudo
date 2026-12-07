@@ -4405,102 +4405,6 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
-    },
-    {
-      "id": 143,
-      "titulo": "[reels] Trabalha com TI, então sabe tudo de computador",
-      "desc": "Humor dev relatable. Duas inspirações em uma: meme 'trabalha com TI, então sabe tudo de computador' + sátira de jargão (latência, concorrência, microserviço, k8s, TDD). Ideia: 'a primeira da família a ter um trabalho que ninguém sabe explicar, mas todo mundo pede ajuda com o celular'.",
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "tt"
-      ],
-      "formato": "Reels",
-      "inspiracoes": [
-        {
-          "creator": "lucysetup",
-          "link": "https://www.instagram.com/reel/DgN7OFOymCN/"
-        },
-        {
-          "creator": "dev.gbnunes",
-          "link": "https://www.instagram.com/reel/DaVUiVPIrHi/"
-        }
-      ],
-      "carouselLegenda": "",
-      "slides": [],
-      "scenes": [
-        {
-          "inicio": 0,
-          "fim": 3,
-          "cena": "Hook: texto na tela com jargão de dev passando rápido",
-          "feito": false
-        },
-        {
-          "inicio": 3,
-          "fim": 20,
-          "cena": "Você no PC, alguém da família pedindo ajuda com o celular",
-          "feito": false
-        },
-        {
-          "inicio": 20,
-          "fim": 30,
-          "cena": "Fechamento: 'eu faço front-end, não milagre'",
-          "feito": false
-        }
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "requiredTags": [],
-      "parceiroId": null,
-      "dificuldade": "2",
-      "eventoId": null
-    },
-    {
-      "id": 144,
-      "titulo": "[reels] Como estou me organizando para chegar aos 10k",
-      "desc": "Carreira + meta 10k até dezembro de 2027 (de 8.618 em 06/12/2026). 3 mudanças pequenas e reais que você está fazendo agora — conteúdo, rotina e comunidade. Tom de bastidor, não de promessa.",
-      "data": "",
-      "status": "ideia",
-      "plataformas": [
-        "ig",
-        "tt"
-      ],
-      "formato": "Reels",
-      "inspiracoes": [
-        {
-          "creator": "nauriescoto",
-          "link": "https://www.instagram.com/reel/DgRPbZARyk8/"
-        }
-      ],
-      "carouselLegenda": "",
-      "slides": [],
-      "scenes": [
-        {
-          "inicio": 0,
-          "fim": 3,
-          "cena": "Hook: 'Como estou me organizando pra chegar aos 10k'",
-          "feito": false
-        },
-        {
-          "inicio": 3,
-          "fim": 30,
-          "cena": "3 mudanças, 1 por cena",
-          "feito": false
-        },
-        {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'me acompanha que eu vou mostrando'",
-          "feito": false
-        }
-      ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
-      "requiredTags": [],
-      "parceiroId": null,
-      "dificuldade": "2",
-      "eventoId": null
     }
   ],
   "partners": [
@@ -7826,5 +7730,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T02:40:15.356Z"
+  "_updatedAt": "2026-12-07T02:44:00.000Z"
 }
