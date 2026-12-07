@@ -1091,18 +1091,33 @@
       "carouselLegenda": "",
       "slides": [
         {
-          "titulo": "",
-          "texto": "",
+          "titulo": "Eventos tech/geek anuais que amo ir",
+          "texto": "Agora que trabalho na área e tenho condições de ir",
           "feito": false
         },
         {
-          "titulo": "",
-          "texto": "",
+          "titulo": "TDC",
+          "texto": "(Setembro)",
           "feito": false
         },
         {
-          "titulo": "",
-          "texto": "",
+          "titulo": "Programaria Summit",
+          "texto": "(Outubro)",
+          "feito": false
+        },
+        {
+          "titulo": "Womakers Code",
+          "texto": "Encontro de Mulheres e Carreira em Tecnologia (Setembro/Outubro)",
+          "feito": false
+        },
+        {
+          "titulo": "Anime Friends",
+          "texto": "(Julho)",
+          "feito": false
+        },
+        {
+          "titulo": "CCXP",
+          "texto": "(Dezembro)",
           "feito": false
         }
       ],
@@ -7850,5 +7865,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T18:02:19.540Z"
+  "_updatedAt": "2026-12-07T18:10:05.000Z"
 }
