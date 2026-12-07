@@ -428,7 +428,7 @@
       "id": 21,
       "titulo": "[reels] Ninguém vai te querer estudando igual um doido desse jeito, vdd não quisero",
       "desc": "",
-      "data": "2026-12-04",
+      "data": "",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -1595,11 +1595,10 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-06",
+      "data": "2026-12-12",
       "status": "design",
       "plataformas": [
-        "ig",
-        "tt"
+        "ig"
       ],
       "formato": "Carousel",
       "inspiracoes": [
@@ -1608,14 +1607,8 @@
           "link": "https://www.instagram.com/p/DW9J67XEcXV/?igsh=MnozcGhoeDhjdDV2"
         }
       ],
-      "plataformasDatas": {
-        "ig": "2026-12-06",
-        "tt": "2026-12-06"
-      },
-      "plataformasStatus": {
-        "ig": "design",
-        "tt": "design"
-      },
+      "plataformasDatas": null,
+      "plataformasStatus": null,
       "requiredTags": [
         "slot7",
         "slot8"
@@ -4062,7 +4055,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-05",
+      "data": "2026-12-07",
       "status": "afazer",
       "plataformas": [
         "ig",
@@ -7402,5 +7395,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T00:23:34.888Z"
+  "_updatedAt": "2026-12-07T00:28:16.426Z"
 }
