@@ -4047,6 +4047,36 @@
       "parceiroId": null,
       "dificuldade": "3",
       "eventoId": null
+    },
+    {
+      "id": 134,
+      "titulo": "[reels] Engenheira de Software fora do escritório",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-05",
+      "status": "afazer",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -7372,5 +7402,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-04T16:58:08.266Z"
+  "_updatedAt": "2026-12-07T00:23:34.888Z"
 }
