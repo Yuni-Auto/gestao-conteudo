@@ -1093,7 +1093,7 @@
         {
           "titulo": "Eventos tech/geek anuais que amo ir",
           "texto": "Agora que trabalho na área e tenho condições de ir",
-          "feito": false
+          "feito": true
         },
         {
           "titulo": "TDC",
@@ -1103,7 +1103,7 @@
         {
           "titulo": "Programaria Summit",
           "texto": "(Outubro)",
-          "feito": false
+          "feito": true
         },
         {
           "titulo": "Womakers Code",
@@ -1113,7 +1113,7 @@
         {
           "titulo": "Anime Friends",
           "texto": "(Julho)",
-          "feito": false
+          "feito": true
         },
         {
           "titulo": "CCXP",
@@ -1123,10 +1123,9 @@
       ],
       "scenes": [],
       "data": "2026-12-07",
-      "status": "criado_ia",
+      "status": "publicada",
       "plataformas": [
-        "ig",
-        "tt"
+        "ig"
       ],
       "formato": "Carousel",
       "inspiracoes": [],
@@ -4210,7 +4209,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-07",
+      "data": "2026-12-08",
       "status": "editando",
       "plataformas": [
         "ig",
@@ -7970,5 +7969,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T19:01:17.708Z"
+  "_updatedAt": "2026-12-07T21:56:02.800Z"
 }
