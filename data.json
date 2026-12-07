@@ -1943,6 +1943,11 @@
       "carouselLegenda": "",
       "slides": [
         {
+          "titulo": "Como uso a IA no meu dia a dia",
+          "texto": "Trabalhando como Front-end",
+          "feito": false
+        },
+        {
           "titulo": "Criação de uma interface",
           "texto": "",
           "feito": false
@@ -7865,5 +7870,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T18:12:43.807Z"
+  "_updatedAt": "2026-12-07T18:14:11.000Z"
 }
