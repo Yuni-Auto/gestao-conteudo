@@ -1098,7 +1098,7 @@
         {
           "titulo": "TDC",
           "texto": "(Setembro)",
-          "feito": false
+          "feito": true
         },
         {
           "titulo": "Programaria Summit",
@@ -1108,7 +1108,7 @@
         {
           "titulo": "Womakers Code",
           "texto": "Encontro de Mulheres e Carreira em Tecnologia (Setembro/Outubro)",
-          "feito": false
+          "feito": true
         },
         {
           "titulo": "Anime Friends",
@@ -1118,12 +1118,12 @@
         {
           "titulo": "CCXP",
           "texto": "(Dezembro)",
-          "feito": false
+          "feito": true
         }
       ],
       "scenes": [],
       "data": "2026-12-07",
-      "status": "revisado_ia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1965,7 +1965,7 @@
       ],
       "scenes": [],
       "data": "2026-12-14",
-      "status": "revisado_ia",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -7970,5 +7970,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T19:00:08.000Z"
+  "_updatedAt": "2026-12-07T19:01:17.708Z"
 }
