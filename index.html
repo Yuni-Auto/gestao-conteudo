@@ -469,6 +469,7 @@
   .st-roteiro        { background: #fce8f0; color: #a8224a; } .st-roteiro .status-dot        { background: #e84478; }
   .st-roteiro-ia     { background: #e0f2f1; color: #0b6b6b; } .st-roteiro-ia .status-dot     { background: #0ea5a4; }
   .st-criado-ia      { background: #dff3f8; color: #075e75; } .st-criado-ia .status-dot      { background: #0891b2; }
+  .st-revisado-ia    { background: #f1f8e9; color: #3f6212; } .st-revisado-ia .status-dot    { background: #65a30d; }
   .st-gravando       { background: #e4f7ee; color: #1a6b40; } .st-gravando .status-dot       { background: #2dbe6c; }
   .st-editando       { background: #f0eafe; color: #5b30b8; } .st-editando .status-dot       { background: #9b70e8; }
   .st-legenda        { background: #e5eefe; color: #2a4db0; } .st-legenda .status-dot        { background: #5882e8; }
@@ -3464,6 +3465,7 @@ const ALL_STATUS = [
   { key:'roteiro',    label:'Escrevendo roteiro',   cls:'st-roteiro',    dot:'#e84478', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'roteiro_ia', label:'Roteiro feito pela IA', cls:'st-roteiro-ia', dot:'#0ea5a4', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'criado_ia',  label:'Criado pela IA',     cls:'st-criado-ia',  dot:'#0891b2', group:'progress', formats: null },
+  { key:'revisado_ia', label:'Revisado pela IA',  cls:'st-revisado-ia', dot:'#65a30d', group:'progress', formats: null },
   { key:'gravando',   label:'Gravando',             cls:'st-gravando',   dot:'#2dbe6c', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'editando',   label:'Editando',             cls:'st-editando',   dot:'#9b70e8', group:'progress', formats: ['Reels','Story','Live','Shorts'] },
   { key:'legenda',    label:'Escrevendo legenda',   cls:'st-legenda',    dot:'#5882e8', group:'progress', formats: null },

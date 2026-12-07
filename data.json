@@ -1123,7 +1123,7 @@
       ],
       "scenes": [],
       "data": "2026-12-07",
-      "status": "criado_ia",
+      "status": "revisado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1965,7 +1965,7 @@
       ],
       "scenes": [],
       "data": "2026-12-14",
-      "status": "criado_ia",
+      "status": "revisado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -7970,5 +7970,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-07T18:52:21.000Z"
+  "_updatedAt": "2026-12-07T19:00:08.000Z"
 }
