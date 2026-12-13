@@ -573,6 +573,44 @@
   .retro-empty { font-size: 12px; color: var(--text-3); }
   .retro-year-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; width: 26px; height: 26px; cursor: pointer; color: var(--text-2); font-size: 15px; line-height: 1; }
   .retro-year-btn:hover { background: var(--bg); color: var(--text); }
+  /* ── Financeiro ── */
+  .fin-year { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+  .fin-year button { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; width: 26px; height: 26px; cursor: pointer; color: var(--text-2); font-size: 15px; line-height: 1; }
+  .fin-year button:hover { background: var(--bg); color: var(--text); }
+  .fin-pos { color: #2f9e6e; }
+  .fin-neg { color: #e8445a; }
+  .fin-stat-sub { font-size: 11.5px; color: var(--text-3); margin-top: 3px; }
+  .fin-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; }
+  @media (max-width: 900px) { .fin-grid { grid-template-columns: 1fr; } }
+  .fin-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .fin-table th { text-align: left; font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: .04em; padding: 9px 18px; border-bottom: 1px solid var(--border); }
+  .fin-table td { padding: 10px 18px; border-bottom: 1px solid var(--border); color: var(--text-2); }
+  .fin-table tr:last-child td { border-bottom: none; }
+  .fin-table td.num, .fin-table th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .fin-table tbody tr.fin-click { cursor: pointer; }
+  .fin-table tbody tr.fin-click:hover td { background: var(--bg); }
+  .fin-desc { color: var(--text); font-weight: 500; }
+  .fin-table .fin-pos { color: #2f9e6e; }
+  .fin-table .fin-neg { color: #e8445a; }
+  .fin-muted { color: var(--text-3); font-size: 12px; }
+  .fin-pill { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .fin-pill.ok { background: rgba(47, 158, 110, .12); color: #2f9e6e; }
+  .fin-pill.wait { background: rgba(232, 160, 40, .14); color: #b7791f; }
+  .fin-bars { padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; }
+  .fin-bar-row { font-size: 12.5px; }
+  .fin-bar-top { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 4px; color: var(--text-2); }
+  .fin-bar-top strong { color: var(--text); font-variant-numeric: tabular-nums; }
+  .fin-bar-track { height: 6px; border-radius: 999px; background: var(--bg); overflow: hidden; }
+  .fin-bar-fill { height: 100%; border-radius: inherit; background: #5b50c8; }
+  .fin-bar-fill.neg { background: #e8445a; }
+  .fin-filter { display: inline-flex; gap: 4px; }
+  .fin-filter button { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 4px 11px; font-size: 12px; cursor: pointer; color: var(--text-2); }
+  .fin-filter button.active { background: #5b50c8; border-color: #5b50c8; color: #fff; }
+  .fin-empty { padding: 22px 18px; font-size: 13px; color: var(--text-3); text-align: center; }
+  .fin-type-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .fin-type-toggle button { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 9px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--text-2); }
+  .fin-type-toggle button.active.receita { background: rgba(47, 158, 110, .12); border-color: #2f9e6e; color: #2f9e6e; }
+  .fin-type-toggle button.active.despesa { background: rgba(232, 68, 90, .1); border-color: #e8445a; color: #e8445a; }
   .analytics-row-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; }
   .analytics-row-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .analytics-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
@@ -1645,6 +1683,53 @@
   </div>
 
     <!-- Placeholder view for menu items without functionality yet -->
+    <!-- Financeiro view -->
+    <div id="view-financeiro" style="display:none; flex-direction:column; flex:1;">
+      <div class="topbar">
+        <div class="topbar-title">💰 Financeiro</div>
+        <div class="topbar-actions">
+          <div class="fin-year">
+            <button type="button" onclick="changeFinYear(-1)" aria-label="Ano anterior">&#8249;</button>
+            <span id="fin-year-label"></span>
+            <button type="button" onclick="changeFinYear(1)" aria-label="Próximo ano">&#8250;</button>
+          </div>
+          <button class="btn btn-primary" onclick="openFinanceModal()">+ Novo lançamento</button>
+        </div>
+      </div>
+
+      <div class="stats-row" style="grid-template-columns: repeat(4, 1fr);">
+        <div class="stat-card"><div class="stat-label">Receitas</div><div class="stat-value fin-pos" id="fin-stat-rec">R$ 0</div><div class="fin-stat-sub" id="fin-stat-rec-sub"></div></div>
+        <div class="stat-card"><div class="stat-label">Despesas</div><div class="stat-value fin-neg" id="fin-stat-desp">R$ 0</div><div class="fin-stat-sub" id="fin-stat-desp-sub"></div></div>
+        <div class="stat-card"><div class="stat-label">Saldo</div><div class="stat-value" id="fin-stat-saldo">R$ 0</div><div class="fin-stat-sub">receitas − despesas</div></div>
+        <div class="stat-card"><div class="stat-label">A receber</div><div class="stat-value" id="fin-stat-prev">R$ 0</div><div class="fin-stat-sub" id="fin-stat-prev-sub"></div></div>
+      </div>
+
+      <div class="content-area">
+        <div class="fin-grid">
+          <div class="analytics-card">
+            <div class="analytics-card-header"><div class="analytics-card-title">📅 Mês a mês</div></div>
+            <div id="fin-months"></div>
+          </div>
+          <div class="analytics-card">
+            <div class="analytics-card-header"><div class="analytics-card-title">🧭 De onde vem e para onde vai</div></div>
+            <div id="fin-cats"></div>
+          </div>
+        </div>
+
+        <div class="analytics-card">
+          <div class="analytics-card-header">
+            <div class="analytics-card-title">🧾 Lançamentos</div>
+            <div class="fin-filter" id="fin-filter">
+              <button type="button" data-f="todos" class="active" onclick="setFinFilter('todos')">Todos</button>
+              <button type="button" data-f="receita" onclick="setFinFilter('receita')">Receitas</button>
+              <button type="button" data-f="despesa" onclick="setFinFilter('despesa')">Despesas</button>
+            </div>
+          </div>
+          <div id="fin-list"></div>
+        </div>
+      </div>
+    </div>
+
     <div class="placeholder-wrap" id="view-placeholder" style="display:none;">
       <div class="placeholder-panel">
         <div class="placeholder-icon" id="ph-icon">🗝️</div>
@@ -2648,6 +2733,68 @@
   </div>
 </div>
 
+<!-- Financeiro: lançamento -->
+<div class="modal-overlay" id="finance-modal" onclick="handleOverlayClick(event,'finance-modal')">
+  <div class="modal" style="max-width:520px;">
+    <div class="modal-hero">
+      <div class="modal-title-text" id="finance-modal-title">Novo lançamento</div>
+    </div>
+    <div class="modal-body" style="padding:20px 22px;">
+      <div class="form-group">
+        <div class="fin-type-toggle">
+          <button type="button" class="receita" id="f-tipo-receita" onclick="setFinModalTipo('receita')">↑ Receita</button>
+          <button type="button" class="despesa" id="f-tipo-despesa" onclick="setFinModalTipo('despesa')">↓ Despesa</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Descrição</label>
+        <input class="form-input" id="f-descricao" placeholder="Ex: Comissão Amazon — nov/26" />
+      </div>
+      <div class="nf-meta-grid" style="grid-template-columns:1fr 1fr; margin-top:0;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Valor (R$)</label>
+          <input class="form-input" id="f-valor" type="number" min="0" step="0.01" placeholder="0,00" />
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" id="f-data-label">Data</label>
+          <input class="form-input" id="f-data" type="date" />
+        </div>
+      </div>
+      <div class="nf-meta-grid" style="grid-template-columns:1fr 1fr; margin-top:14px;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Categoria</label>
+          <select class="form-input" id="f-categoria" onchange="updateFinModalHints()"></select>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Status</label>
+          <select class="form-input" id="f-status"></select>
+        </div>
+      </div>
+      <div class="form-group" id="f-parceiro-row" style="margin-top:14px;">
+        <label class="form-label">Marca / parceiro (opcional)</label>
+        <select class="form-input" id="f-parceiro"></select>
+      </div>
+      <div class="form-group" id="f-palestra-row" style="margin-top:14px; display:none;">
+        <label class="form-label">Palestra (opcional)</label>
+        <select class="form-input" id="f-palestra"></select>
+      </div>
+      <div class="form-group" style="margin-top:14px; margin-bottom:0;">
+        <label class="form-label">Notas</label>
+        <textarea class="form-input" id="f-notas" rows="2" placeholder="Opcional"></textarea>
+      </div>
+    </div>
+    <div class="new-modal-footer">
+      <div class="new-modal-footer-actions" style="justify-content:space-between;">
+        <button class="btn" id="f-delete-btn" onclick="deleteFinanceEntry()" style="display:none; color:#e8445a; border-color:#fcd0d7;">Excluir</button>
+        <div style="display:flex; gap:7px; margin-left:auto;">
+          <button class="btn" onclick="closeFinanceModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveFinanceEntry()">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- Produção do evento: cenas e posts vinculados -->
 <div class="modal-overlay" id="evprod-modal" onclick="handleOverlayClick(event,'evprod-modal')">
   <div class="modal" style="max-width:680px;">
@@ -3150,7 +3297,7 @@ function setSyncStatus(state, msg) {
 /* Reúne todos os datasets num único objeto pra salvar em um arquivo só */
 function collectAllData() {
   return {
-    posts, partners, collaborations, lectures, guidelines, analyticsOverrides, analyticsGoals, brainstormNotes, inspirations, inspTipos: INSP_TIPOS,
+    posts, partners, collaborations, lectures, finances, guidelines, analyticsOverrides, analyticsGoals, brainstormNotes, inspirations, inspTipos: INSP_TIPOS,
     requiredPostsByMonth, fixedRequiredPosts, annualRequiredPostsByYear, fixedAnnualRequiredPosts,
     requiredPostRecurrence,
     requiredPostsHistory: loadStrategyHistory(), productionTimes, platHoras, platDias,
@@ -3179,6 +3326,11 @@ function applyRemoteData(data) {
     lectures = data.lectures;
     nextLectureId = lectures.length ? Math.max(...lectures.map(l => Number(l.id) || 0)) + 1 : 1;
     localStorage.setItem(LECTURES_STORAGE_KEY, JSON.stringify(lectures));
+  }
+  if (Array.isArray(data.finances)) {
+    finances = data.finances;
+    nextFinanceId = finances.length ? Math.max(...finances.map(f => Number(f.id) || 0)) + 1 : 1;
+    localStorage.setItem(FINANCES_STORAGE_KEY, JSON.stringify(finances));
   }
   if (Array.isArray(data.guidelines)) {
     guidelines = data.guidelines;
@@ -3485,6 +3637,7 @@ function importLocalBackup(event) {
       Array.isArray(data.posts) ? `${data.posts.length} posts` : null,
       Array.isArray(data.partners) ? `${data.partners.length} parceiros` : null,
       Array.isArray(data.lectures) ? `${data.lectures.length} palestras` : null,
+      Array.isArray(data.finances) ? `${data.finances.length} lançamentos financeiros` : null,
       Array.isArray(data.brainstormNotes) ? `${data.brainstormNotes.length} notas de brainstorm` : null,
     ].filter(Boolean).join(', ');
     const ok = confirm(
@@ -10045,8 +10198,239 @@ function renderBarChart(id, data, key, color) {
 /* ─── Misc ──────────────────────────────────────────────────────────────── */
 const PLACEHOLDER_META = {
   parceiros:     { icon:'💼', title:'Parceiros',         text:'Em breve você vai poder acompanhar marcas e parceiros comerciais por aqui.' },
-  financeiro:    { icon:'💰', title:'Financeiro',        text:'Em breve você vai poder acompanhar receitas, pagamentos e resultados financeiros por aqui.' },
 };
+
+/* ─── Financeiro ──────────────────────────────────────────────────────────
+   Lançamentos de receita e despesa. Afiliados: um lançamento por mês.
+   Status: "confirmado" (recebido/pago) ou "previsto" (a receber/a pagar). */
+const FINANCES_STORAGE_KEY = 'content-manager-finances-v1';
+const FIN_CATEGORIAS = {
+  receita: ['Parceria paga', 'Afiliados', 'Palestra / cachê', 'Outros'],
+  despesa: ['Equipamento', 'Ferramentas e assinaturas', 'Cursos', 'Eventos e viagens', 'Outros'],
+};
+const FIN_STATUS_LABEL = {
+  receita: { confirmado: 'Recebido', previsto: 'A receber' },
+  despesa: { confirmado: 'Pago', previsto: 'A pagar' },
+};
+function loadFinances() {
+  try {
+    const saved = localStorage.getItem(FINANCES_STORAGE_KEY);
+    const parsed = saved ? JSON.parse(saved) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (e) { return []; }
+}
+let finances = loadFinances();
+let nextFinanceId = finances.length ? Math.max(...finances.map(f => Number(f.id) || 0)) + 1 : 1;
+let finYear = new Date().getFullYear();
+let finFilter = 'todos';
+let editingFinanceId = null;
+let finModalTipo = 'receita';
+
+function saveFinancesData() {
+  localStorage.setItem(FINANCES_STORAGE_KEY, JSON.stringify(finances));
+  if (typeof touchLocalTimestamp === 'function') touchLocalTimestamp();
+  scheduleCloudSync();
+}
+function fmtBRL(v) {
+  return (Number(v) || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+function finYearEntries() {
+  const y = String(finYear);
+  return finances.filter(f => String(f.data || '').slice(0, 4) === y);
+}
+function changeFinYear(dir) { finYear += dir; renderFinances(); }
+function setFinFilter(f) {
+  finFilter = f;
+  document.querySelectorAll('#fin-filter button').forEach(b => b.classList.toggle('active', b.dataset.f === f));
+  renderFinList();
+}
+
+function renderFinances() {
+  const label = document.getElementById('fin-year-label');
+  if (!label) return;
+  label.textContent = finYear;
+  const list = finYearEntries();
+  const sum = (arr) => arr.reduce((s, f) => s + (Number(f.valor) || 0), 0);
+  const rec = list.filter(f => f.tipo === 'receita');
+  const desp = list.filter(f => f.tipo === 'despesa');
+  const recOk = sum(rec.filter(f => f.status !== 'previsto'));
+  const despOk = sum(desp.filter(f => f.status !== 'previsto'));
+  const recPrev = sum(rec.filter(f => f.status === 'previsto'));
+  const despPrev = sum(desp.filter(f => f.status === 'previsto'));
+  const saldo = recOk - despOk;
+
+  document.getElementById('fin-stat-rec').textContent = fmtBRL(recOk);
+  document.getElementById('fin-stat-rec-sub').textContent = `recebido em ${finYear}`;
+  document.getElementById('fin-stat-desp').textContent = fmtBRL(despOk);
+  document.getElementById('fin-stat-desp-sub').textContent = despPrev ? `+ ${fmtBRL(despPrev)} a pagar` : `pago em ${finYear}`;
+  const saldoEl = document.getElementById('fin-stat-saldo');
+  saldoEl.textContent = fmtBRL(saldo);
+  saldoEl.className = 'stat-value ' + (saldo > 0 ? 'fin-pos' : saldo < 0 ? 'fin-neg' : '');
+  document.getElementById('fin-stat-prev').textContent = fmtBRL(recPrev);
+  const nPrev = rec.filter(f => f.status === 'previsto').length;
+  document.getElementById('fin-stat-prev-sub').textContent = nPrev ? `${nPrev} ${nPrev === 1 ? 'lançamento' : 'lançamentos'}` : 'nada pendente';
+
+  renderFinMonths(list);
+  renderFinCats(list);
+  renderFinList();
+}
+
+function renderFinMonths(list) {
+  const el = document.getElementById('fin-months');
+  const names = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+  const rows = names.map((n, i) => {
+    const m = list.filter(f => Number(String(f.data).slice(5, 7)) === i + 1 && f.status !== 'previsto');
+    const r = m.filter(f => f.tipo === 'receita').reduce((s, f) => s + (Number(f.valor) || 0), 0);
+    const d = m.filter(f => f.tipo === 'despesa').reduce((s, f) => s + (Number(f.valor) || 0), 0);
+    return { n, r, d };
+  }).filter(x => x.r || x.d);
+  if (!rows.length) { el.innerHTML = `<div class="fin-empty">Nenhum valor recebido ou pago em ${finYear}.</div>`; return; }
+  el.innerHTML = `<table class="fin-table"><thead><tr><th>Mês</th><th class="num">Receitas</th><th class="num">Despesas</th><th class="num">Saldo</th></tr></thead><tbody>
+    ${rows.map(x => { const s = x.r - x.d; return `<tr><td class="fin-desc">${x.n}</td><td class="num fin-pos">${x.r ? fmtBRL(x.r) : '—'}</td><td class="num fin-neg">${x.d ? fmtBRL(x.d) : '—'}</td><td class="num ${s > 0 ? 'fin-pos' : s < 0 ? 'fin-neg' : ''}"><strong>${fmtBRL(s)}</strong></td></tr>`; }).join('')}
+  </tbody></table>`;
+}
+
+function renderFinCats(list) {
+  const el = document.getElementById('fin-cats');
+  const ok = list.filter(f => f.status !== 'previsto');
+  const group = (tipo) => {
+    const g = {};
+    ok.filter(f => f.tipo === tipo).forEach(f => { const k = f.categoria || 'Outros'; g[k] = (g[k] || 0) + (Number(f.valor) || 0); });
+    return Object.entries(g).sort((a, b) => b[1] - a[1]);
+  };
+  const rec = group('receita'), desp = group('despesa');
+  if (!rec.length && !desp.length) { el.innerHTML = `<div class="fin-empty">As categorias aparecem quando houver valores recebidos ou pagos.</div>`; return; }
+  const max = Math.max(...rec.map(x => x[1]), ...desp.map(x => x[1]), 1);
+  const bar = ([k, v], neg) => `<div class="fin-bar-row"><div class="fin-bar-top"><span>${escapeHtml(k)}</span><strong>${fmtBRL(v)}</strong></div><div class="fin-bar-track"><div class="fin-bar-fill${neg ? ' neg' : ''}" style="width:${Math.max(3, Math.round(v / max * 100))}%"></div></div></div>`;
+  el.innerHTML = `<div class="fin-bars">
+    ${rec.length ? `<div class="fin-muted">↑ Receitas</div>${rec.map(x => bar(x, false)).join('')}` : ''}
+    ${desp.length ? `<div class="fin-muted" style="margin-top:6px;">↓ Despesas</div>${desp.map(x => bar(x, true)).join('')}` : ''}
+  </div>`;
+}
+
+function finLinkedName(f) {
+  if (f.parceiroId) { const p = partners.find(x => String(x.id) === String(f.parceiroId)); if (p) return p.marca; }
+  if (f.palestraId) { const l = lectures.find(x => String(x.id) === String(f.palestraId)); if (l) return l.evento; }
+  return '';
+}
+function renderFinList() {
+  const el = document.getElementById('fin-list');
+  if (!el) return;
+  const list = finYearEntries()
+    .filter(f => finFilter === 'todos' || f.tipo === finFilter)
+    .sort((a, b) => String(b.data).localeCompare(String(a.data)) || (b.id - a.id));
+  if (!list.length) {
+    el.innerHTML = `<div class="fin-empty">Nenhum lançamento em ${finYear}. Clique em <strong>+ Novo lançamento</strong> para começar.</div>`;
+    return;
+  }
+  el.innerHTML = `<table class="fin-table"><thead><tr><th>Data</th><th>Descrição</th><th>Categoria</th><th>Status</th><th class="num">Valor</th></tr></thead><tbody>
+    ${list.map(f => {
+      const d = String(f.data || '');
+      const dataBR = d ? `${d.slice(8, 10)}/${d.slice(5, 7)}` : '—';
+      const linked = finLinkedName(f);
+      const st = (FIN_STATUS_LABEL[f.tipo] || FIN_STATUS_LABEL.receita)[f.status === 'previsto' ? 'previsto' : 'confirmado'];
+      const sign = f.tipo === 'despesa' ? '−' : '+';
+      return `<tr class="fin-click" onclick="openFinanceModal(${f.id})">
+        <td>${dataBR}</td>
+        <td><div class="fin-desc">${escapeHtml(f.descricao || '(sem descrição)')}</div>${linked ? `<div class="fin-muted">${escapeHtml(linked)}</div>` : ''}</td>
+        <td>${escapeHtml(f.categoria || '—')}</td>
+        <td><span class="fin-pill ${f.status === 'previsto' ? 'wait' : 'ok'}">${st}</span></td>
+        <td class="num ${f.tipo === 'despesa' ? 'fin-neg' : 'fin-pos'}"><strong>${sign} ${fmtBRL(f.valor)}</strong></td>
+      </tr>`;
+    }).join('')}
+  </tbody></table>`;
+}
+
+function setFinModalTipo(tipo, keepCategoria) {
+  finModalTipo = tipo;
+  document.getElementById('f-tipo-receita').classList.toggle('active', tipo === 'receita');
+  document.getElementById('f-tipo-despesa').classList.toggle('active', tipo === 'despesa');
+  const cat = document.getElementById('f-categoria');
+  const prev = cat.value;
+  cat.innerHTML = FIN_CATEGORIAS[tipo].map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+  if (keepCategoria && FIN_CATEGORIAS[tipo].includes(keepCategoria)) cat.value = keepCategoria;
+  else if (FIN_CATEGORIAS[tipo].includes(prev)) cat.value = prev;
+  const st = document.getElementById('f-status');
+  const prevSt = st.value;
+  st.innerHTML = `<option value="confirmado">${FIN_STATUS_LABEL[tipo].confirmado}</option><option value="previsto">${FIN_STATUS_LABEL[tipo].previsto}</option>`;
+  if (prevSt) st.value = prevSt;
+  updateFinModalHints();
+}
+function updateFinModalHints() {
+  const cat = document.getElementById('f-categoria').value;
+  const isRec = finModalTipo === 'receita';
+  document.getElementById('f-palestra-row').style.display = isRec && cat === 'Palestra / cachê' ? '' : 'none';
+  document.getElementById('f-parceiro-row').style.display = isRec && cat !== 'Palestra / cachê' ? '' : 'none';
+  document.getElementById('f-descricao').placeholder = cat === 'Afiliados' ? 'Ex: Comissão Amazon — nov/26'
+    : cat === 'Parceria paga' ? 'Ex: Rocketseat — mensalidade dez/26'
+    : cat === 'Palestra / cachê' ? 'Ex: Cachê TDC 2026'
+    : isRec ? 'Ex: Mentoria' : 'Ex: Microfone novo';
+  document.getElementById('f-data-label').textContent = cat === 'Afiliados' ? 'Data (mês de referência)' : 'Data';
+}
+function openFinanceModal(id) {
+  const f = id != null ? finances.find(x => x.id === id) : null;
+  editingFinanceId = f ? f.id : null;
+  document.getElementById('finance-modal-title').textContent = f ? 'Editar lançamento' : 'Novo lançamento';
+  document.getElementById('f-parceiro').innerHTML = '<option value="">—</option>' +
+    partners.map(p => `<option value="${p.id}">${escapeHtml(p.marca || '')}</option>`).join('');
+  document.getElementById('f-palestra').innerHTML = '<option value="">—</option>' +
+    lectures.slice().sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')))
+      .map(l => `<option value="${l.id}">${escapeHtml(l.evento || '')}${l.data ? ' — ' + l.data.slice(8, 10) + '/' + l.data.slice(5, 7) + '/' + l.data.slice(2, 4) : ''}</option>`).join('');
+  document.getElementById('f-status').innerHTML = '';
+  setFinModalTipo(f ? f.tipo : 'receita', f ? f.categoria : null);
+  document.getElementById('f-descricao').value = f ? (f.descricao || '') : '';
+  document.getElementById('f-valor').value = f ? (Number(f.valor) || '') : '';
+  const today = new Date();
+  const iso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+  document.getElementById('f-data').value = f ? (f.data || '') : iso;
+  document.getElementById('f-status').value = f && f.status === 'previsto' ? 'previsto' : 'confirmado';
+  document.getElementById('f-parceiro').value = f && f.parceiroId ? String(f.parceiroId) : '';
+  document.getElementById('f-palestra').value = f && f.palestraId ? String(f.palestraId) : '';
+  document.getElementById('f-notas').value = f ? (f.notas || '') : '';
+  document.getElementById('f-delete-btn').style.display = f ? '' : 'none';
+  document.getElementById('finance-modal').classList.add('open');
+  setTimeout(() => document.getElementById('f-descricao').focus(), 50);
+}
+function closeFinanceModal() {
+  document.getElementById('finance-modal').classList.remove('open');
+  editingFinanceId = null;
+}
+function saveFinanceEntry() {
+  const descricao = document.getElementById('f-descricao').value.trim();
+  const valor = parseFloat(String(document.getElementById('f-valor').value).replace(',', '.'));
+  const data = document.getElementById('f-data').value;
+  if (!descricao) { alert('Preencha a descrição.'); return; }
+  if (!(valor > 0)) { alert('Informe um valor maior que zero.'); return; }
+  if (!data) { alert('Informe a data.'); return; }
+  const categoria = document.getElementById('f-categoria').value;
+  const isRec = finModalTipo === 'receita';
+  const entry = {
+    id: editingFinanceId != null ? editingFinanceId : nextFinanceId++,
+    tipo: finModalTipo,
+    descricao,
+    valor: Math.round(valor * 100) / 100,
+    data,
+    categoria,
+    status: document.getElementById('f-status').value === 'previsto' ? 'previsto' : 'confirmado',
+    parceiroId: isRec && categoria !== 'Palestra / cachê' && document.getElementById('f-parceiro').value ? Number(document.getElementById('f-parceiro').value) : null,
+    palestraId: isRec && categoria === 'Palestra / cachê' && document.getElementById('f-palestra').value ? Number(document.getElementById('f-palestra').value) : null,
+    notas: document.getElementById('f-notas').value.trim(),
+  };
+  if (editingFinanceId != null) finances = finances.map(f => f.id === editingFinanceId ? entry : f);
+  else finances.push(entry);
+  saveFinancesData();
+  if (String(data).slice(0, 4) !== String(finYear)) finYear = Number(String(data).slice(0, 4)) || finYear;
+  closeFinanceModal();
+  renderFinances();
+}
+function deleteFinanceEntry() {
+  if (editingFinanceId == null) return;
+  if (!confirm('Excluir este lançamento?')) return;
+  finances = finances.filter(f => f.id !== editingFinanceId);
+  saveFinancesData();
+  closeFinanceModal();
+  renderFinances();
+}
 
 /* ─── Brainstorm Board ──────────────────────────────────────────────────── */
 const BRAINSTORM_STORAGE_KEY = 'content-manager-brainstorm-v1';
@@ -10739,6 +11123,7 @@ function setMainNav(btn) {
   const brainstorm = document.getElementById('view-brainstorm');
   const inspiracoes = document.getElementById('view-inspiracoes');
   const colaboracoes = document.getElementById('view-colaboracoes');
+  const financeiro = document.getElementById('view-financeiro');
 
   home.style.display = 'none';
   gestao.style.display = 'none';
@@ -10749,6 +11134,7 @@ function setMainNav(btn) {
   brainstorm.style.display = 'none';
   inspiracoes.style.display = 'none';
   colaboracoes.style.display = 'none';
+  if (financeiro) financeiro.style.display = 'none';
 
   if (view === 'home') {
     home.style.display = 'flex';
@@ -10774,6 +11160,9 @@ function setMainNav(btn) {
   } else if (view === 'colaboracoes') {
     colaboracoes.style.display = 'flex';
     renderCollabs();
+  } else if (view === 'financeiro' && financeiro) {
+    financeiro.style.display = 'flex';
+    renderFinances();
   } else {
     placeholder.style.display = '';
     const meta = PLACEHOLDER_META[view] || { icon:'🔧', title:'Em construção', text:'Essa funcionalidade ainda está em construção.' };
