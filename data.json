@@ -1974,7 +1974,7 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-21",
+      "data": "",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -4241,7 +4241,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-14",
+      "data": "2026-12-21",
       "status": "editando",
       "plataformas": [
         "ig",
@@ -4670,6 +4670,53 @@
           "feito": false
         }
       ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 143,
+      "titulo": "[carousel] Programas de trainee em tech (Dezembro 2026)",
+      "desc": "Carrossel pronto no Canva (design \"Programas de estágio 2026\", página 1), com prints da CSU Digital, PagBank e Motiva. Automação no ManyChat em rascunho: \"Programas de trainee Dez/2026\", palavra-chave Trainee/link — trocar o post na automação depois de publicar, antes de ativar.\n\nCSU Digital Trainee 2027 — inscrições até 21/12/2026 — https://trainee.csudigital.com.br/\nPagBank Trainee 2027 — Tecnologia e IA — inscrições até 05/01/2027 — https://traineepagbank.com.br\nMotiva Trainee 2027 — inscrições até 12/01/2027 — https://www.motiva.com.br/motiva/trabalhe-conosco/programa-trainee\n\nCTA: Comente \"Trainee\" para receber os links na DM.",
+      "data": "2026-12-14",
+      "status": "pronto",
+      "plataformas": [
+        "ig"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "Programas de trainee em tech (Dezembro 2026 ✨)",
+          "texto": "",
+          "feito": true
+        },
+        {
+          "titulo": "CSU Digital Trainee 2027",
+          "texto": "Inscrições até 21/12/2026",
+          "feito": true
+        },
+        {
+          "titulo": "PagBank Trainee 2027 — Tecnologia e IA",
+          "texto": "Inscrições até 05/01/2027",
+          "feito": true
+        },
+        {
+          "titulo": "Motiva Trainee 2027",
+          "texto": "Inscrições até 12/01/2027",
+          "feito": true
+        },
+        {
+          "titulo": "Comente \"Trainee\"",
+          "texto": "para receber os links na sua DM",
+          "feito": true
+        }
+      ],
+      "scenes": [],
       "plataformasDatas": null,
       "plataformasStatus": null,
       "requiredTags": [],
@@ -8001,5 +8048,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:08:52.000Z"
+  "_updatedAt": "2026-12-13T16:12:42.000Z"
 }
