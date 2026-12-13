@@ -4723,6 +4723,93 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 144,
+      "titulo": "[reels] Angular 21+ chegou: o que mudou? effect, computed e signals",
+      "desc": "Origem: Brainstorm Board (nota 13). Pilar: Técnica/Autoridade.\nHook: \"Angular 21 chegou e tem coisa que você ainda faz do jeito antigo.\"\nEstrutura: 3 mudanças práticas com código na tela — signals/computed no lugar de getter que recalcula, effect com cuidado (quando usar e quando evitar) e o que mudou das versões anteriores pra quem já trabalha com Angular. Fechar perguntando: \"Você já migrou ou ainda tá no Angular 16/17?\"\nCTA: salva pra revisar no seu projeto.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Angular 21 chegou e tem coisa que você ainda faz do jeito antigo.\"",
+          "feito": false
+        }
+      ]
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 145,
+      "titulo": "[reels] Coisas óbvias pra mim como front-end, mas talvez não pra você",
+      "desc": "Origem: Brainstorm Board (nota 4). Pilar: Educacional. Potencial de série.\nHook: \"Coisas que são óbvias pra mim como front-end, mas talvez não sejam pra você.\"\nEstrutura: 3 itens rápidos e salvavéis por episódio, explicados simples, sem jargão solto. Fechar pedindo nos comentários qual item a pessoa não sabia.\nCTA: comenta qual você não sabia e salva pra parte 2.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Coisas que são óbvias pra mim como front-end, mas talvez não sejam pra você.\"",
+          "feito": false
+        }
+      ]
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 146,
+      "titulo": "[reels] Coisas que depois de 8 anos de TI ganharam outro peso",
+      "desc": "Origem: Brainstorm Board (nota 5). Pilar: Autoral/Inspiração.\nHook: \"Depois de 8 anos de TI, tem coisa que ganhou outro peso pra mim.\"\nEstrutura: 3 aprendizados pessoais e reais da trajetória, um por corte, tom de bastidor sem romantizar. Fechar com pergunta pra quem está começando ou no meio do caminho.\nCTA: comenta há quanto tempo você está na TI.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Depois de 8 anos de TI, tem coisa que ganhou outro peso pra mim.\"",
+          "feito": false
+        }
+      ]
     }
   ],
   "partners": [
@@ -5596,22 +5683,6 @@
       "rot": 2.6
     },
     {
-      "id": 4,
-      "text": "Coisas que são óbvias pra mim como front-end ou TI, mas para você talvez não seja",
-      "x": 395.08203125,
-      "y": 386.43359375,
-      "color": "orange",
-      "rot": -2.1
-    },
-    {
-      "id": 5,
-      "text": "Coisas que depois de 8 anos de TI ganharam outro peso",
-      "x": 649.625,
-      "y": 264.15625,
-      "color": "green",
-      "rot": -1.7
-    },
-    {
       "id": 6,
       "text": "Meus gastos mensais para me manter atualizada na TI",
       "x": 662.046875,
@@ -5666,14 +5737,6 @@
       "y": 271.05859375,
       "color": "gray",
       "rot": -0.8
-    },
-    {
-      "id": 13,
-      "text": "Angular 21+ chegou e o que mudou das versões anteriores (effect, computed...)",
-      "x": 129.5712890625,
-      "y": 570.0791015625,
-      "color": "gray",
-      "rot": 2.1
     },
     {
       "id": 15,
@@ -8048,5 +8111,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:12:42.000Z"
+  "_updatedAt": "2026-12-13T16:20:33.000Z"
 }
