@@ -231,7 +231,7 @@
       "titulo": "[carousel] Stacks que uso no meu dia a dia",
       "desc": "Stacks que uso:\n\n* Angular 21+\n* Sass\n* CI/CD\n* Typescript",
       "data": "2026-11-12",
-      "status": "design",
+      "status": "revisado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -241,7 +241,37 @@
       "carouselLegenda": "Stacks que uso:\n\n* Angular 21+\n* Sass\n* CI/CD\n* Typescript",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Stacks que uso no meu dia a dia",
+          "texto": "Sendo dev pleno",
+          "feito": false
+        },
+        {
+          "titulo": "Angular 21+",
+          "texto": "(MFEs e Monolito)",
+          "feito": false
+        },
+        {
+          "titulo": "Sass",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "CI/CD",
+          "texto": "(Git Hub Actions)",
+          "feito": false
+        },
+        {
+          "titulo": "Typescript",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Cloud/On-premise",
+          "texto": "(Azure/Red Hat OpenShift)",
+          "feito": false
+        },
+        {
+          "titulo": "Redes",
           "texto": "",
           "feito": false
         }
@@ -3495,18 +3525,43 @@
     {
       "id": 114,
       "titulo": "[carossel] Coisas que faria diferente se eu começasse a faculdade hoje",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Se eu pudesse voltar pro primeiro período, faria algumas coisas diferente 💜 E você, o que acrescentaria?",
+      "carouselLegenda": "Se eu pudesse voltar pro primeiro período, faria algumas coisas diferente 💜 E você, o que acrescentaria?",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Coisas que faria diferente se eu começasse a faculdade hoje",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Estudaria lógica de programação antes de decorar sintaxe",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não ficaria só no que a faculdade ensina",
+          "texto": "cursos e workshops fora da grade aceleram muito",
+          "feito": false
+        },
+        {
+          "titulo": "Procuraria estágio desde cedo",
+          "texto": "experiência conta tanto quanto o diploma",
+          "feito": false
+        },
+        {
+          "titulo": "Estudaria com um grupo pequeno",
+          "texto": "aprender junto é mais leve e mais rápido",
+          "feito": false
+        },
+        {
+          "titulo": "O que você acrescentaria?",
           "texto": "",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3591,18 +3646,18 @@
     {
       "id": 116,
       "titulo": "[post] sempre agradeça o privilégio de poder estudar muito",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "sempre agradeça o privilégio de poder estudar muito ✨💜",
+      "carouselLegenda": "sempre agradeça o privilégio de poder estudar muito ✨💜",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "sempre agradeça o privilégio de poder estudar muito",
           "texto": "",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3688,18 +3743,48 @@
     {
       "id": 118,
       "titulo": "[caroussel] Garota para garota",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Garota para garota 💌 salva pra reler quando precisar",
+      "carouselLegenda": "Garota para garota 💌 salva pra reler quando precisar",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Garota para garota",
           "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não se decepcione tentando agradar todo mundo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Autocuidado também é sair de ambientes que te fazem mal",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Você não precisa parecer feliz e bem-sucedida o tempo todo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Aprenda a cuidar do seu dinheiro cedo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Independência financeira é liberdade de escolha",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Invista em conhecimento, saúde e inteligência emocional",
+          "texto": "não só na aparência",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3987,18 +4072,48 @@
     {
       "id": 124,
       "titulo": "[caroussel] coisas normais de quem trabalha com tecnologia",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Tem coisa que a gente acha que só acontece com a gente, mas é normal de quem trabalha com tecnologia 🙂",
+      "carouselLegenda": "Tem coisa que a gente acha que só acontece com a gente, mas é normal de quem trabalha com tecnologia 🙂",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Coisas normais de quem trabalha com tecnologia",
+          "texto": "(mas que te fizeram acreditar que não)",
+          "feito": false
+        },
+        {
+          "titulo": "Ter hobbies que não têm nada a ver com tech",
+          "texto": "e não fazer projeto pessoal todo fim de semana",
+          "feito": false
+        },
+        {
+          "titulo": "Não querer falar de trabalho no almoço",
+          "texto": "nem no tempo livre",
+          "feito": false
+        },
+        {
+          "titulo": "Às vezes duvidar se escolheu a carreira certa",
           "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não gostar de todas as demandas",
+          "texto": "toda função tem tarefa chata",
+          "feito": false
+        },
+        {
+          "titulo": "Não querer ser programadora",
+          "texto": "tech também é produto, dados, QA, design, segurança, suporte e gestão",
+          "feito": false
+        },
+        {
+          "titulo": "Se identificou com alguma?",
+          "texto": "salva pra reler nos dias de dúvida",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "2027-01-08",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -8111,5 +8226,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:20:33.000Z"
+  "_updatedAt": "2026-12-13T16:26:07.000Z"
 }
