@@ -5809,7 +5809,9 @@
       "emoji": "🎓",
       "metaSemanal": 3,
       "link": "",
-      "membros": {}
+      "membros": {
+        "2026-12": 28
+      }
     },
     {
       "id": "radar-tech",
@@ -5828,7 +5830,288 @@
       "membros": {}
     }
   ],
-  "channelMsgs": [],
+  "channelMsgs": [
+    {
+      "id": 1,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "Vivo Estágio 2027",
+      "link": "https://estagiovivo.com.br/",
+      "texto": "**Vivo Estágio 2027**\n\n**Inscrições** até 16/12 🗓️\n\n**Benefícios:** bolsa de R$1.660 a R$3.000, VR, VT, plano de saúde/odonto e Wellhub\n\n**Regras:** Tecnologia/Dados/IA/Cibersegurança, híbrido, qualquer curso, formatura entre 2028 e 2030, sem inglês e sem experiência 📍\n\nhttps://estagiovivo.com.br/",
+      "data": "2026-12-05",
+      "prazo": "2026-12-16"
+    },
+    {
+      "id": 2,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "BTG Pactual Short Job Automation — Discovery",
+      "link": "https://carreiras.btgpactual.com/vagas/ops-automation/estagio-short-job-automation-discovery-1-semestre-de-2027/6188501004",
+      "texto": "**BTG Pactual Short Job Automation — Discovery**\n\nhttps://carreiras.btgpactual.com/vagas/ops-automation/estagio-short-job-automation-discovery-1-semestre-de-2027/6188501004",
+      "data": "2026-12-06",
+      "prazo": ""
+    },
+    {
+      "id": 3,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "Grupo Boticário Estágio 2027 — Tecnologia",
+      "link": "https://www.grupoboticario.com.br/programa-de-estagio-e-trainee/?utm_source=linkedin&utm_medium=organic&utm_campaign=estagio-e-trainee&utm_content=post1_inscricao_aberta_lk_carrossel",
+      "texto": "**Grupo Boticário Estágio 2027 — Tecnologia**\n\n**Inscrições** até 06/01 🗓️\n\n**Benefícios:** bolsa de R$2.300, saúde, odonto e até 40% de desconto em produtos\n\n**Regras:** ADS, Ciência da Computação, Ciência e Tecnologia, Engenharia da Computação, Engenharia de Informação, Sistemas de Informação e UX Design; híbrido ou presencial em São Paulo/SP (Vila Olímpia), Curitiba/PR ou São José dos Pinhais/PR; início em março de 2027 📍\n\nhttps://www.grupoboticario.com.br/programa-de-estagio-e-trainee/?utm_source=linkedin&utm_medium=organic&utm_campaign=estagio-e-trainee&utm_content=post1_inscricao_aberta_lk_carrossel",
+      "data": "2026-12-09",
+      "prazo": "2027-01-06"
+    },
+    {
+      "id": 4,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "CSU Digital Trainee 2027",
+      "link": "https://trainee.csudigital.com.br/",
+      "texto": "**CSU Digital Trainee 2027**\n\n**Inscrições** até 21/12 🗓️\n\n**Benefícios:** salário de R$10.000/mês\n\n**Regras:** 9 vagas, presencial em SP, inglês fluente, formados entre dez/2022 e dez/2026, 24 meses, início em 18/01/2027 📍\n\nhttps://trainee.csudigital.com.br/",
+      "data": "2026-12-12",
+      "prazo": "2026-12-21"
+    },
+    {
+      "id": 5,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "PagBank Trainee 2027 — Tecnologia e IA",
+      "link": "https://traineepagbank.com.br",
+      "texto": "**PagBank Trainee 2027 — Tecnologia e IA**\n\n**Inscrições** até 05/01 🗓️\n\n**Benefícios:** saúde, odonto, VR, VA, TotalPass e day off\n\n**Regras:** 10 vagas, híbrido em São Paulo/SP (3 dias presenciais/2 remotos), 12 meses, início em abril de 2027 📍\n\nhttps://traineepagbank.com.br",
+      "data": "2026-12-12",
+      "prazo": "2027-01-05"
+    },
+    {
+      "id": 6,
+      "canalId": "cursos-vagas",
+      "status": "enviada",
+      "titulo": "Motiva Trainee 2027",
+      "link": "https://www.motiva.com.br/motiva/trabalhe-conosco/programa-trainee",
+      "texto": "**Motiva Trainee 2027**\n\n**Inscrições** até 12/01 🗓️\n\n**Benefícios:** remuneração de R$10.000, VT, VR ou VA, assistência médica e odontológica, Wellhub/TotalPass e day off no aniversário\n\n**Regras:** graduação concluída até dezembro de 2024, mínimo de 3 anos de experiência, jornada híbrida em SC, SP e MG, 26 vagas 📍\n\nhttps://www.motiva.com.br/motiva/trabalhe-conosco/programa-trainee",
+      "data": "2026-12-12",
+      "prazo": "2027-01-12"
+    },
+    {
+      "id": 7,
+      "canalId": "cursos-vagas",
+      "status": "achado",
+      "titulo": "MRS Jovem Aprendiz 2027.1",
+      "link": "",
+      "texto": "Aguardando curadoria. Inscrições até 04/01/2027. Salário varia por jornada (R$736,82 a R$1.621); ticket de R$1.308 só para jornadas de 6h/8h. Link de inscrição não registrado — conferir antes de montar o card.",
+      "data": "",
+      "prazo": "2027-01-04"
+    },
+    {
+      "id": 8,
+      "canalId": "cursos-vagas",
+      "status": "achado",
+      "titulo": "Grupo Boticário Trainee 2027",
+      "link": "",
+      "texto": "Aguardando curadoria. Inscrições até 12/01/2027. Programa trainee, distinto do Estágio 2027 já enviado em 09/12. Link de inscrição não registrado — conferir antes de montar o card.",
+      "data": "",
+      "prazo": "2027-01-12"
+    },
+    {
+      "id": 9,
+      "canalId": "cursos-vagas",
+      "status": "achado",
+      "titulo": "Movida Jovem Aprendiz",
+      "link": "",
+      "texto": "Aguardando curadoria. Vagas contínuas por unidade/cidade, inscrições pelo Gupy, idade de 17 a 22 anos, sem prazo único. Link de inscrição não registrado — conferir antes de montar o card.",
+      "data": "",
+      "prazo": ""
+    },
+    {
+      "id": 10,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "Semana de Infra no Centro de Convenções Rebouças: Fórum BCOP 2026",
+      "link": "https://forumbcop.nic.br/",
+      "texto": "*Semana de Infra no Centro de Convenções Rebouças: Fórum BCOP 2026* ✨\n*Data:* 11/12\n*Local:* Centro de Convenções Rebouças - SP\n*Formato:* Presencial\nhttps://forumbcop.nic.br/",
+      "data": "2026-12-05",
+      "prazo": "2026-12-11"
+    },
+    {
+      "id": 11,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "DevConverge LATAM - HER",
+      "link": "https://luma.com/4b7ajqv4",
+      "texto": "*DevConverge LATAM - HER* ✨\n*Data:* 12/12\n*Local:* Est. Bresser-Mooca\nhttps://luma.com/4b7ajqv4",
+      "data": "2026-12-05",
+      "prazo": "2026-12-12"
+    },
+    {
+      "id": 12,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "Google Cloud de Data Analytics: Especial de Fim de ano",
+      "link": "https://rsvp.withgoogle.com/events/data_analytics_community_br_edicao_fim_de_ano",
+      "texto": "*Google Cloud de Data Analytics: Especial de Fim de ano* ✨\n*Data:* 12/12\n*Local:* Est. Cidade Jardim\nhttps://rsvp.withgoogle.com/events/data_analytics_community_br_edicao_fim_de_ano",
+      "data": "2026-12-05",
+      "prazo": "2026-12-12"
+    },
+    {
+      "id": 13,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "Games & Guaraná #2",
+      "link": "https://www.sympla.com.br/evento/games-guarana/3638446",
+      "texto": "*Games & Guaraná #2* ✨\n*Data:* 12/12\n*Local:* Hub Green Sampa, Est. Pinheiros\nhttps://www.sympla.com.br/evento/games-guarana/3638446",
+      "data": "2026-12-05",
+      "prazo": "2026-12-12"
+    },
+    {
+      "id": 14,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "Jovens AmigUX - Duas Comunidades. Um encontro",
+      "link": "https://luma.com/9pa5rq7r",
+      "texto": "*Jovens AmigUX - Duas Comunidades. Um encontro* ✨\n*Data:* 12/12\n*Local:* Est. Sesc-Pompeia\n*Formato:* Presencial\nhttps://luma.com/9pa5rq7r",
+      "data": "2026-12-05",
+      "prazo": "2026-12-12"
+    },
+    {
+      "id": 15,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "NFT Sampa : 12 e 13 / Dez, 2026",
+      "link": "https://luma.com/9ccvo4xy",
+      "texto": "*NFT Sampa : 12 e 13 / Dez, 2026* ✨\n*Data:* 12/12\n*Local:* Casa NUA - Est. Anhangabaú\n*Formato:* Presencial\nhttps://luma.com/9ccvo4xy",
+      "data": "2026-12-05",
+      "prazo": "2026-12-12"
+    },
+    {
+      "id": 16,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "NFT Sampa : 12 e 13 / Dez, 2026",
+      "link": "https://luma.com/9ccvo4xy",
+      "texto": "*NFT Sampa : 12 e 13 / Dez, 2026* ✨\n*Data:* 13/12\n*Local:* Casa NUA, Est. Anhangabaú - SP\n*Formato:* Presencial\nhttps://luma.com/9ccvo4xy",
+      "data": "2026-12-06",
+      "prazo": "2026-12-13"
+    },
+    {
+      "id": 17,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "AI House Brasil - TDC Tech Talk",
+      "link": "https://luma.com/7drlt2wg",
+      "texto": "*AI House Brasil - TDC Tech Talk* ✨\n*Data:* 15/12 às 19h\n*Local:* AI House Brasil – Serena Café\n*Formato:* Presencial\nhttps://luma.com/7drlt2wg",
+      "data": "2026-12-08",
+      "prazo": "2026-12-15"
+    },
+    {
+      "id": 18,
+      "canalId": "eventos-tech",
+      "status": "enviada",
+      "titulo": "Senac Acimação: Construindo Meu Primeiro Agente Autônomo",
+      "link": "https://www.sympla.com.br/evento/construindo-meu-primeiro-agente-autonomo-com-ia/3663822",
+      "texto": "*Senac Acimação: Construindo Meu Primeiro Agente Autônomo* ✨\n*Data:* 17/12 às 14h\n*Local:* Est. Vergueiro - SP\n*Formato:* Presencial\nhttps://www.sympla.com.br/evento/construindo-meu-primeiro-agente-autonomo-com-ia/3663822",
+      "data": "2026-12-10",
+      "prazo": "2026-12-17"
+    },
+    {
+      "id": 19,
+      "canalId": "eventos-tech",
+      "status": "rascunho",
+      "titulo": "124º AWS UG SP: Community Recap",
+      "link": "https://www.meetup.com/awsusergroupsp/events/317702867/",
+      "texto": "*124º AWS UG SP: Community Recap* ✨\n*Data:* 16/12\n*Local:* Est. Vila Madalena - SP\n*Formato:* Presencial\nhttps://www.meetup.com/awsusergroupsp/events/317702867/",
+      "data": "",
+      "prazo": "2026-12-16"
+    },
+    {
+      "id": 20,
+      "canalId": "eventos-tech",
+      "status": "rascunho",
+      "titulo": "Team1 Brasil Christmas Meetup",
+      "link": "https://luma.com/f19rf0ap",
+      "texto": "*Team1 Brasil Christmas Meetup* ✨\n*Data:* 18/12\n*Local:* São Paulo\nhttps://luma.com/f19rf0ap",
+      "data": "",
+      "prazo": "2026-12-18"
+    },
+    {
+      "id": 21,
+      "canalId": "eventos-tech",
+      "status": "rascunho",
+      "titulo": "NFT Sampa : 19 e 20 / Dez, 2026",
+      "link": "https://luma.com/9ccvo4xy",
+      "texto": "*NFT Sampa : 19 e 20 / Dez, 2026* ✨\n*Data:* 19/12\n*Local:* Casa NUA - Est. Anhangabaú - SP\n*Formato:* Presencial\nhttps://luma.com/9ccvo4xy",
+      "data": "",
+      "prazo": "2026-12-19"
+    },
+    {
+      "id": 22,
+      "canalId": "radar-tech",
+      "status": "enviada",
+      "titulo": "Google lança o Nano Banana 3, IA que edita cada objeto de uma imagem",
+      "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+      "texto": "**Google lança o Nano Banana 3, IA que edita cada objeto de uma imagem**\n\nhttps://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+      "data": "2026-12-10",
+      "prazo": ""
+    },
+    {
+      "id": 23,
+      "canalId": "radar-tech",
+      "status": "enviada",
+      "titulo": "Nova IA da OpenAI analisa vídeos e trabalha sozinha por até 24 horas",
+      "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/novo-modelo-da-openai-analisa-som-e-movimento-em-videos.ghtm",
+      "texto": "**Nova IA da OpenAI analisa vídeos e trabalha sozinha por até 24 horas**\n\nO GPT-6.3 Astra é o novo modelo da OpenAI: assiste a vídeos e ouve áudios diretamente, sem transcrição; no modo Persistent do Codex e da API, trabalha sozinho por até 24 horas numa tarefa complexa; e os limites de uso foram triplicados para assinantes pagos no ChatGPT e no Codex.\n\nhttps://www.uol.com.br/tilt/noticias/redacao/2026/12/11/novo-modelo-da-openai-analisa-som-e-movimento-em-videos.ghtm",
+      "data": "2026-12-12",
+      "prazo": ""
+    },
+    {
+      "id": 24,
+      "canalId": "radar-tech",
+      "status": "enviada",
+      "titulo": "Engenheiro do Google pede demissão por riscos no avanço da IA",
+      "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/11/engenheiro-deixa-google-e-diz-estar-alarmado-com-ritmo-da-ia.ghtm",
+      "texto": "**Engenheiro do Google pede demissão por riscos no avanço da IA**\n\nJeff Klingner, engenheiro do Google há 14 anos, deixou a empresa dizendo estar alarmado com o ritmo da IA.\n\nhttps://www.uol.com.br/tilt/noticias/redacao/2026/12/11/engenheiro-deixa-google-e-diz-estar-alarmado-com-ritmo-da-ia.ghtm",
+      "data": "2026-12-12",
+      "prazo": ""
+    },
+    {
+      "id": 25,
+      "canalId": "radar-tech",
+      "status": "rascunho",
+      "titulo": "GitHub Copilot ganha modelos de decisão para automações",
+      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "texto": "**GitHub Copilot ganha modelos de decisão para automações**\n\nPrévia pública em todos os planos, com respostas sim/não, múltipla escolha e pontuação com probabilidades, SDK com até 32 perguntas e uso headless em scripts e workflows.\n\nhttps://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "data": "",
+      "prazo": ""
+    },
+    {
+      "id": 26,
+      "canalId": "radar-tech",
+      "status": "rascunho",
+      "titulo": "Gemini Live agora permite falar e digitar na mesma conversa",
+      "link": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "texto": "**Gemini Live agora permite falar e digitar na mesma conversa**\n\nNova interface aparecendo em Android e iOS, com liberação gradual.\n\nhttps://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "data": "",
+      "prazo": ""
+    },
+    {
+      "id": 27,
+      "canalId": "radar-tech",
+      "status": "rascunho",
+      "titulo": "Agentes de IA rivais devem sair do WhatsApp a partir de segunda, exceto no Brasil",
+      "link": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
+      "texto": "**Agentes de IA rivais devem sair do WhatsApp a partir de segunda, exceto no Brasil**\n\nSegundo o fundador do Instinct, a restrição vale a partir de 14/12 na maioria dos países, com Brasil, Europa e Turquia fora por reguladores; a Meta confirmou a regra, mas não a data.\n\nhttps://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
+      "data": "",
+      "prazo": "2026-12-14"
+    },
+    {
+      "id": 28,
+      "canalId": "radar-tech",
+      "status": "rascunho",
+      "titulo": "Google teria pausado trabalho com startup de rotulagem de dados de IA, segundo reportagem",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "texto": "**Google teria pausado trabalho com startup de rotulagem de dados de IA, segundo reportagem**\n\nSegundo a Forbes via TechCrunch; o Google não comentou e a Mercor nega as acusações.\n\nhttps://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "data": "",
+      "prazo": ""
+    }
+  ],
   "guidelines": [
     {
       "label": "Sponsored Posts",
