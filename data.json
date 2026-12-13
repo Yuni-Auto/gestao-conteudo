@@ -718,23 +718,43 @@
     {
       "id": 29,
       "titulo": "[reels] Batemos 10k de seguidores",
-      "desc": "",
+      "desc": "BATEMOS 10 MIL 💜✨ obrigada a cada um de vocês que faz parte disso\n\n#dev #tech #carreiraemtech #10k",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Pega um cupcake com uma vela e soprar-la"
+          "cena": "Eu segurando um cupcake com vela acesa. Texto na tela: \"batemos 10 MIL 💜\"",
+          "feito": false
         },
         {
-          "inicio": 4,
-          "fim": 6,
-          "cena": "Olhar feliz e agradecer"
+          "inicio": 3,
+          "fim": 8,
+          "cena": "Eu soprando a vela, feliz.",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 20,
+          "cena": "Eu pra câmera agradecendo. Fala: \"Obrigada a cada pessoa que chegou, comentou, salvou e compartilhou. Isso aqui é nosso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 35,
+          "cena": "Cortes rápidos: estudando, palestrando, gravando. Texto na tela: \"um post de cada vez\"",
+          "feito": false
+        },
+        {
+          "inicio": 35,
+          "fim": 45,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Agora rumo aos próximos. Fica comigo?\"",
+          "feito": false
         }
       ],
       "data": "2027-01-19",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4057,13 +4077,37 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "Sentada no PC ou Cena gerada na IA ",
+          "fim": 4,
+          "cena": "Eu sentada no PC simples. Texto na tela: \"eu fui a estudante de TI original:\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 16,
+          "cena": "Cortes rápidos, um texto por corte: \"sem Alura\" / \"sem curso caro\" / \"sem MacBook\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 28,
+          "cena": "Cortes rápidos: \"sem setup de 10k\" / \"sem Claude Pro Max\" / \"sem dois monitores\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 40,
+          "cena": "Eu codando no notebook simples. Texto na tela: \"só um notebook, internet e teimosia\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 50,
+          "cena": "Fechamento pra câmera. Fala: \"E deu certo. Você não precisa de tudo pra começar.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4594,7 +4638,7 @@
       "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
       "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4612,25 +4656,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: você olhando pra câmera, com drink na mão — 'Trabalha com TI, né?'",
+          "cena": "Hook: eu olhando pra câmera, com drink na mão. Fala (voz de alguém): \"Trabalha com TI, né?\"",
           "feito": false
         },
         {
           "inicio": 3,
           "fim": 15,
-          "cena": "Cena 1 — sua mãe: 'minha filha faz TI' / você: 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+          "cena": "Cena da mãe. Texto na tela: \"minha mãe: 'minha filha faz TI'\" Fala: \"Mãe, eu faço front-end. Eu faço site, não milagre.\"",
           "feito": false
         },
         {
           "inicio": 15,
           "fim": 30,
-          "cena": "Cena 2 — alguém pedindo pra consertar impressora / celular / Wi-Fi",
+          "cena": "Cortes: alguém pedindo pra consertar impressora, celular, Wi-Fi. Texto na tela: \"conserta aqui rapidinho?\"",
           "feito": false
         },
         {
           "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'Acontece' + CTA seguir pra parte 3",
+          "fim": 40,
+          "cena": "Eu pra câmera, resignada. Texto na tela: \"acontece 🤷‍♀️\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 48,
+          "cena": "Fechamento. Fala: \"Me segue pra parte 3.\"",
           "feito": false
         }
       ],
@@ -4714,7 +4764,7 @@
       "titulo": "[reels] Prompts que eu realmente uso no front-end",
       "desc": "IA prática no dia a dia. Sua versão com seu stack (Angular / React / TypeScript): 3-4 prompts reais para revisar código, organizar ideias e acelerar processo — mostrar antes/depois do código. Não é 'gerar qualquer coisa', é acelerar revisão.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4732,19 +4782,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Esses prompts me salvam todo dia no front-end'",
+          "cena": "Hook pra câmera. Fala: \"Esses prompts me salvam todo dia no front-end.\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Mostrar 3 prompts reais na tela, com o resultado",
+          "fim": 16,
+          "cena": "Prompt 1 na tela, com o resultado. Texto na tela: \"1. 'Revise esse componente e aponte problemas de performance'\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual prompt você quer que eu detalhe?'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Prompt 2 na tela, com o resultado. Texto na tela: \"2. 'Transforme essa ideia solta em tarefas pequenas'\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Prompt 3 na tela, com o resultado. Texto na tela: \"3. 'Me mostre 2 jeitos de fazer isso e o trade-off de cada um'\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual prompt você quer que eu detalhe no próximo vídeo?\"",
           "feito": false
         }
       ],
@@ -4876,7 +4938,7 @@
       "titulo": "[reels] Promessas de dev que eu não caio",
       "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4894,19 +4956,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Promessas de dev que eu NÃO caio'",
+          "cena": "Hook pra câmera. Texto na tela: \"Promessas de dev que eu NÃO caio 🚩\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Lista rápida, 1 por cena, com sua reação",
+          "fim": 14,
+          "cena": "Texto na tela: \"'aprenda a programar em 7 dias'\" Fala: \"Em 7 dias você aprende a abrir o VS Code.\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual dessas você já ouviu?'",
+          "inicio": 14,
+          "fim": 25,
+          "cena": "Texto na tela: \"'a IA vai substituir todos os devs'\" Fala: \"Ela substitui tarefa repetitiva. Quem entende o problema continua sendo você.\"",
+          "feito": false
+        },
+        {
+          "inicio": 25,
+          "fim": 36,
+          "cena": "Texto na tela: \"'só precisa de um curso e já sai empregado'\" Fala: \"Curso ajuda. Portfólio, prática e constância contratam.\"",
+          "feito": false
+        },
+        {
+          "inicio": 36,
+          "fim": 48,
+          "cena": "Fechamento pra câmera. Fala: \"Qual dessas você já ouviu? Comenta aqui.\"",
           "feito": false
         }
       ],
@@ -4922,7 +4996,7 @@
       "titulo": "[reels] Aprendendo na prática: array vs Set — conceitos que confundem",
       "desc": "Série 'Aprendendo na prática' — conceito difícil explicado simples. Adaptar o crash course da inspiração (Python: list vs tuple, set vs dict) para JS/TS: array vs Set, == vs ===, let vs const ou map vs forEach. Formato curto, com exemplo de código na tela.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4940,19 +5014,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Na entrevista: qual a diferença entre array e Set?'",
+          "cena": "Hook pra câmera. Texto na tela: \"Na entrevista: qual a diferença entre array e Set?\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Explicação com analogia do dia a dia + código na tela",
+          "fim": 16,
+          "cena": "Texto na tela: \"array = lista de compras 🛒\" Fala: \"No array cabe repetido: leite, leite, leite. Ele guarda tudo, na ordem.\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual conceito confunde você?'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Texto na tela: \"Set = lista de convidados ✨\" Fala: \"No Set, cada valor entra uma vez só. Tentou repetir, ele ignora.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Código na tela: [...new Set(array)]. Fala: \"Na prática: quer remover duplicados de uma lista? Um Set resolve em uma linha.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual conceito confunde você? Comenta que vira o próximo episódio.\"",
           "feito": false
         }
       ],
@@ -4968,7 +5054,7 @@
       "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
       "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4986,19 +5072,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Cadê as meninas da tecnologia?'",
+          "cena": "Hook pra câmera. Fala: \"Cadê as meninas da tecnologia?\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Rotina: café, trajeto, mesa de trabalho, código",
+          "fim": 16,
+          "cena": "Rotina: café, trajeto. Texto na tela: \"uma engenheira de software comum, num dia comum\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'a gente precisa se apoiar'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Mesa de trabalho, código, reunião. Fala (voiceover): \"A gente tá aqui: codando, liderando, palestrando, ocupando espaço.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Eu pra câmera. Fala: \"Mas ainda somos minoria. Por isso a gente precisa se apoiar, se indicar, se celebrar.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento. Texto na tela: \"marca uma menina da tech aqui 💜\" Fala: \"Marca aqui uma mulher da tecnologia que você admira.\"",
           "feito": false
         }
       ],
@@ -5058,7 +5156,7 @@
     },
     {
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -5082,12 +5180,36 @@
           "fim": 3,
           "cena": "Hook pra câmera: \"Angular 21 chegou e tem coisa que você ainda faz do jeito antigo.\"",
           "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 18,
+          "cena": "Código na tela: getter vs computed. Texto na tela: \"1. computed no lugar de getter\" Fala: \"Getter recalcula toda vez. Computed só recalcula quando a dependência muda.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 33,
+          "cena": "Texto na tela: \"2. effect: use com cuidado\" Fala: \"Effect é pra efeito colateral — log, sincronizar. Pra derivar valor, é computed. Misturar os dois vira bagunça.\"",
+          "feito": false
+        },
+        {
+          "inicio": 33,
+          "fim": 48,
+          "cena": "Texto na tela: \"3. signals em tudo\" Fala: \"Input, output, query... o Angular novo é signals de ponta a ponta. Quem já trabalha com ele sente a diferença no dia a dia.\"",
+          "feito": false
+        },
+        {
+          "inicio": 48,
+          "fim": 60,
+          "cena": "Fechamento pra câmera. Fala: \"Você já migrou ou ainda tá no Angular 16/17? Salva pra revisar no seu projeto.\"",
+          "feito": false
         }
       ]
     },
     {
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -5111,12 +5233,36 @@
           "fim": 3,
           "cena": "Hook pra câmera: \"Coisas que são óbvias pra mim como front-end, mas talvez não sejam pra você.\"",
           "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 16,
+          "cena": "Texto na tela: \"1. div clicável não é botão\" Fala: \"Botão de verdade é <button>: funciona com teclado, leitor de tela e Enter. Div com onClick quebra tudo isso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Texto na tela: \"2. alt não é enfeite\" Fala: \"O alt descreve a imagem pra quem não enxerga e aparece quando a imagem falha. Preenche sempre.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Texto na tela: \"3. === em vez de ==\" Fala: \"Dois iguais comparam convertendo tipo: '0' == 0 é true. Três iguais comparam valor e tipo. Usa três.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual desses você não sabia? Comenta e salva pra parte 2.\"",
+          "feito": false
         }
       ]
     },
     {
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -5139,6 +5285,30 @@
           "inicio": 0,
           "fim": 3,
           "cena": "Hook pra câmera: \"Depois de 8 anos de TI, tem coisa que ganhou outro peso pra mim.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 18,
+          "cena": "Texto na tela: \"1. constância > intensidade\" Fala: \"Não foi um curso milagroso. Foi estudar um pouco todo dia, por anos.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 33,
+          "cena": "Texto na tela: \"2. comunidade abre portas\" Fala: \"Palestra, indicação, oportunidade: quase tudo veio de gente, não de anúncio de vaga.\"",
+          "feito": false
+        },
+        {
+          "inicio": 33,
+          "fim": 48,
+          "cena": "Texto na tela: \"3. saber comunicar é metade do trabalho\" Fala: \"Código bom que ninguém entende não vira entrega. Explicar bem virou minha maior skill.\"",
+          "feito": false
+        },
+        {
+          "inicio": 48,
+          "fim": 60,
+          "cena": "Fechamento pra câmera. Fala: \"Há quanto tempo você tá na TI? Comenta aqui.\"",
           "feito": false
         }
       ]
@@ -8443,5 +8613,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:28:07.000Z"
+  "_updatedAt": "2026-12-13T16:29:56.000Z"
 }
