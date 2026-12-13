@@ -573,6 +573,44 @@
   .retro-empty { font-size: 12px; color: var(--text-3); }
   .retro-year-btn { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; width: 26px; height: 26px; cursor: pointer; color: var(--text-2); font-size: 15px; line-height: 1; }
   .retro-year-btn:hover { background: var(--bg); color: var(--text); }
+  /* ── Canais do Instagram ── */
+  .ch-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 900px) { .ch-cards { grid-template-columns: 1fr; } }
+  .ch-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; cursor: pointer; text-align: left; font: inherit; color: inherit; transition: border-color .15s, box-shadow .15s; }
+  .ch-card:hover { border-color: #c9c3f0; }
+  .ch-card.active { border-color: #5b50c8; box-shadow: 0 0 0 1px #5b50c8 inset; }
+  .ch-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .ch-card-name { font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .ch-card-name span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ch-card-edit { border: none; background: none; cursor: pointer; color: var(--text-3); font-size: 13px; padding: 2px 4px; border-radius: 5px; }
+  .ch-card-edit:hover { background: var(--bg); color: var(--text); }
+  .ch-card-nums { display: flex; gap: 22px; }
+  .ch-num-value { font-size: 20px; font-weight: 650; line-height: 1.1; }
+  .ch-num-label { font-size: 11.5px; color: var(--text-3); margin-top: 2px; }
+  .ch-delta-up { color: #2f9e6e; font-weight: 600; }
+  .ch-week-ok { color: #2f9e6e; }
+  .ch-board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: start; }
+  @media (max-width: 1100px) { .ch-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .ch-board { grid-template-columns: 1fr; } }
+  .ch-col { background: var(--bg); border-radius: var(--radius); padding: 10px; min-height: 120px; }
+  .ch-col-head { display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--text-2); padding: 2px 4px 10px; }
+  .ch-col-count { font-weight: 500; color: var(--text-3); }
+  .ch-col-add { border: none; background: none; cursor: pointer; color: var(--text-3); font-size: 16px; line-height: 1; padding: 0 4px; }
+  .ch-col-add:hover { color: #5b50c8; }
+  .ch-msg { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 10px 11px; margin-bottom: 8px; cursor: pointer; }
+  .ch-msg:hover { border-color: #c9c3f0; }
+  .ch-msg-title { font-size: 13px; font-weight: 500; color: var(--text); line-height: 1.35; }
+  .ch-msg-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 7px; font-size: 11.5px; color: var(--text-3); }
+  .ch-chip { font-size: 10.5px; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: rgba(91, 80, 200, .1); color: #5b50c8; white-space: nowrap; }
+  .ch-chip.late { background: rgba(232, 68, 90, .1); color: #e8445a; }
+  .ch-chip.soon { background: rgba(232, 160, 40, .14); color: #b7791f; }
+  .ch-msg-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
+  .ch-msg-link { font-size: 11.5px; color: var(--text-3); text-decoration: none; }
+  .ch-msg-link:hover { color: #5b50c8; }
+  .ch-next { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; font-size: 11px; padding: 2px 8px; cursor: pointer; color: var(--text-2); }
+  .ch-next:hover { border-color: #5b50c8; color: #5b50c8; }
+  .ch-col-empty { font-size: 12px; color: var(--text-3); padding: 8px 4px; }
+  .ch-more { font-size: 11.5px; color: var(--text-3); padding: 2px 4px; }
   /* ── Financeiro ── */
   .fin-year { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
   .fin-year button { border: 1px solid var(--border); background: var(--surface); border-radius: 6px; width: 26px; height: 26px; cursor: pointer; color: var(--text-2); font-size: 15px; line-height: 1; }
@@ -1522,6 +1560,9 @@
       <button class="nav-item-v2" data-view="inspiracoes" data-icon="🎭" onclick="setMainNav(this)">
         <span class="nav-item-v2-icon">🎭</span><span class="nav-item-v2-label">Inspirações</span>
       </button>
+      <button class="nav-item-v2" data-view="canais" data-icon="📣" onclick="setMainNav(this)">
+        <span class="nav-item-v2-icon">📣</span><span class="nav-item-v2-label">Canais</span>
+      </button>
 
       <div class="nav-section-title" style="margin-top: 14px;">Participação</div>
       <button class="nav-item-v2" data-view="colaboracoes" data-icon="👥" onclick="setMainNav(this)">
@@ -1683,6 +1724,20 @@
   </div>
 
     <!-- Placeholder view for menu items without functionality yet -->
+    <!-- Canais do Instagram view -->
+    <div id="view-canais" style="display:none; flex-direction:column; flex:1;">
+      <div class="topbar">
+        <div class="topbar-title">Canais do Instagram</div>
+        <div class="topbar-actions">
+          <button class="btn btn-primary" onclick="openChannelMsgModal()">+ Nova mensagem</button>
+        </div>
+      </div>
+      <div class="content-area">
+        <div class="ch-cards" id="ch-cards"></div>
+        <div class="ch-board" id="ch-board"></div>
+      </div>
+    </div>
+
     <!-- Financeiro view -->
     <div id="view-financeiro" style="display:none; flex-direction:column; flex:1;">
       <div class="topbar">
@@ -2733,6 +2788,101 @@
   </div>
 </div>
 
+<!-- Canais: mensagem -->
+<div class="modal-overlay" id="chmsg-modal" onclick="handleOverlayClick(event,'chmsg-modal')">
+  <div class="modal" style="max-width:540px;">
+    <div class="modal-hero">
+      <div class="modal-title-text" id="chmsg-modal-title">Nova mensagem</div>
+    </div>
+    <div class="modal-body" style="padding:20px 22px;">
+      <div class="nf-meta-grid" style="grid-template-columns:1fr 1fr; margin-top:0;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Canal</label>
+          <select class="form-input" id="cm-canal" onchange="updateChannelMsgHints()"></select>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Status</label>
+          <select class="form-input" id="cm-status" onchange="updateChannelMsgHints()"></select>
+        </div>
+      </div>
+      <div class="form-group" style="margin-top:14px;">
+        <label class="form-label">Título</label>
+        <input class="form-input" id="cm-titulo" placeholder="Ex: Vaga front-end júnior no Nubank" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Link</label>
+        <input class="form-input" id="cm-link" placeholder="https://" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Mensagem</label>
+        <textarea class="form-input" id="cm-texto" rows="4" placeholder="Texto que vai no canal (opcional enquanto for achado)"></textarea>
+      </div>
+      <div class="nf-meta-grid" style="grid-template-columns:1fr 1fr; margin-top:0;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" id="cm-data-label">Data de envio</label>
+          <input class="form-input" id="cm-data" type="date" />
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" id="cm-prazo-label">Prazo</label>
+          <input class="form-input" id="cm-prazo" type="date" />
+        </div>
+      </div>
+    </div>
+    <div class="new-modal-footer">
+      <div class="new-modal-footer-actions" style="justify-content:space-between;">
+        <button class="btn" id="cm-delete-btn" onclick="deleteChannelMsg()" style="display:none; color:#e8445a; border-color:#fcd0d7;">Excluir</button>
+        <div style="display:flex; gap:7px; margin-left:auto;">
+          <button class="btn" onclick="closeChannelMsgModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveChannelMsg()">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Canais: configurar canal -->
+<div class="modal-overlay" id="channel-modal" onclick="handleOverlayClick(event,'channel-modal')">
+  <div class="modal" style="max-width:460px;">
+    <div class="modal-hero">
+      <div class="modal-title-text" id="channel-modal-title">Canal</div>
+    </div>
+    <div class="modal-body" style="padding:20px 22px;">
+      <div class="nf-meta-grid" style="grid-template-columns:70px 1fr; margin-top:0;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Ícone</label>
+          <input class="form-input" id="ch-emoji" maxlength="4" style="text-align:center;" />
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Nome</label>
+          <input class="form-input" id="ch-nome" />
+        </div>
+      </div>
+      <div class="nf-meta-grid" style="grid-template-columns:1fr 1fr; margin-top:14px;">
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" id="ch-membros-label">Membros hoje</label>
+          <input class="form-input" id="ch-membros" type="number" min="0" placeholder="0" />
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">Meta por semana</label>
+          <input class="form-input" id="ch-meta" type="number" min="0" placeholder="Ex: 3" />
+        </div>
+      </div>
+      <div class="form-group" style="margin-top:14px; margin-bottom:0;">
+        <label class="form-label">Link do canal</label>
+        <input class="form-input" id="ch-link" placeholder="https://ig.me/j/..." />
+      </div>
+    </div>
+    <div class="new-modal-footer">
+      <div class="new-modal-footer-actions" style="justify-content:flex-end;">
+        <div style="display:flex; gap:7px;">
+          <button class="btn" onclick="closeChannelModal()">Cancelar</button>
+          <button class="btn btn-primary" onclick="saveChannel()">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- Financeiro: lançamento -->
 <div class="modal-overlay" id="finance-modal" onclick="handleOverlayClick(event,'finance-modal')">
   <div class="modal" style="max-width:520px;">
@@ -3297,7 +3447,7 @@ function setSyncStatus(state, msg) {
 /* Reúne todos os datasets num único objeto pra salvar em um arquivo só */
 function collectAllData() {
   return {
-    posts, partners, collaborations, lectures, finances, guidelines, analyticsOverrides, analyticsGoals, brainstormNotes, inspirations, inspTipos: INSP_TIPOS,
+    posts, partners, collaborations, lectures, finances, igChannels, channelMsgs, guidelines, analyticsOverrides, analyticsGoals, brainstormNotes, inspirations, inspTipos: INSP_TIPOS,
     requiredPostsByMonth, fixedRequiredPosts, annualRequiredPostsByYear, fixedAnnualRequiredPosts,
     requiredPostRecurrence,
     requiredPostsHistory: loadStrategyHistory(), productionTimes, platHoras, platDias,
@@ -3326,6 +3476,15 @@ function applyRemoteData(data) {
     lectures = data.lectures;
     nextLectureId = lectures.length ? Math.max(...lectures.map(l => Number(l.id) || 0)) + 1 : 1;
     localStorage.setItem(LECTURES_STORAGE_KEY, JSON.stringify(lectures));
+  }
+  if (Array.isArray(data.igChannels) && data.igChannels.length) {
+    igChannels = data.igChannels;
+    localStorage.setItem(IG_CHANNELS_KEY, JSON.stringify(igChannels));
+  }
+  if (Array.isArray(data.channelMsgs)) {
+    channelMsgs = data.channelMsgs;
+    nextChannelMsgId = channelMsgs.length ? Math.max(...channelMsgs.map(m => Number(m.id) || 0)) + 1 : 1;
+    localStorage.setItem(CHANNEL_MSGS_KEY, JSON.stringify(channelMsgs));
   }
   if (Array.isArray(data.finances)) {
     finances = data.finances;
@@ -3638,6 +3797,7 @@ function importLocalBackup(event) {
       Array.isArray(data.partners) ? `${data.partners.length} parceiros` : null,
       Array.isArray(data.lectures) ? `${data.lectures.length} palestras` : null,
       Array.isArray(data.finances) ? `${data.finances.length} lançamentos financeiros` : null,
+      Array.isArray(data.channelMsgs) ? `${data.channelMsgs.length} mensagens de canais` : null,
       Array.isArray(data.brainstormNotes) ? `${data.brainstormNotes.length} notas de brainstorm` : null,
     ].filter(Boolean).join(', ');
     const ok = confirm(
@@ -10200,6 +10360,248 @@ const PLACEHOLDER_META = {
   parceiros:     { icon:'💼', title:'Parceiros',         text:'Em breve você vai poder acompanhar marcas e parceiros comerciais por aqui.' },
 };
 
+/* ─── Canais do Instagram ─────────────────────────────────────────────────
+   Canais de transmissão. Cada mensagem passa por: achado → rascunho →
+   agendada → enviada. Membros ficam guardados por mês (YYYY-MM). */
+const IG_CHANNELS_KEY = 'content-manager-ig-channels-v1';
+const CHANNEL_MSGS_KEY = 'content-manager-channel-msgs-v1';
+const DEFAULT_IG_CHANNELS = [
+  { id: 'cursos-vagas', nome: 'Cursos & Vagas', emoji: '🎓', metaSemanal: 3, link: '', membros: {} },
+  { id: 'radar-tech',   nome: 'Radar Tech',     emoji: '📡', metaSemanal: 3, link: '', membros: {} },
+  { id: 'eventos-tech', nome: 'Eventos Tech',   emoji: '🎟️', metaSemanal: 2, link: '', membros: {} },
+];
+const CH_STATUS = [
+  { key: 'achado',   label: 'Achados',   next: 'Rascunho' },
+  { key: 'rascunho', label: 'Rascunhos', next: 'Agendar' },
+  { key: 'agendada', label: 'Agendadas', next: 'Enviada' },
+  { key: 'enviada',  label: 'Enviadas',  next: null },
+];
+const CH_PRAZO_LABEL = { 'cursos-vagas': 'Inscrições até', 'eventos-tech': 'Data do evento', 'radar-tech': 'Relevante até' };
+function chLoad(key, fallback) {
+  try { const v = JSON.parse(localStorage.getItem(key) || 'null'); return Array.isArray(v) && v.length ? v : fallback; }
+  catch (e) { return fallback; }
+}
+let igChannels = chLoad(IG_CHANNELS_KEY, DEFAULT_IG_CHANNELS.map(c => ({ ...c, membros: {} })));
+let channelMsgs = chLoad(CHANNEL_MSGS_KEY, []);
+let nextChannelMsgId = channelMsgs.length ? Math.max(...channelMsgs.map(m => Number(m.id) || 0)) + 1 : 1;
+let chFilter = null;          // id do canal selecionado (null = todos)
+let editingChannelMsgId = null;
+let editingChannelId = null;
+
+function chSave() {
+  localStorage.setItem(IG_CHANNELS_KEY, JSON.stringify(igChannels));
+  localStorage.setItem(CHANNEL_MSGS_KEY, JSON.stringify(channelMsgs));
+  if (typeof touchLocalTimestamp === 'function') touchLocalTimestamp();
+  scheduleCloudSync();
+}
+function chToday() {
+  const t = new Date();
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+}
+function chMonthKey(offset = 0) {
+  const t = new Date(); t.setDate(1); t.setMonth(t.getMonth() + offset);
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}`;
+}
+function chWeekRange() {
+  const t = new Date(); t.setHours(0, 0, 0, 0);
+  const mon = new Date(t); mon.setDate(t.getDate() - ((t.getDay() + 6) % 7));
+  const sun = new Date(mon); sun.setDate(mon.getDate() + 6);
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  return [iso(mon), iso(sun)];
+}
+function chDateBR(d) { return d ? `${d.slice(8, 10)}/${d.slice(5, 7)}` : ''; }
+function chDaysUntil(d) {
+  if (!d) return null;
+  const a = new Date(d + 'T00:00:00'), b = new Date(chToday() + 'T00:00:00');
+  return Math.round((a - b) / 86400000);
+}
+function chLatestMembers(c) {
+  const keys = Object.keys(c.membros || {}).sort();
+  if (!keys.length) return { now: null, delta: null };
+  const now = Number(c.membros[keys[keys.length - 1]]) || 0;
+  const prev = keys.length > 1 ? Number(c.membros[keys[keys.length - 2]]) || 0 : null;
+  return { now, delta: prev === null ? null : now - prev };
+}
+
+function renderChannels() {
+  const cardsEl = document.getElementById('ch-cards');
+  if (!cardsEl) return;
+  const [ws, we] = chWeekRange();
+  cardsEl.innerHTML = igChannels.map(c => {
+    const msgs = channelMsgs.filter(m => m.canalId === c.id);
+    const sentWeek = msgs.filter(m => m.status === 'enviada' && m.data >= ws && m.data <= we).length;
+    const pend = msgs.filter(m => m.status !== 'enviada').length;
+    const mem = chLatestMembers(c);
+    const meta = Number(c.metaSemanal) || 0;
+    return `<div class="ch-card${chFilter === c.id ? ' active' : ''}" role="button" tabindex="0" onclick="setChannelFilter('${c.id}')">
+      <div class="ch-card-head">
+        <div class="ch-card-name"><span>${escapeHtml(c.emoji || '📣')}</span><span>${escapeHtml(c.nome)}</span></div>
+        <button type="button" class="ch-card-edit" title="Configurar canal" onclick="event.stopPropagation(); openChannelModal('${c.id}')">⚙️</button>
+      </div>
+      <div class="ch-card-nums">
+        <div><div class="ch-num-value">${mem.now === null ? '—' : mem.now.toLocaleString('pt-BR')}</div>
+          <div class="ch-num-label">membros${mem.delta ? ` · <span class="${mem.delta > 0 ? 'ch-delta-up' : ''}">${mem.delta > 0 ? '+' : ''}${mem.delta}</span> no mês` : ''}</div></div>
+        <div><div class="ch-num-value ${meta && sentWeek >= meta ? 'ch-week-ok' : ''}">${sentWeek}${meta ? `<span style="font-size:13px; color:var(--text-3); font-weight:500;">/${meta}</span>` : ''}</div>
+          <div class="ch-num-label">enviadas na semana</div></div>
+        <div><div class="ch-num-value">${pend}</div><div class="ch-num-label">na fila</div></div>
+      </div>
+    </div>`;
+  }).join('');
+  renderChannelBoard();
+}
+function setChannelFilter(id) {
+  chFilter = chFilter === id ? null : id;
+  renderChannels();
+}
+function renderChannelBoard() {
+  const el = document.getElementById('ch-board');
+  const list = channelMsgs.filter(m => !chFilter || m.canalId === chFilter);
+  const chById = Object.fromEntries(igChannels.map(c => [c.id, c]));
+  el.innerHTML = CH_STATUS.map(st => {
+    let items = list.filter(m => m.status === st.key);
+    if (st.key === 'enviada') items.sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')));
+    else items.sort((a, b) => String(a.data || a.prazo || '9999').localeCompare(String(b.data || b.prazo || '9999')));
+    const total = items.length;
+    if (st.key === 'enviada') items = items.slice(0, 15);
+    const cards = items.map(m => {
+      const c = chById[m.canalId];
+      const dl = chDaysUntil(m.prazo);
+      let prazoChip = '';
+      if (m.prazo && m.status !== 'enviada') {
+        const cls = dl < 0 ? 'late' : dl <= 3 ? 'soon' : '';
+        const word = m.canalId === 'eventos-tech' ? 'evento' : 'prazo';
+        const txt = dl < 0 ? `${m.canalId === 'eventos-tech' ? 'evento foi' : 'venceu'} ${chDateBR(m.prazo)}` : dl === 0 ? `${word} hoje` : `${word} ${chDateBR(m.prazo)}`;
+        prazoChip = `<span class="ch-chip ${cls}">${txt}</span>`;
+      }
+      const when = m.data ? (m.status === 'enviada' ? `enviada ${chDateBR(m.data)}` : `📅 ${chDateBR(m.data)}`) : '';
+      return `<div class="ch-msg" onclick="openChannelMsgModal(${m.id})">
+        <div class="ch-msg-title">${escapeHtml(m.titulo || '(sem título)')}</div>
+        <div class="ch-msg-meta">${!chFilter && c ? `<span class="ch-chip">${escapeHtml(c.emoji || '')} ${escapeHtml(c.nome)}</span>` : ''}${when ? `<span>${when}</span>` : ''}${prazoChip}</div>
+        ${m.link || st.next ? `<div class="ch-msg-foot">
+          ${m.link ? `<a class="ch-msg-link" href="${escapeHtml(m.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">🔗 link</a>` : '<span></span>'}
+          ${st.next ? `<button type="button" class="ch-next" onclick="event.stopPropagation(); advanceChannelMsg(${m.id})">${st.next} →</button>` : ''}
+        </div>` : ''}
+      </div>`;
+    }).join('');
+    return `<div class="ch-col">
+      <div class="ch-col-head"><span>${st.label} <span class="ch-col-count">${total}</span></span>
+        ${st.key !== 'enviada' ? `<button type="button" class="ch-col-add" title="Adicionar em ${st.label}" onclick="openChannelMsgModal(null, '${st.key}')">+</button>` : ''}</div>
+      ${cards || `<div class="ch-col-empty">${st.key === 'achado' ? 'Guarde aqui vagas, notícias e eventos que encontrar.' : 'Nada por aqui.'}</div>`}
+      ${st.key === 'enviada' && total > items.length ? `<div class="ch-more">+ ${total - items.length} mais antigas</div>` : ''}
+    </div>`;
+  }).join('');
+}
+function advanceChannelMsg(id) {
+  const m = channelMsgs.find(x => x.id === id);
+  if (!m) return;
+  const order = CH_STATUS.map(s => s.key);
+  const i = order.indexOf(m.status);
+  if (i < 0 || i >= order.length - 1) return;
+  if (order[i + 1] === 'agendada') { openChannelMsgModal(id, 'agendada'); return; }  // pede a data
+  m.status = order[i + 1];
+  if (m.status === 'enviada') m.data = m.data && m.data <= chToday() ? m.data : chToday();
+  chSave();
+  renderChannels();
+}
+
+function updateChannelMsgHints() {
+  const canal = document.getElementById('cm-canal').value;
+  const st = document.getElementById('cm-status').value;
+  document.getElementById('cm-prazo-label').textContent = CH_PRAZO_LABEL[canal] || 'Prazo';
+  document.getElementById('cm-data-label').textContent = st === 'enviada' ? 'Enviada em' : st === 'agendada' ? 'Enviar em' : 'Enviar em (opcional)';
+  document.getElementById('cm-titulo').placeholder = canal === 'eventos-tech' ? 'Ex: Front in Sampa 2027'
+    : canal === 'radar-tech' ? 'Ex: Angular 22 lançado' : 'Ex: Vaga front-end júnior no Nubank';
+}
+function openChannelMsgModal(id, forceStatus) {
+  const m = id != null ? channelMsgs.find(x => x.id === id) : null;
+  editingChannelMsgId = m ? m.id : null;
+  document.getElementById('chmsg-modal-title').textContent = m ? 'Editar mensagem' : 'Nova mensagem';
+  document.getElementById('cm-canal').innerHTML = igChannels.map(c => `<option value="${c.id}">${escapeHtml(c.emoji || '')} ${escapeHtml(c.nome)}</option>`).join('');
+  document.getElementById('cm-status').innerHTML = CH_STATUS.map(s => `<option value="${s.key}">${s.label.replace(/s$/, '')}</option>`).join('');
+  document.getElementById('cm-canal').value = m ? m.canalId : (chFilter || igChannels[0].id);
+  document.getElementById('cm-status').value = forceStatus || (m ? m.status : 'achado');
+  document.getElementById('cm-titulo').value = m ? (m.titulo || '') : '';
+  document.getElementById('cm-link').value = m ? (m.link || '') : '';
+  document.getElementById('cm-texto').value = m ? (m.texto || '') : '';
+  document.getElementById('cm-data').value = m ? (m.data || '') : '';
+  document.getElementById('cm-prazo').value = m ? (m.prazo || '') : '';
+  document.getElementById('cm-delete-btn').style.display = m ? '' : 'none';
+  updateChannelMsgHints();
+  document.getElementById('chmsg-modal').classList.add('open');
+  setTimeout(() => document.getElementById(forceStatus === 'agendada' && m ? 'cm-data' : 'cm-titulo').focus(), 50);
+}
+function closeChannelMsgModal() {
+  document.getElementById('chmsg-modal').classList.remove('open');
+  editingChannelMsgId = null;
+}
+function saveChannelMsg() {
+  const titulo = document.getElementById('cm-titulo').value.trim();
+  const status = document.getElementById('cm-status').value;
+  let data = document.getElementById('cm-data').value;
+  if (!titulo) { alert('Preencha o título.'); return; }
+  if (status === 'agendada' && !data) { alert('Informe a data de envio.'); return; }
+  if (status === 'enviada' && !data) data = chToday();
+  const entry = {
+    id: editingChannelMsgId != null ? editingChannelMsgId : nextChannelMsgId++,
+    canalId: document.getElementById('cm-canal').value,
+    status, titulo,
+    link: document.getElementById('cm-link').value.trim(),
+    texto: document.getElementById('cm-texto').value.trim(),
+    data,
+    prazo: document.getElementById('cm-prazo').value,
+  };
+  if (editingChannelMsgId != null) channelMsgs = channelMsgs.map(m => m.id === editingChannelMsgId ? entry : m);
+  else channelMsgs.push(entry);
+  chSave();
+  closeChannelMsgModal();
+  renderChannels();
+}
+function deleteChannelMsg() {
+  if (editingChannelMsgId == null) return;
+  if (!confirm('Excluir esta mensagem?')) return;
+  channelMsgs = channelMsgs.filter(m => m.id !== editingChannelMsgId);
+  chSave();
+  closeChannelMsgModal();
+  renderChannels();
+}
+
+function openChannelModal(id) {
+  const c = igChannels.find(x => x.id === id);
+  if (!c) return;
+  editingChannelId = id;
+  const mk = chMonthKey();
+  const names = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  document.getElementById('channel-modal-title').textContent = c.nome;
+  document.getElementById('ch-emoji').value = c.emoji || '';
+  document.getElementById('ch-nome').value = c.nome || '';
+  document.getElementById('ch-membros-label').textContent = `Membros (${names[Number(mk.slice(5, 7)) - 1]}/${mk.slice(2, 4)})`;
+  document.getElementById('ch-membros').value = (c.membros || {})[mk] ?? '';
+  document.getElementById('ch-meta').value = c.metaSemanal ?? '';
+  document.getElementById('ch-link').value = c.link || '';
+  document.getElementById('channel-modal').classList.add('open');
+}
+function closeChannelModal() {
+  document.getElementById('channel-modal').classList.remove('open');
+  editingChannelId = null;
+}
+function saveChannel() {
+  const c = igChannels.find(x => x.id === editingChannelId);
+  if (!c) return;
+  const nome = document.getElementById('ch-nome').value.trim();
+  if (!nome) { alert('Preencha o nome do canal.'); return; }
+  c.nome = nome;
+  c.emoji = document.getElementById('ch-emoji').value.trim();
+  c.link = document.getElementById('ch-link').value.trim();
+  const meta = document.getElementById('ch-meta').value;
+  c.metaSemanal = meta === '' ? 0 : Math.max(0, parseInt(meta, 10) || 0);
+  const mem = document.getElementById('ch-membros').value;
+  c.membros = c.membros || {};
+  if (mem !== '') c.membros[chMonthKey()] = Math.max(0, parseInt(mem, 10) || 0);
+  chSave();
+  closeChannelModal();
+  renderChannels();
+}
+
 /* ─── Financeiro ──────────────────────────────────────────────────────────
    Lançamentos de receita e despesa. Afiliados: um lançamento por mês.
    Status: "confirmado" (recebido/pago) ou "previsto" (a receber/a pagar). */
@@ -11124,6 +11526,7 @@ function setMainNav(btn) {
   const inspiracoes = document.getElementById('view-inspiracoes');
   const colaboracoes = document.getElementById('view-colaboracoes');
   const financeiro = document.getElementById('view-financeiro');
+  const canais = document.getElementById('view-canais');
 
   home.style.display = 'none';
   gestao.style.display = 'none';
@@ -11135,6 +11538,7 @@ function setMainNav(btn) {
   inspiracoes.style.display = 'none';
   colaboracoes.style.display = 'none';
   if (financeiro) financeiro.style.display = 'none';
+  if (canais) canais.style.display = 'none';
 
   if (view === 'home') {
     home.style.display = 'flex';
@@ -11160,6 +11564,9 @@ function setMainNav(btn) {
   } else if (view === 'colaboracoes') {
     colaboracoes.style.display = 'flex';
     renderCollabs();
+  } else if (view === 'canais' && canais) {
+    canais.style.display = 'flex';
+    renderChannels();
   } else if (view === 'financeiro' && financeiro) {
     financeiro.style.display = 'flex';
     renderFinances();
