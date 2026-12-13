@@ -457,9 +457,9 @@
     {
       "id": 21,
       "titulo": "[reels] Ninguém vai te querer estudando igual um doido desse jeito, vdd não quisero",
-      "desc": "",
+      "desc": "ninguém vai te querer estudando igual um doido desse jeito 😌 verdade, não quiseram… mas olha onde eu cheguei 💜\n\n#programacao #dev #tech #estudos #carreiraemtech",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -471,8 +471,32 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 4,
+          "cena": "Eu estudando virada, café do lado. Texto na tela: \"ninguém vai te querer estudando igual um doido desse jeito\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 8,
+          "cena": "Eu olhando pra câmera, concordando. Fala: \"Verdade. Não quiseram mesmo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 18,
+          "cena": "Cortes rápidos: eu estudando, codando, anotando. Texto na tela: \"mas foi assim que eu consegui meu primeiro estágio\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 30,
+          "cena": "Eu no setup trabalhando. Texto na tela: \"e virei engenheira de software\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 40,
+          "cena": "Eu pra câmera, sorrindo. Fala: \"Então continua estudando igual um doido. Uma hora alguém quer — e é a empresa certa.\"",
           "feito": false
         }
       ],
@@ -893,19 +917,43 @@
     {
       "id": 38,
       "titulo": "[post] Trabalhar com o que não quer pra alcançar o que quer",
-      "desc": "",
+      "desc": "trabalhar com o que não quer pra alcançar o que quer 💜 não é o destino, é a ponte\n\n#carreiraemtech #dev #tech #motivacao",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Trabalhar com o que você não quer pra alcançar o que você quer\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 15,
+          "cena": "Eu falando pra câmera. Fala: \"Nem todo mundo começa no emprego dos sonhos. Às vezes o trabalho de hoje é só o meio do caminho.\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 28,
+          "cena": "Eu estudando depois do trabalho. Texto na tela: \"o que paga as contas hoje financia o que você quer amanhã\" Fala: \"Usa esse tempo pra estudar, montar portfólio, se preparar.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Eu pra câmera. Fala: \"O problema não é estar onde você não quer. É esquecer pra onde você tá indo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento, eu pra câmera. Texto na tela: \"não é o destino, é a ponte 🌉\" Fala: \"Continua.\"",
           "feito": false
         }
       ],
       "data": "2027-01-25",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -923,18 +971,43 @@
     {
       "id": 39,
       "titulo": "[post] Eu preciso fazer faculdade?",
-      "desc": "",
+      "desc": "preciso fazer faculdade pra entrar em tech? 🤔 a resposta que ninguém te dá direto\n\n#faculdade #carreiraemtech #dev #estagio",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": ""
+          "fim": 4,
+          "cena": "Eu pra câmera. Texto na tela: \"Eu preciso fazer faculdade pra trabalhar com tech?\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 14,
+          "cena": "Eu falando pra câmera. Fala: \"Resposta curta: não é obrigatório. Tem gente incrível sem diploma. Mas...\"",
+          "feito": false
+        },
+        {
+          "inicio": 14,
+          "fim": 28,
+          "cena": "Texto na tela: \"estágio quase sempre pede faculdade\" Fala: \"A maioria dos programas de estágio exige matrícula em curso superior. É a porta de entrada mais comum.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Texto na tela: \"alternativas: técnico, cursos, portfólio\" Fala: \"Se faculdade não cabe agora, técnico e cursos bons + portfólio também abrem portas. O que não dá é ficar parado.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 55,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Faculdade ajuda, mas quem te contrata é o que você sabe fazer. Escolhe o caminho que cabe na sua vida e começa.\"",
+          "feito": false
         }
       ],
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1607,13 +1680,37 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Um problema = uma solução\" Fala: \"Os 3 problemas que eu mais ouço de quem quer entrar em tech — e a solução de cada um.\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 20,
+          "cena": "Texto na tela: \"Problema: 'tô velha pra transição de carreira'\" Fala: \"Solução: experiência anterior é vantagem, não peso. Você já sabe trabalhar, lidar com gente, entregar. Tech precisa disso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 35,
+          "cena": "Texto na tela: \"Problema: 'medo de não ser boa o suficiente'\" Fala: \"Solução: ninguém começa boa. Compara seu capítulo 1 com o capítulo 1 dos outros, não com o 20.\"",
+          "feito": false
+        },
+        {
+          "inicio": 35,
+          "fim": 50,
+          "cena": "Texto na tela: \"Problema: 'faculdade ou curso?'\" Fala: \"Solução: se quer estágio, faculdade. Se quer velocidade, curso + portfólio. Os dois caminhos chegam.\"",
+          "feito": false
+        },
+        {
+          "inicio": 50,
+          "fim": 60,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Qual desses é o seu? Comenta aqui que eu te ajudo a pensar no próximo passo.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "roteiro",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -2184,19 +2281,43 @@
     {
       "id": 78,
       "titulo": "[reels] Um dia comigo no PrograMaria Summit",
-      "desc": "",
+      "desc": "um dia comigo no PrograMaria Summit 💜✨\n\n#programaria #mulheresnatecnologia #dev #eventostech",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Chegando no evento, credenciamento. Texto na tela: \"Um dia comigo no PrograMaria Summit 💜\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 15,
+          "cena": "Cortes: crachá, entrada, palco. Fala (voiceover): \"Cheguei, peguei meu crachá e já fui direto pras palestras.\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 28,
+          "cena": "Trechos das palestras que mais gostei + minhas anotações. Texto na tela: \"o que eu aprendi hoje\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Networking, fotos com outras devs, stands. Fala (voiceover): \"A melhor parte sempre é conhecer outras mulheres da área.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 55,
+          "cena": "Saindo do evento, fechamento pra câmera. Fala: \"Saio daqui com a cabeça cheia de ideia. Ano que vem eu volto.\"",
           "feito": false
         }
       ],
       "data": "2027-10-17",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4186,7 +4307,7 @@
       "titulo": "[reels] Aprendendo na prática: O que é Back-end?",
       "desc": "Série Aprendendo na prática — ep. 2",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4195,6 +4316,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot8"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Aprendendo na prática: o que é Back-end? 🍽️\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Eu falando pra câmera. Fala: \"Imagina um restaurante. O front-end é o salão: o que você vê, o cardápio, a mesa bonita.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 30,
+          "cena": "Texto na tela: \"back-end = a cozinha\" Fala: \"O back-end é a cozinha: onde a comida é preparada, longe dos seus olhos. É onde ficam as regras, o banco de dados, a lógica.\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Eu pra câmera. Fala: \"Quando você faz login num app, é o back-end que confere sua senha e busca seus dados. Sem ele, o salão é só decoração.\"",
+          "feito": false
+        },
+        {
+          "inicio": 45,
+          "fim": 58,
+          "cena": "Fechamento. Texto na tela: \"front = o que você vê | back = o que faz funcionar\" Fala: \"No próximo episódio: o que é uma API. Me segue pra não perder.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -4202,7 +4355,7 @@
       "titulo": "[reels] Aprendendo na prática: O que é uma API?",
       "desc": "Série Aprendendo na prática — ep. 3",
       "data": "2026-12-28",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4211,6 +4364,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot8"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Aprendendo na prática: o que é uma API? 🍽️\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Eu falando pra câmera. Fala: \"No episódio passado, o back-end era a cozinha e o front-end era o salão. Mas quem leva seu pedido até lá?\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 30,
+          "cena": "Texto na tela: \"API = o garçom\" Fala: \"A API é o garçom: você pede, ela leva pra cozinha e traz a resposta pronta pra você.\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Eu pra câmera. Fala: \"Quando um app mostra a previsão do tempo, ele pediu pra API de outro serviço. Você não vê a cozinha, só recebe o prato.\"",
+          "feito": false
+        },
+        {
+          "inicio": 45,
+          "fim": 58,
+          "cena": "Fechamento. Texto na tela: \"API: quem conecta um sistema no outro\" Fala: \"Salva pra lembrar e me conta qual conceito você quer no próximo episódio.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -4233,7 +4418,7 @@
       "titulo": "[reels] TBT: de onde eu vim até aqui (conquistas)",
       "desc": "TBT mensal (meio do mês) — conexão + conquistas: primeiro estágio, carreira, palestrante no TDC, apto",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4242,6 +4427,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot15"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Foto ou vídeo antigo meu estudando. Texto na tela: \"TBT: de onde eu vim até aqui 💜\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Foto da época do estágio. Texto na tela: \"primeiro estágio\" Fala (voiceover): \"Comecei como estagiária, sem saber se ia dar certo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 28,
+          "cena": "Eu trabalhando hoje. Texto na tela: \"engenheira de software\" Fala (voiceover): \"Hoje sou engenheira de software e trabalho com o que eu amo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 40,
+          "cena": "Foto palestrando no TDC. Texto na tela: \"palestrante no TDC\" Fala (voiceover): \"Já palestrei em um dos maiores eventos de tecnologia do país.\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 55,
+          "cena": "Eu no meu apartamento. Texto na tela: \"meu cantinho 🏠\" Fala: \"E conquistei meu apartamento. Se você tá no começo: continua. Vale a pena.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -8226,5 +8443,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:26:07.000Z"
+  "_updatedAt": "2026-12-13T16:28:07.000Z"
 }
