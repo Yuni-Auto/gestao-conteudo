@@ -5802,6 +5802,33 @@
     }
   ],
   "finances": [],
+  "igChannels": [
+    {
+      "id": "cursos-vagas",
+      "nome": "Cursos & Vagas",
+      "emoji": "🎓",
+      "metaSemanal": 3,
+      "link": "",
+      "membros": {}
+    },
+    {
+      "id": "radar-tech",
+      "nome": "Radar Tech",
+      "emoji": "📡",
+      "metaSemanal": 3,
+      "link": "",
+      "membros": {}
+    },
+    {
+      "id": "eventos-tech",
+      "nome": "Eventos Tech",
+      "emoji": "🎟️",
+      "metaSemanal": 2,
+      "link": "",
+      "membros": {}
+    }
+  ],
+  "channelMsgs": [],
   "guidelines": [
     {
       "label": "Sponsored Posts",
@@ -8614,5 +8641,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:49:31.563Z"
+  "_updatedAt": "2026-12-13T17:04:00.569Z"
 }
