@@ -231,7 +231,7 @@
       "titulo": "[carousel] Stacks que uso no meu dia a dia",
       "desc": "Stacks que uso:\n\n* Angular 21+\n* Sass\n* CI/CD\n* Typescript",
       "data": "2026-11-12",
-      "status": "design",
+      "status": "revisado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -241,7 +241,37 @@
       "carouselLegenda": "Stacks que uso:\n\n* Angular 21+\n* Sass\n* CI/CD\n* Typescript",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Stacks que uso no meu dia a dia",
+          "texto": "Sendo dev pleno",
+          "feito": false
+        },
+        {
+          "titulo": "Angular 21+",
+          "texto": "(MFEs e Monolito)",
+          "feito": false
+        },
+        {
+          "titulo": "Sass",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "CI/CD",
+          "texto": "(Git Hub Actions)",
+          "feito": false
+        },
+        {
+          "titulo": "Typescript",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Cloud/On-premise",
+          "texto": "(Azure/Red Hat OpenShift)",
+          "feito": false
+        },
+        {
+          "titulo": "Redes",
           "texto": "",
           "feito": false
         }
@@ -427,9 +457,9 @@
     {
       "id": 21,
       "titulo": "[reels] Ninguém vai te querer estudando igual um doido desse jeito, vdd não quisero",
-      "desc": "",
+      "desc": "ninguém vai te querer estudando igual um doido desse jeito 😌 verdade, não quiseram… mas olha onde eu cheguei 💜\n\n#programacao #dev #tech #estudos #carreiraemtech",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -441,8 +471,32 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 4,
+          "cena": "Eu estudando virada, café do lado. Texto na tela: \"ninguém vai te querer estudando igual um doido desse jeito\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 8,
+          "cena": "Eu olhando pra câmera, concordando. Fala: \"Verdade. Não quiseram mesmo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 18,
+          "cena": "Cortes rápidos: eu estudando, codando, anotando. Texto na tela: \"mas foi assim que eu consegui meu primeiro estágio\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 30,
+          "cena": "Eu no setup trabalhando. Texto na tela: \"e virei engenheira de software\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 40,
+          "cena": "Eu pra câmera, sorrindo. Fala: \"Então continua estudando igual um doido. Uma hora alguém quer — e é a empresa certa.\"",
           "feito": false
         }
       ],
@@ -664,23 +718,43 @@
     {
       "id": 29,
       "titulo": "[reels] Batemos 10k de seguidores",
-      "desc": "",
+      "desc": "BATEMOS 10 MIL 💜✨ obrigada a cada um de vocês que faz parte disso\n\n#dev #tech #carreiraemtech #10k",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Pega um cupcake com uma vela e soprar-la"
+          "cena": "Eu segurando um cupcake com vela acesa. Texto na tela: \"batemos 10 MIL 💜\"",
+          "feito": false
         },
         {
-          "inicio": 4,
-          "fim": 6,
-          "cena": "Olhar feliz e agradecer"
+          "inicio": 3,
+          "fim": 8,
+          "cena": "Eu soprando a vela, feliz.",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 20,
+          "cena": "Eu pra câmera agradecendo. Fala: \"Obrigada a cada pessoa que chegou, comentou, salvou e compartilhou. Isso aqui é nosso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 35,
+          "cena": "Cortes rápidos: estudando, palestrando, gravando. Texto na tela: \"um post de cada vez\"",
+          "feito": false
+        },
+        {
+          "inicio": 35,
+          "fim": 45,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Agora rumo aos próximos. Fica comigo?\"",
+          "feito": false
         }
       ],
       "data": "2027-01-19",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -863,19 +937,43 @@
     {
       "id": 38,
       "titulo": "[post] Trabalhar com o que não quer pra alcançar o que quer",
-      "desc": "",
+      "desc": "trabalhar com o que não quer pra alcançar o que quer 💜 não é o destino, é a ponte\n\n#carreiraemtech #dev #tech #motivacao",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Trabalhar com o que você não quer pra alcançar o que você quer\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 15,
+          "cena": "Eu falando pra câmera. Fala: \"Nem todo mundo começa no emprego dos sonhos. Às vezes o trabalho de hoje é só o meio do caminho.\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 28,
+          "cena": "Eu estudando depois do trabalho. Texto na tela: \"o que paga as contas hoje financia o que você quer amanhã\" Fala: \"Usa esse tempo pra estudar, montar portfólio, se preparar.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Eu pra câmera. Fala: \"O problema não é estar onde você não quer. É esquecer pra onde você tá indo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento, eu pra câmera. Texto na tela: \"não é o destino, é a ponte 🌉\" Fala: \"Continua.\"",
           "feito": false
         }
       ],
       "data": "2027-01-25",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -893,18 +991,43 @@
     {
       "id": 39,
       "titulo": "[post] Eu preciso fazer faculdade?",
-      "desc": "",
+      "desc": "preciso fazer faculdade pra entrar em tech? 🤔 a resposta que ninguém te dá direto\n\n#faculdade #carreiraemtech #dev #estagio",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": ""
+          "fim": 4,
+          "cena": "Eu pra câmera. Texto na tela: \"Eu preciso fazer faculdade pra trabalhar com tech?\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 14,
+          "cena": "Eu falando pra câmera. Fala: \"Resposta curta: não é obrigatório. Tem gente incrível sem diploma. Mas...\"",
+          "feito": false
+        },
+        {
+          "inicio": 14,
+          "fim": 28,
+          "cena": "Texto na tela: \"estágio quase sempre pede faculdade\" Fala: \"A maioria dos programas de estágio exige matrícula em curso superior. É a porta de entrada mais comum.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Texto na tela: \"alternativas: técnico, cursos, portfólio\" Fala: \"Se faculdade não cabe agora, técnico e cursos bons + portfólio também abrem portas. O que não dá é ficar parado.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 55,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Faculdade ajuda, mas quem te contrata é o que você sabe fazer. Escolhe o caminho que cabe na sua vida e começa.\"",
+          "feito": false
         }
       ],
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1303,7 +1426,7 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-21",
+      "data": "",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -1577,13 +1700,37 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Um problema = uma solução\" Fala: \"Os 3 problemas que eu mais ouço de quem quer entrar em tech — e a solução de cada um.\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 20,
+          "cena": "Texto na tela: \"Problema: 'tô velha pra transição de carreira'\" Fala: \"Solução: experiência anterior é vantagem, não peso. Você já sabe trabalhar, lidar com gente, entregar. Tech precisa disso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 35,
+          "cena": "Texto na tela: \"Problema: 'medo de não ser boa o suficiente'\" Fala: \"Solução: ninguém começa boa. Compara seu capítulo 1 com o capítulo 1 dos outros, não com o 20.\"",
+          "feito": false
+        },
+        {
+          "inicio": 35,
+          "fim": 50,
+          "cena": "Texto na tela: \"Problema: 'faculdade ou curso?'\" Fala: \"Solução: se quer estágio, faculdade. Se quer velocidade, curso + portfólio. Os dois caminhos chegam.\"",
+          "feito": false
+        },
+        {
+          "inicio": 50,
+          "fim": 60,
+          "cena": "Fechamento, eu pra câmera. Fala: \"Qual desses é o seu? Comenta aqui que eu te ajudo a pensar no próximo passo.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "roteiro",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -1620,7 +1767,7 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-12",
+      "data": "",
       "status": "design",
       "plataformas": [
         "ig"
@@ -1974,7 +2121,7 @@
         }
       ],
       "scenes": [],
-      "data": "2026-12-14",
+      "data": "",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -2154,19 +2301,43 @@
     {
       "id": 78,
       "titulo": "[reels] Um dia comigo no PrograMaria Summit",
-      "desc": "",
+      "desc": "um dia comigo no PrograMaria Summit 💜✨\n\n#programaria #mulheresnatecnologia #dev #eventostech",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Chegando no evento, credenciamento. Texto na tela: \"Um dia comigo no PrograMaria Summit 💜\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 15,
+          "cena": "Cortes: crachá, entrada, palco. Fala (voiceover): \"Cheguei, peguei meu crachá e já fui direto pras palestras.\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 28,
+          "cena": "Trechos das palestras que mais gostei + minhas anotações. Texto na tela: \"o que eu aprendi hoje\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 42,
+          "cena": "Networking, fotos com outras devs, stands. Fala (voiceover): \"A melhor parte sempre é conhecer outras mulheres da área.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 55,
+          "cena": "Saindo do evento, fechamento pra câmera. Fala: \"Saio daqui com a cabeça cheia de ideia. Ano que vem eu volto.\"",
           "feito": false
         }
       ],
       "data": "2027-10-17",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3495,18 +3666,43 @@
     {
       "id": 114,
       "titulo": "[carossel] Coisas que faria diferente se eu começasse a faculdade hoje",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Se eu pudesse voltar pro primeiro período, faria algumas coisas diferente 💜 E você, o que acrescentaria?",
+      "carouselLegenda": "Se eu pudesse voltar pro primeiro período, faria algumas coisas diferente 💜 E você, o que acrescentaria?",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Coisas que faria diferente se eu começasse a faculdade hoje",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Estudaria lógica de programação antes de decorar sintaxe",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não ficaria só no que a faculdade ensina",
+          "texto": "cursos e workshops fora da grade aceleram muito",
+          "feito": false
+        },
+        {
+          "titulo": "Procuraria estágio desde cedo",
+          "texto": "experiência conta tanto quanto o diploma",
+          "feito": false
+        },
+        {
+          "titulo": "Estudaria com um grupo pequeno",
+          "texto": "aprender junto é mais leve e mais rápido",
+          "feito": false
+        },
+        {
+          "titulo": "O que você acrescentaria?",
           "texto": "",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3591,18 +3787,18 @@
     {
       "id": 116,
       "titulo": "[post] sempre agradeça o privilégio de poder estudar muito",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "sempre agradeça o privilégio de poder estudar muito ✨💜",
+      "carouselLegenda": "sempre agradeça o privilégio de poder estudar muito ✨💜",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "sempre agradeça o privilégio de poder estudar muito",
           "texto": "",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3688,18 +3884,48 @@
     {
       "id": 118,
       "titulo": "[caroussel] Garota para garota",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Garota para garota 💌 salva pra reler quando precisar",
+      "carouselLegenda": "Garota para garota 💌 salva pra reler quando precisar",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Garota para garota",
           "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não se decepcione tentando agradar todo mundo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Autocuidado também é sair de ambientes que te fazem mal",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Você não precisa parecer feliz e bem-sucedida o tempo todo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Aprenda a cuidar do seu dinheiro cedo",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Independência financeira é liberdade de escolha",
+          "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Invista em conhecimento, saúde e inteligência emocional",
+          "texto": "não só na aparência",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -3819,7 +4045,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-11",
+      "data": "2026-12-18",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -3851,13 +4077,37 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "Sentada no PC ou Cena gerada na IA ",
+          "fim": 4,
+          "cena": "Eu sentada no PC simples. Texto na tela: \"eu fui a estudante de TI original:\"",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 16,
+          "cena": "Cortes rápidos, um texto por corte: \"sem Alura\" / \"sem curso caro\" / \"sem MacBook\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 28,
+          "cena": "Cortes rápidos: \"sem setup de 10k\" / \"sem Claude Pro Max\" / \"sem dois monitores\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 40,
+          "cena": "Eu codando no notebook simples. Texto na tela: \"só um notebook, internet e teimosia\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 50,
+          "cena": "Fechamento pra câmera. Fala: \"E deu certo. Você não precisa de tudo pra começar.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -3966,7 +4216,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-09",
+      "data": "2026-12-16",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -3987,18 +4237,48 @@
     {
       "id": 124,
       "titulo": "[caroussel] coisas normais de quem trabalha com tecnologia",
-      "desc": "",
-      "carouselLegenda": "",
+      "desc": "Tem coisa que a gente acha que só acontece com a gente, mas é normal de quem trabalha com tecnologia 🙂",
+      "carouselLegenda": "Tem coisa que a gente acha que só acontece com a gente, mas é normal de quem trabalha com tecnologia 🙂",
       "slides": [
         {
-          "titulo": "",
+          "titulo": "Coisas normais de quem trabalha com tecnologia",
+          "texto": "(mas que te fizeram acreditar que não)",
+          "feito": false
+        },
+        {
+          "titulo": "Ter hobbies que não têm nada a ver com tech",
+          "texto": "e não fazer projeto pessoal todo fim de semana",
+          "feito": false
+        },
+        {
+          "titulo": "Não querer falar de trabalho no almoço",
+          "texto": "nem no tempo livre",
+          "feito": false
+        },
+        {
+          "titulo": "Às vezes duvidar se escolheu a carreira certa",
           "texto": "",
+          "feito": false
+        },
+        {
+          "titulo": "Não gostar de todas as demandas",
+          "texto": "toda função tem tarefa chata",
+          "feito": false
+        },
+        {
+          "titulo": "Não querer ser programadora",
+          "texto": "tech também é produto, dados, QA, design, segurança, suporte e gestão",
+          "feito": false
+        },
+        {
+          "titulo": "Se identificou com alguma?",
+          "texto": "salva pra reler nos dias de dúvida",
           "feito": false
         }
       ],
       "scenes": [],
       "data": "2027-01-08",
-      "status": "pesquisar",
+      "status": "criado_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4070,8 +4350,8 @@
       "id": 126,
       "titulo": "[reels] Aprendendo na prática: O que é Back-end?",
       "desc": "Série Aprendendo na prática — ep. 2",
-      "data": "2026-12-16",
-      "status": "ideia",
+      "data": "",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4080,6 +4360,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot8"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Aprendendo na prática: o que é Back-end? 🍽️\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Eu falando pra câmera. Fala: \"Imagina um restaurante. O front-end é o salão: o que você vê, o cardápio, a mesa bonita.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 30,
+          "cena": "Texto na tela: \"back-end = a cozinha\" Fala: \"O back-end é a cozinha: onde a comida é preparada, longe dos seus olhos. É onde ficam as regras, o banco de dados, a lógica.\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Eu pra câmera. Fala: \"Quando você faz login num app, é o back-end que confere sua senha e busca seus dados. Sem ele, o salão é só decoração.\"",
+          "feito": false
+        },
+        {
+          "inicio": 45,
+          "fim": 58,
+          "cena": "Fechamento. Texto na tela: \"front = o que você vê | back = o que faz funcionar\" Fala: \"No próximo episódio: o que é uma API. Me segue pra não perder.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -4087,7 +4399,7 @@
       "titulo": "[reels] Aprendendo na prática: O que é uma API?",
       "desc": "Série Aprendendo na prática — ep. 3",
       "data": "2026-12-28",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4096,6 +4408,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot8"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Eu pra câmera. Texto na tela: \"Aprendendo na prática: o que é uma API? 🍽️\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Eu falando pra câmera. Fala: \"No episódio passado, o back-end era a cozinha e o front-end era o salão. Mas quem leva seu pedido até lá?\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 30,
+          "cena": "Texto na tela: \"API = o garçom\" Fala: \"A API é o garçom: você pede, ela leva pra cozinha e traz a resposta pronta pra você.\"",
+          "feito": false
+        },
+        {
+          "inicio": 30,
+          "fim": 45,
+          "cena": "Eu pra câmera. Fala: \"Quando um app mostra a previsão do tempo, ele pediu pra API de outro serviço. Você não vê a cozinha, só recebe o prato.\"",
+          "feito": false
+        },
+        {
+          "inicio": 45,
+          "fim": 58,
+          "cena": "Fechamento. Texto na tela: \"API: quem conecta um sistema no outro\" Fala: \"Salva pra lembrar e me conta qual conceito você quer no próximo episódio.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -4117,8 +4461,8 @@
       "id": 129,
       "titulo": "[reels] TBT: de onde eu vim até aqui (conquistas)",
       "desc": "TBT mensal (meio do mês) — conexão + conquistas: primeiro estágio, carreira, palestrante no TDC, apto",
-      "data": "2026-12-18",
-      "status": "ideia",
+      "data": "",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -4127,6 +4471,38 @@
       "formato": "Reels",
       "requiredTags": [
         "slot15"
+      ],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 5,
+          "cena": "Foto ou vídeo antigo meu estudando. Texto na tela: \"TBT: de onde eu vim até aqui 💜\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 16,
+          "cena": "Foto da época do estágio. Texto na tela: \"primeiro estágio\" Fala (voiceover): \"Comecei como estagiária, sem saber se ia dar certo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 28,
+          "cena": "Eu trabalhando hoje. Texto na tela: \"engenheira de software\" Fala (voiceover): \"Hoje sou engenheira de software e trabalho com o que eu amo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 40,
+          "cena": "Foto palestrando no TDC. Texto na tela: \"palestrante no TDC\" Fala (voiceover): \"Já palestrei em um dos maiores eventos de tecnologia do país.\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 55,
+          "cena": "Eu no meu apartamento. Texto na tela: \"meu cantinho 🏠\" Fala: \"E conquistei meu apartamento. Se você tá no começo: continua. Vale a pena.\"",
+          "feito": false
+        }
       ]
     },
     {
@@ -4241,7 +4617,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-09",
+      "data": "2026-12-21",
       "status": "editando",
       "plataformas": [
         "ig",
@@ -4262,7 +4638,7 @@
       "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
       "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4280,25 +4656,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: você olhando pra câmera, com drink na mão — 'Trabalha com TI, né?'",
+          "cena": "Hook: eu olhando pra câmera, com drink na mão. Fala (voz de alguém): \"Trabalha com TI, né?\"",
           "feito": false
         },
         {
           "inicio": 3,
           "fim": 15,
-          "cena": "Cena 1 — sua mãe: 'minha filha faz TI' / você: 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
+          "cena": "Cena da mãe. Texto na tela: \"minha mãe: 'minha filha faz TI'\" Fala: \"Mãe, eu faço front-end. Eu faço site, não milagre.\"",
           "feito": false
         },
         {
           "inicio": 15,
           "fim": 30,
-          "cena": "Cena 2 — alguém pedindo pra consertar impressora / celular / Wi-Fi",
+          "cena": "Cortes: alguém pedindo pra consertar impressora, celular, Wi-Fi. Texto na tela: \"conserta aqui rapidinho?\"",
           "feito": false
         },
         {
           "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'Acontece' + CTA seguir pra parte 3",
+          "fim": 40,
+          "cena": "Eu pra câmera, resignada. Texto na tela: \"acontece 🤷‍♀️\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 48,
+          "cena": "Fechamento. Fala: \"Me segue pra parte 3.\"",
           "feito": false
         }
       ],
@@ -4382,7 +4764,7 @@
       "titulo": "[reels] Prompts que eu realmente uso no front-end",
       "desc": "IA prática no dia a dia. Sua versão com seu stack (Angular / React / TypeScript): 3-4 prompts reais para revisar código, organizar ideias e acelerar processo — mostrar antes/depois do código. Não é 'gerar qualquer coisa', é acelerar revisão.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4400,19 +4782,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Esses prompts me salvam todo dia no front-end'",
+          "cena": "Hook pra câmera. Fala: \"Esses prompts me salvam todo dia no front-end.\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Mostrar 3 prompts reais na tela, com o resultado",
+          "fim": 16,
+          "cena": "Prompt 1 na tela, com o resultado. Texto na tela: \"1. 'Revise esse componente e aponte problemas de performance'\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual prompt você quer que eu detalhe?'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Prompt 2 na tela, com o resultado. Texto na tela: \"2. 'Transforme essa ideia solta em tarefas pequenas'\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Prompt 3 na tela, com o resultado. Texto na tela: \"3. 'Me mostre 2 jeitos de fazer isso e o trade-off de cada um'\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual prompt você quer que eu detalhe no próximo vídeo?\"",
           "feito": false
         }
       ],
@@ -4544,7 +4938,7 @@
       "titulo": "[reels] Promessas de dev que eu não caio",
       "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4562,19 +4956,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Promessas de dev que eu NÃO caio'",
+          "cena": "Hook pra câmera. Texto na tela: \"Promessas de dev que eu NÃO caio 🚩\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Lista rápida, 1 por cena, com sua reação",
+          "fim": 14,
+          "cena": "Texto na tela: \"'aprenda a programar em 7 dias'\" Fala: \"Em 7 dias você aprende a abrir o VS Code.\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual dessas você já ouviu?'",
+          "inicio": 14,
+          "fim": 25,
+          "cena": "Texto na tela: \"'a IA vai substituir todos os devs'\" Fala: \"Ela substitui tarefa repetitiva. Quem entende o problema continua sendo você.\"",
+          "feito": false
+        },
+        {
+          "inicio": 25,
+          "fim": 36,
+          "cena": "Texto na tela: \"'só precisa de um curso e já sai empregado'\" Fala: \"Curso ajuda. Portfólio, prática e constância contratam.\"",
+          "feito": false
+        },
+        {
+          "inicio": 36,
+          "fim": 48,
+          "cena": "Fechamento pra câmera. Fala: \"Qual dessas você já ouviu? Comenta aqui.\"",
           "feito": false
         }
       ],
@@ -4590,7 +4996,7 @@
       "titulo": "[reels] Aprendendo na prática: array vs Set — conceitos que confundem",
       "desc": "Série 'Aprendendo na prática' — conceito difícil explicado simples. Adaptar o crash course da inspiração (Python: list vs tuple, set vs dict) para JS/TS: array vs Set, == vs ===, let vs const ou map vs forEach. Formato curto, com exemplo de código na tela.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4608,19 +5014,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Na entrevista: qual a diferença entre array e Set?'",
+          "cena": "Hook pra câmera. Texto na tela: \"Na entrevista: qual a diferença entre array e Set?\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Explicação com analogia do dia a dia + código na tela",
+          "fim": 16,
+          "cena": "Texto na tela: \"array = lista de compras 🛒\" Fala: \"No array cabe repetido: leite, leite, leite. Ele guarda tudo, na ordem.\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'qual conceito confunde você?'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Texto na tela: \"Set = lista de convidados ✨\" Fala: \"No Set, cada valor entra uma vez só. Tentou repetir, ele ignora.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Código na tela: [...new Set(array)]. Fala: \"Na prática: quer remover duplicados de uma lista? Um Set resolve em uma linha.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual conceito confunde você? Comenta que vira o próximo episódio.\"",
           "feito": false
         }
       ],
@@ -4636,7 +5054,7 @@
       "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
       "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
       "data": "",
-      "status": "ideia",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt"
@@ -4654,19 +5072,31 @@
         {
           "inicio": 0,
           "fim": 3,
-          "cena": "Hook: 'Cadê as meninas da tecnologia?'",
+          "cena": "Hook pra câmera. Fala: \"Cadê as meninas da tecnologia?\"",
           "feito": false
         },
         {
           "inicio": 3,
-          "fim": 30,
-          "cena": "Rotina: café, trajeto, mesa de trabalho, código",
+          "fim": 16,
+          "cena": "Rotina: café, trajeto. Texto na tela: \"uma engenheira de software comum, num dia comum\"",
           "feito": false
         },
         {
-          "inicio": 30,
-          "fim": 45,
-          "cena": "Fechamento: 'a gente precisa se apoiar'",
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Mesa de trabalho, código, reunião. Fala (voiceover): \"A gente tá aqui: codando, liderando, palestrando, ocupando espaço.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Eu pra câmera. Fala: \"Mas ainda somos minoria. Por isso a gente precisa se apoiar, se indicar, se celebrar.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento. Texto na tela: \"marca uma menina da tech aqui 💜\" Fala: \"Marca aqui uma mulher da tecnologia que você admira.\"",
           "feito": false
         }
       ],
@@ -4676,6 +5106,212 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
+    },
+    {
+      "id": 143,
+      "titulo": "[carousel] Programas de trainee em tech (Dezembro 2026)",
+      "desc": "Carrossel pronto no Canva (design \"Programas de estágio 2026\", página 1), com prints da CSU Digital, PagBank e Motiva. Automação no ManyChat em rascunho: \"Programas de trainee Dez/2026\", palavra-chave Trainee/link — trocar o post na automação depois de publicar, antes de ativar.\n\nCSU Digital Trainee 2027 — inscrições até 21/12/2026 — https://trainee.csudigital.com.br/\nPagBank Trainee 2027 — Tecnologia e IA — inscrições até 05/01/2027 — https://traineepagbank.com.br\nMotiva Trainee 2027 — inscrições até 12/01/2027 — https://www.motiva.com.br/motiva/trabalhe-conosco/programa-trainee\n\nCTA: Comente \"Trainee\" para receber os links na DM.",
+      "data": "2026-12-14",
+      "status": "programada",
+      "plataformas": [
+        "ig"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "Programas de trainee em tech (Dezembro 2026 ✨)",
+          "texto": "",
+          "feito": true
+        },
+        {
+          "titulo": "CSU Digital Trainee 2027",
+          "texto": "Inscrições até 21/12/2026",
+          "feito": true
+        },
+        {
+          "titulo": "PagBank Trainee 2027 — Tecnologia e IA",
+          "texto": "Inscrições até 05/01/2027",
+          "feito": true
+        },
+        {
+          "titulo": "Motiva Trainee 2027",
+          "texto": "Inscrições até 12/01/2027",
+          "feito": true
+        },
+        {
+          "titulo": "Comente \"Trainee\"",
+          "texto": "para receber os links na sua DM",
+          "feito": true
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "data": "",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 144,
+      "titulo": "[reels] Angular 21+ chegou: o que mudou? effect, computed e signals",
+      "desc": "Origem: Brainstorm Board (nota 13). Pilar: Técnica/Autoridade.\nHook: \"Angular 21 chegou e tem coisa que você ainda faz do jeito antigo.\"\nEstrutura: 3 mudanças práticas com código na tela — signals/computed no lugar de getter que recalcula, effect com cuidado (quando usar e quando evitar) e o que mudou das versões anteriores pra quem já trabalha com Angular. Fechar perguntando: \"Você já migrou ou ainda tá no Angular 16/17?\"\nCTA: salva pra revisar no seu projeto.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Angular 21 chegou e tem coisa que você ainda faz do jeito antigo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 18,
+          "cena": "Código na tela: getter vs computed. Texto na tela: \"1. computed no lugar de getter\" Fala: \"Getter recalcula toda vez. Computed só recalcula quando a dependência muda.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 33,
+          "cena": "Texto na tela: \"2. effect: use com cuidado\" Fala: \"Effect é pra efeito colateral — log, sincronizar. Pra derivar valor, é computed. Misturar os dois vira bagunça.\"",
+          "feito": false
+        },
+        {
+          "inicio": 33,
+          "fim": 48,
+          "cena": "Texto na tela: \"3. signals em tudo\" Fala: \"Input, output, query... o Angular novo é signals de ponta a ponta. Quem já trabalha com ele sente a diferença no dia a dia.\"",
+          "feito": false
+        },
+        {
+          "inicio": 48,
+          "fim": 60,
+          "cena": "Fechamento pra câmera. Fala: \"Você já migrou ou ainda tá no Angular 16/17? Salva pra revisar no seu projeto.\"",
+          "feito": false
+        }
+      ]
+    },
+    {
+      "data": "",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 145,
+      "titulo": "[reels] Coisas óbvias pra mim como front-end, mas talvez não pra você",
+      "desc": "Origem: Brainstorm Board (nota 4). Pilar: Educacional. Potencial de série.\nHook: \"Coisas que são óbvias pra mim como front-end, mas talvez não sejam pra você.\"\nEstrutura: 3 itens rápidos e salvavéis por episódio, explicados simples, sem jargão solto. Fechar pedindo nos comentários qual item a pessoa não sabia.\nCTA: comenta qual você não sabia e salva pra parte 2.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Coisas que são óbvias pra mim como front-end, mas talvez não sejam pra você.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 16,
+          "cena": "Texto na tela: \"1. div clicável não é botão\" Fala: \"Botão de verdade é <button>: funciona com teclado, leitor de tela e Enter. Div com onClick quebra tudo isso.\"",
+          "feito": false
+        },
+        {
+          "inicio": 16,
+          "fim": 29,
+          "cena": "Texto na tela: \"2. alt não é enfeite\" Fala: \"O alt descreve a imagem pra quem não enxerga e aparece quando a imagem falha. Preenche sempre.\"",
+          "feito": false
+        },
+        {
+          "inicio": 29,
+          "fim": 42,
+          "cena": "Texto na tela: \"3. === em vez de ==\" Fala: \"Dois iguais comparam convertendo tipo: '0' == 0 é true. Três iguais comparam valor e tipo. Usa três.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Fechamento pra câmera. Fala: \"Qual desses você não sabia? Comenta e salva pra parte 2.\"",
+          "feito": false
+        }
+      ]
+    },
+    {
+      "data": "",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 146,
+      "titulo": "[reels] Coisas que depois de 8 anos de TI ganharam outro peso",
+      "desc": "Origem: Brainstorm Board (nota 5). Pilar: Autoral/Inspiração.\nHook: \"Depois de 8 anos de TI, tem coisa que ganhou outro peso pra mim.\"\nEstrutura: 3 aprendizados pessoais e reais da trajetória, um por corte, tom de bastidor sem romantizar. Fechar com pergunta pra quem está começando ou no meio do caminho.\nCTA: comenta há quanto tempo você está na TI.",
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Hook pra câmera: \"Depois de 8 anos de TI, tem coisa que ganhou outro peso pra mim.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 18,
+          "cena": "Texto na tela: \"1. constância > intensidade\" Fala: \"Não foi um curso milagroso. Foi estudar um pouco todo dia, por anos.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 33,
+          "cena": "Texto na tela: \"2. comunidade abre portas\" Fala: \"Palestra, indicação, oportunidade: quase tudo veio de gente, não de anúncio de vaga.\"",
+          "feito": false
+        },
+        {
+          "inicio": 33,
+          "fim": 48,
+          "cena": "Texto na tela: \"3. saber comunicar é metade do trabalho\" Fala: \"Código bom que ninguém entende não vira entrega. Explicar bem virou minha maior skill.\"",
+          "feito": false
+        },
+        {
+          "inicio": 48,
+          "fim": 60,
+          "cena": "Fechamento pra câmera. Fala: \"Há quanto tempo você tá na TI? Comenta aqui.\"",
+          "feito": false
+        }
+      ]
     }
   ],
   "partners": [
@@ -5549,22 +6185,6 @@
       "rot": 2.6
     },
     {
-      "id": 4,
-      "text": "Coisas que são óbvias pra mim como front-end ou TI, mas para você talvez não seja",
-      "x": 395.08203125,
-      "y": 386.43359375,
-      "color": "orange",
-      "rot": -2.1
-    },
-    {
-      "id": 5,
-      "text": "Coisas que depois de 8 anos de TI ganharam outro peso",
-      "x": 649.625,
-      "y": 264.15625,
-      "color": "green",
-      "rot": -1.7
-    },
-    {
       "id": 6,
       "text": "Meus gastos mensais para me manter atualizada na TI",
       "x": 662.046875,
@@ -5619,14 +6239,6 @@
       "y": 271.05859375,
       "color": "gray",
       "rot": -0.8
-    },
-    {
-      "id": 13,
-      "text": "Angular 21+ chegou e o que mudou das versões anteriores (effect, computed...)",
-      "x": 129.5712890625,
-      "y": 570.0791015625,
-      "color": "gray",
-      "rot": 2.1
     },
     {
       "id": 15,
@@ -8001,5 +8613,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T15:36:35.429Z"
+  "_updatedAt": "2026-12-13T16:29:56.000Z"
 }
