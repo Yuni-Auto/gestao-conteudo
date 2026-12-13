@@ -1136,6 +1136,17 @@
       ],
       "parceiroId": null,
       "dificuldade": "",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1048,
+          "reach": 393,
+          "followers": 0,
+          "comments": 1,
+          "reposts": 4,
+          "sends": 1,
+          "saves": 6
+        }
+      },
       "eventoId": null
     },
     {
@@ -4161,6 +4172,16 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 879,
+          "reach": 292,
+          "comments": 2,
+          "reposts": 3,
+          "sends": 0,
+          "saves": 3
+        }
+      },
       "eventoId": null
     },
     {
@@ -4193,6 +4214,17 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1842,
+          "reach": 1448,
+          "followers": 0,
+          "comments": 5,
+          "reposts": 3,
+          "sends": 13,
+          "saves": 17
+        }
+      },
       "eventoId": null
     },
     {
