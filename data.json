@@ -5312,6 +5312,174 @@
           "feito": false
         }
       ]
+    },
+    {
+      "id": 147,
+      "titulo": "[reels] POV: falei “dá pra automatizar rapidinho” e virei refém da IA",
+      "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: @jacquetech fez 511 likes nesse reel de humor sobre automação com IA, bem acima da média dela na semana (293 likes em 14 posts; comentários baixos, 2 — o alcance veio do compartilhamento/identificação, não da conversa). Views/saves/shares não são retornados pela API para perfis de terceiros; números são os públicos (likes/comentários). Adaptação pra Alessandra (não copiar o texto original): POV front-end — “era só um script pra organizar minhas ideias de conteúdo” e a tela vai empilhando o que ela já usa de verdade (gestor de conteúdo, roteiros, canais, planilha de métricas), até virar “relaxa, é a IA fazendo coisa de IA”. Fechar com pergunta: “qual automação sua saiu do controle?”. Humor dev + IA no dia a dia, formato que já funciona no @nast.dev.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "jacquetech",
+          "link": "https://www.instagram.com/reel/DgtIsrhhvaB/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 148,
+      "titulo": "[carousel] Sou ruim em lógica de programação: 3 sites visuais pra destravar",
+      "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: foi o post mais curtido da @jacquetech na semana — 644 likes e 28 comentários, 2,2x a média dela (293 likes em 14 posts). O gancho é a dor declarada (“sou ruim em lógica”) + lista curta de sites visuais + CTA de palavra-chave nos comentários. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: carrossel educacional no seu tom — capa com a dor, 1 site por slide com print e “pra que serve” em 1 frase (visualização animada de algoritmos, diagramas de estruturas de dados, referência rápida), fechando com CTA “comenta LÓGICA que eu mando os links” (automação ManyChat no padrão dela). Conferir os sites/links antes de postar e trocar qualquer um que não estiver no ar. Não repetir a lista sem testar: mostrar um exemplo que ela usaria (ex.: visualizar uma busca num array).",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "jacquetech",
+          "link": "https://www.instagram.com/reel/DguiKXmB2QI/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 149,
+      "titulo": "[reels] Meu mantra de dev pra 2027",
+      "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: post mais curtido da @dib.codes na semana — 1.244 likes (média dela: 848 em 3 posts), formato simples de mantra de fim de ano falado pra câmera, sem produção pesada. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra (texto 100% dela, não o da Dib): mantra de 2027 conectado à meta dos 10k e à virada autoral do perfil — ex.: “que os dias de métrica baixa não me façam duvidar, e os de viral não me façam copiar os outros; quero construir a front-end que eu quero ser”. Gravar em um take, texto na tela frase a frase, fechar pedindo o mantra de quem assiste nos comentários. Janela ideal: última semana de dezembro / primeira de janeiro.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "dib.codes",
+          "link": "https://www.instagram.com/reel/Dgu0db5MXnD/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 150,
+      "titulo": "[reels] A nuvem tem endereço: o que é um data center, sem complicar",
+      "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: reel mais curtido da @grazi.tech na semana — 207 likes e 8 comentários (média dela: 161 likes em 4 posts). Conceito difícil explicado simples com analogia (“biblioteca de informações”) e gancho direto. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: série educacional dela — “você salva a foto ‘na nuvem’, mas ela mora num prédio de verdade”: analogia própria (ex.: nuvem = alugar um quarto num prédio gigante de computadores), 3 cortes curtos, exemplo do dia a dia de front-end (onde o site dela “mora” quando faz deploy). Fechar com “qual conceito você quer que eu descomplique?”. Combina com o pilar Educacional de 2027.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "grazi.tech",
+          "link": "https://www.instagram.com/reel/Dgu4PEUx-Yw/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
+    },
+    {
+      "id": 151,
+      "titulo": "[carousel] AGENTS.md sem bagunça: como eu organizo instruções pra IA no front-end",
+      "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que entrou: único post próprio da @kipperdev na semana (465 likes, 7 comentários em conta de 163 mil seguidores — sem baseline semanal pra chamar de viral; entrou pelo tema, não pelo número). O original traz 5 dicas de Codex, incluindo AGENTS.md curto e instruções em camadas por módulo. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: carrossel prático com o fluxo real dela (Angular/TypeScript) — o que vai no arquivo de instruções da raiz (comandos, padrões), o que vai por módulo (auth, checkout), um exemplo antes/depois de resposta da IA e o erro de encher o arquivo de regra que ninguém lê. CTA de save: “salva pra montar o seu”. Conferir limites/nomes de arquivo da ferramenta que ela usa antes de afirmar qualquer número.",
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Carousel",
+      "inspiracoes": [
+        {
+          "creator": "kipperdev",
+          "link": "https://www.instagram.com/reel/Dgu3uBMx9jA/"
+        }
+      ],
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -8924,5 +9092,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T17:04:00.569Z"
+  "_updatedAt": "2026-12-13T21:01:27.000Z"
 }
