@@ -5625,7 +5625,7 @@
       "nome": "WomarksCode",
       "perfil": "womakersgram",
       "contato": "Marilia",
-      "status": "combinada",
+      "status": "publicada",
       "seguidores": 36500,
       "plataformas": [
         "ig"
@@ -5801,6 +5801,7 @@
       "avaliacao": 3
     }
   ],
+  "finances": [],
   "guidelines": [
     {
       "label": "Sponsored Posts",
@@ -8613,5 +8614,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-13T16:29:56.000Z"
+  "_updatedAt": "2026-12-13T16:49:31.563Z"
 }
