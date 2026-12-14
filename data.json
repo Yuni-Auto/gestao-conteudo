@@ -5149,14 +5149,8 @@
         }
       ],
       "scenes": [],
-      "plataformasDatas": {
-        "ig": "2026-12-14",
-        "tt": "2026-12-14"
-      },
-      "plataformasStatus": {
-        "ig": "publicada",
-        "tt": "publicada"
-      },
+      "plataformasDatas": null,
+      "plataformasStatus": null,
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
@@ -8847,5 +8841,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-14T11:57:52.119Z"
+  "_updatedAt": "2026-12-14T23:20:49.683Z"
 }
