@@ -5482,6 +5482,36 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
+    },
+    {
+      "id": 152,
+      "titulo": "[reel] TBT da CCXP",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "Eu, você CCXP 2027 ?\nCCXP 2027\nRealmente não consigo imaginar a vida sem ser nerd ",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-17",
+      "status": "legenda",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -8811,5 +8841,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-14T11:42:45.539Z"
+  "_updatedAt": "2026-12-14T11:57:52.119Z"
 }
