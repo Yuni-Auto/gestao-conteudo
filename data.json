@@ -54,7 +54,17 @@
         "ig"
       ],
       "formato": "Carousel",
-      "inspiracoes": []
+      "inspiracoes": [],
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1496,
+          "followers": 1,
+          "comments": 0,
+          "reposts": 3,
+          "sends": 2,
+          "saves": 11
+        }
+      }
     },
     {
       "id": 6,
@@ -77,7 +87,17 @@
         }
       ],
       "scenes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 2994,
+          "followers": 9,
+          "comments": 9,
+          "reposts": 10,
+          "sends": 35,
+          "saves": 52
+        }
+      }
     },
     {
       "id": 7,
@@ -89,7 +109,17 @@
         "ig"
       ],
       "formato": "Reels",
-      "inspiracoes": []
+      "inspiracoes": [],
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 4,
+          "followers": 0,
+          "comments": 0,
+          "reposts": 3,
+          "sends": 0,
+          "saves": 2
+        }
+      }
     },
     {
       "id": 8,
@@ -101,7 +131,17 @@
         "ig"
       ],
       "formato": "Reels",
-      "inspiracoes": []
+      "inspiracoes": [],
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 241,
+          "followers": 0,
+          "comments": 0,
+          "reposts": 3,
+          "sends": 0,
+          "saves": 2
+        }
+      }
     },
     {
       "id": 9,
@@ -224,7 +264,17 @@
       "requiredTags": [
         "slot1"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1059,
+          "reach": 206,
+          "comments": 4,
+          "reposts": 3,
+          "sends": 0,
+          "saves": 3
+        }
+      }
     },
     {
       "id": 13,
@@ -359,7 +409,18 @@
           "cena": "Take da gringa com dinheiro no carro"
         }
       ],
-      "requiredTag": "slot4"
+      "requiredTag": "slot4",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 3676,
+          "reach": 3,
+          "followers": 12,
+          "comments": 2,
+          "reposts": 5,
+          "sends": 8,
+          "saves": 14
+        }
+      }
     },
     {
       "id": 19,
@@ -1689,7 +1750,18 @@
           "link": "https://www.instagram.com/p/DbTxT8JGoRV/"
         }
       ],
-      "requiredTag": "slot4"
+      "requiredTag": "slot4",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 2838,
+          "reach": 1083,
+          "followers": 2,
+          "comments": 19,
+          "reposts": 5,
+          "sends": 3,
+          "saves": 23
+        }
+      }
     },
     {
       "id": 56,
@@ -1919,7 +1991,17 @@
         "ig": "publicada",
         "tt": "publicada"
       },
-      "dificuldade": 2
+      "dificuldade": 2,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 2138,
+          "reach": 875,
+          "comments": 1,
+          "reposts": 4,
+          "sends": 1,
+          "saves": 6
+        }
+      }
     },
     {
       "id": 67,
@@ -2409,7 +2491,18 @@
       "formato": "Foto",
       "inspiracoes": [],
       "requiredTag": null,
-      "parceiroId": null
+      "parceiroId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 693,
+          "reach": 361,
+          "followers": 0,
+          "comments": 9,
+          "reposts": 8,
+          "sends": 1,
+          "saves": 3
+        }
+      }
     },
     {
       "id": 83,
@@ -2924,7 +3017,18 @@
       "inspiracoes": [],
       "requiredTag": "slot13",
       "parceiroId": null,
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1302,
+          "reach": 966,
+          "followers": 0,
+          "comments": 6,
+          "reposts": 4,
+          "sends": 1,
+          "saves": 4
+        }
+      }
     },
     {
       "id": 96,
@@ -3418,7 +3522,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": 6
+      "eventoId": 6,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1480,
+          "reach": 1023,
+          "followers": 0,
+          "comments": 9,
+          "reposts": 4,
+          "sends": 2,
+          "saves": 9
+        }
+      }
     },
     {
       "id": 108,
@@ -3469,7 +3584,18 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 2336,
+          "reach": 1059,
+          "followers": 0,
+          "comments": 5,
+          "reposts": 5,
+          "sends": 0,
+          "saves": 4
+        }
+      }
     },
     {
       "id": 109,
@@ -5154,7 +5280,18 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 638,
+          "reach": 251,
+          "followers": 0,
+          "comments": 4,
+          "reposts": 3,
+          "sends": 2,
+          "saves": 9
+        }
+      }
     },
     {
       "data": "",
