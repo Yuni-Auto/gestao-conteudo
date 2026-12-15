@@ -4194,13 +4194,13 @@
         {
           "inicio": 4,
           "fim": 12,
-          "cena": "Eu balançando a cabeça, dizendo não. Texto na tela: \"Mito.\" Fala: \"Você começa com o que você tem.\"",
+          "cena": "Eu balançando a cabeça, dizendo não.Fala: \"Você começa com o que você tem.\"",
           "feito": false
         },
         {
           "inicio": 12,
           "fim": 24,
-          "cena": "Eu mostrando meu setup simples, o notebook. Fala: \"O que você precisa de verdade: um navegador, um editor gratuito e internet.\"",
+          "cena": "Eu mostrando meu setup simples, o notebook. Fala: \"Quando comecei lá trás no técnico tinha um notebook da HP antigo. \"",
           "feito": false
         },
         {
@@ -8841,5 +8841,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-14T23:20:49.683Z"
+  "_updatedAt": "2026-12-15T01:17:13.619Z"
 }
