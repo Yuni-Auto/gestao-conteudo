@@ -5512,6 +5512,88 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null
+    },
+    {
+      "id": 153,
+      "titulo": "[reels] Reformando meu setup do zero — parte 1",
+      "desc": "reformando meu setup do zero 🔨💜 parte 1: desmontar tudo e preparar a parede. A cor nova vem aí 👀\n\n#setup #dev #homeoffice #reforma #programadora",
+      "data": "",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "requiredTags": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Eu esticando a fita azul, sorrindo. Texto na tela: \"reformando meu setup do zero 🔨\" Fala: \"Eu decidi reformar meu setup inteiro. E sim, eu mesma vou fazer tudo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 8,
+          "cena": "Eu apresentando a parede rosa. Fala: \"A parede rosa vai sair, os buracos vão sumir e esse cantinho vai virar outro.\"",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 12,
+          "cena": "Tirando as coisas da prateleira e do pegboard. Texto na tela: \"passo 1: desmontar tudo\"",
+          "feito": false
+        },
+        {
+          "inicio": 12,
+          "fim": 18,
+          "cena": "Limpando a mesa, tirando o monitor. Fala: \"Primeiro eu tirei tudo da mesa. Monitor, mousepad, tudo. Adeus, setup antigo.\"",
+          "feito": false
+        },
+        {
+          "inicio": 18,
+          "fim": 25,
+          "cena": "Papel no chão e fita nos rodapés e na tomada. Texto na tela: \"passo 2: proteger o quarto\" Fala: \"Forrei o chão com papel e passei fita em tudo que não pode sujar de tinta.\"",
+          "feito": false
+        },
+        {
+          "inicio": 25,
+          "fim": 28,
+          "cena": "Pose com o rolo de papel. Texto na tela: \"dev de dia, pedreira de fim de semana 😌\"",
+          "feito": false
+        },
+        {
+          "inicio": 28,
+          "fim": 33,
+          "cena": "Close nos materiais: massa, lixa, espátula, rolo, tinta. Texto na tela: \"o arsenal\" Fala: \"Massa corrida, lixa, espátula, rolo e a tinta nova. Sim, eu pesquisei tudo antes.\"",
+          "feito": false
+        },
+        {
+          "inicio": 33,
+          "fim": 36,
+          "cena": "Eu apontando os buracos da parede. Fala: \"Olha a quantidade de buraco que tinha nessa parede.\"",
+          "feito": false
+        },
+        {
+          "inicio": 36,
+          "fim": 40,
+          "cena": "Abrindo a lata de massa corrida. Texto na tela: \"hora da massa corrida\"",
+          "feito": false
+        },
+        {
+          "inicio": 40,
+          "fim": 43,
+          "cena": "Aplicando a massa nos buracos. Fala: \"Tampei um por um. É a parte mais satisfatória, confia.\"",
+          "feito": false
+        },
+        {
+          "inicio": 43,
+          "fim": 50,
+          "cena": "Parede toda remendada, eu apresentando. Fala: \"Parede pronta pra lixar e pintar. Querem a parte 2 com a cor nova? Comenta aqui.\"",
+          "feito": false
+        }
+      ]
     }
   ],
   "partners": [
@@ -8841,5 +8923,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-15T01:17:13.619Z"
+  "_updatedAt": "2026-12-15T03:06:43.000Z"
 }
