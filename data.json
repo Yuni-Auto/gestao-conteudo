@@ -64,7 +64,23 @@
           "sends": 2,
           "saves": 11
         }
-      }
+      },
+      "carouselLegenda": "",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "",
+          "feito": false
+        }
+      ],
+      "scenes": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [
+        "slot12"
+      ],
+      "parceiroId": null,
+      "dificuldade": ""
     },
     {
       "id": 6,
@@ -83,11 +99,11 @@
       "slides": [
         {
           "titulo": "",
-          "texto": ""
+          "texto": "",
+          "feito": false
         }
       ],
       "scenes": [],
-      "requiredTag": null,
       "analyticsByPlatform": {
         "ig": {
           "views": 2994,
@@ -97,7 +113,14 @@
           "sends": 35,
           "saves": 52
         }
-      }
+      },
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [
+        "slot12"
+      ],
+      "parceiroId": null,
+      "dificuldade": ""
     },
     {
       "id": 7,
@@ -119,7 +142,24 @@
           "sends": 0,
           "saves": 2
         }
-      }
+      },
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [
+        "slot12"
+      ],
+      "parceiroId": null,
+      "dificuldade": ""
     },
     {
       "id": 8,
@@ -141,7 +181,24 @@
           "sends": 0,
           "saves": 2
         }
-      }
+      },
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [
+        "slot12"
+      ],
+      "parceiroId": null,
+      "dificuldade": ""
     },
     {
       "id": 9,
@@ -9072,5 +9129,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-16T01:23:56.375Z"
+  "_updatedAt": "2026-12-16T01:25:15.075Z"
 }
