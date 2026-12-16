@@ -5800,6 +5800,41 @@
           "link": "https://www.instagram.com/reel/Db8QGDyRGk_/"
         }
       ]
+    },
+    {
+      "id": 154,
+      "titulo": "[caroussel] pequenas vitórias de quem é de tech",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-15",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/share/EH-iwovAk"
+        }
+      ],
+      "requiredTags": [
+        "slot12"
+      ],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -9129,5 +9164,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-16T01:29:05.610Z"
+  "_updatedAt": "2026-12-16T01:30:46.196Z"
 }
