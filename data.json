@@ -5711,7 +5711,7 @@
     },
     {
       "id": 153,
-      "titulo": "[reels] Reformando meu setup do zero — parte 1",
+      "titulo": "[reels] Diário de Reforma — reformando meu setup do zero",
       "desc": "eu tenho uma mania péssima de achar que consigo fazer tudo sozinha 😌 foi assim que começou a reforma do meu setup 🔨 parte 1: desmontar tudo e preparar a parede\n\n#setup #dev #homeoffice #reforma #programadora",
       "data": "",
       "status": "pesquisar",
@@ -5756,13 +5756,13 @@
         {
           "inicio": 25,
           "fim": 28,
-          "cena": "Pose com o rolo de papel. Texto na tela: \"dev de dia, pedreira de fim de semana 😌\"",
+          "cena": "Pose com o rolo de papel + meme do indiano (conforme narração). Texto na tela: \"dev de dia, pedreira de fim de semana 😌\"",
           "feito": false
         },
         {
           "inicio": 28,
           "fim": 33,
-          "cena": "Close nos materiais: massa, lixa, espátula, rolo, tinta. Texto na tela: \"o arsenal\" Fala: \"Massa corrida, lixa, espátula, rolo e a tinta nova. Gastei R$ ___ em tudo — e sim, faltou material no meio, como toda reforma.\"",
+          "cena": "Close nos materiais: massa, lixa, espátula, rolo, tinta. Texto na tela: \"o arsenal\" Fala: \"Massa corrida, lixa, espátula, rolo e a tinta nova. Sim, eu pesquisei tudo antes.\"",
           "feito": false
         },
         {
@@ -9164,5 +9164,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-16T01:33:04.809Z"
+  "_updatedAt": "2026-12-16T11:22:58.000Z"
 }
