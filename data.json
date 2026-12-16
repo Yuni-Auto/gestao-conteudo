@@ -5277,7 +5277,9 @@
       "scenes": [],
       "plataformasDatas": null,
       "plataformasStatus": null,
-      "requiredTags": [],
+      "requiredTags": [
+        "slot3"
+      ],
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null,
@@ -9070,5 +9072,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-16T01:20:02.076Z"
+  "_updatedAt": "2026-12-16T01:23:56.375Z"
 }
