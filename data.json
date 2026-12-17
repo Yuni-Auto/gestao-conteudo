@@ -5909,6 +5909,51 @@
       "parceiroId": null,
       "dificuldade": "",
       "eventoId": null
+    },
+    {
+      "id": 156,
+      "titulo": "[carousel] Fofocas da Tech da Semana — 14 a 17/12",
+      "desc": "Estreia do quadro, sexta 18/12 às 18h, após aprovação. Edição 14–17/12 no Canva DAHdqnwirBg (página \"Fofocas 14-17/dez\", template dela): 1) Climão — Google critica a pressa do Brasil no Marco Legal da IA (16/12, Rio Preto Região); 2) Alerta — golpe com e-mails falsos do Microsoft 365 (15/12, Estadão/TecMundo); 3) Polêmica — diretor da Epic diz que IA já poderia criar um GTA 6 (16/12, Estadão/TecMundo). Painel final com CTA pro canal Radar Tech. Legenda pronta no chat de notícias/formato.",
+      "data": "2026-12-18",
+      "status": "pronto",
+      "plataformas": [
+        "ig"
+      ],
+      "formato": "Carousel",
+      "requiredTags": [],
+      "slides": [
+        {
+          "titulo": "Capa",
+          "texto": "Fofocas da Tech da Semana — edição 14 a 17/12, foto dela",
+          "feito": true
+        },
+        {
+          "titulo": "Climão",
+          "texto": "Google critica a pressa do Brasil no Marco Legal da IA",
+          "feito": true
+        },
+        {
+          "titulo": "Alerta",
+          "texto": "Golpe com e-mails falsos do Microsoft 365",
+          "feito": true
+        },
+        {
+          "titulo": "Polêmica",
+          "texto": "Diretor da Epic: IA já poderia criar um GTA 6",
+          "feito": true
+        },
+        {
+          "titulo": "CTA",
+          "texto": "Gostaram das fofocas da semana? Canal Radar Tech com as principais notícias de tech",
+          "feito": true
+        }
+      ],
+      "inspiracoes": [
+        {
+          "creator": "@brunanba",
+          "link": ""
+        }
+      ]
     }
   ],
   "partners": [
@@ -9238,5 +9283,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T19:40:03.536Z"
+  "_updatedAt": "2026-12-17T20:08:44.000Z"
 }
