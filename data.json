@@ -5714,7 +5714,7 @@
       "titulo": "[reels] Diário de Reforma — reformando meu setup do zero",
       "desc": "eu tenho uma mania péssima de achar que consigo fazer tudo sozinha 😌 foi assim que começou a reforma do meu setup 🔨 parte 1: desmontar tudo e preparar a parede\n\n#setup #dev #homeoffice #reforma #programadora",
       "data": "2026-12-16",
-      "status": "pronto",
+      "status": "publicada",
       "plataformas": [
         "ig",
         "tt",
@@ -5799,7 +5799,13 @@
           "creator": "dudatech.oficial",
           "link": "https://www.instagram.com/reel/Db8QGDyRGk_/"
         }
-      ]
+      ],
+      "plataformasStatus": {
+        "ig": "publicada"
+      },
+      "plataformasDatas": {
+        "ig": "2026-12-16"
+      }
     },
     {
       "id": 154,
@@ -9164,5 +9170,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-16T17:14:41.698Z"
+  "_updatedAt": "2026-12-17T13:07:56.000Z"
 }
