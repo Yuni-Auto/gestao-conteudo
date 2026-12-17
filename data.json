@@ -9930,5 +9930,40 @@
       5
     ]
   },
+  "estrategia": {
+    "cfps": {
+      "descricao": "Palestras como construção de imagem pessoal e autoridade (pilar Autoridade), além do feed. Alessandra já foi palestrante no TDC 2026 e é embaixadora WoMakers.",
+      "itens": [
+        {
+          "evento": "Codecon Summit 27",
+          "dataEvento": "2027-07-23 a 2027-07-24",
+          "local": "Pinhais/PR",
+          "cfpStatus": "aberto",
+          "prazoSubmissao": "2027-04-16",
+          "link": "https://eventos.codecon.dev/f/call4papers-codecon-summit-2027",
+          "temaEdicao": "A IA mudou a forma como escrevemos código; que dev precisamos ser?",
+          "status": "aberto, proposta não submetida"
+        },
+        {
+          "evento": "TDC 27",
+          "dataEvento": "Edição São Paulo: 2027-08-03 a 2027-08-05",
+          "local": "São Paulo/SP",
+          "cfpStatus": "aberto (anunciado em 2026-12-17)",
+          "formatos": "palestras, workshops e mentorias",
+          "prazoSubmissao": "a confirmar na fonte oficial",
+          "link": "thedevconf.com/call4papers",
+          "status": "aberto, prazo a confirmar, proposta não submetida"
+        }
+      ],
+      "temasCandidatos": [
+        "Front-end na era da IA",
+        "Explicar conceito difícil de forma simples (método Aprendendo na prática)",
+        "Mock interview/carreira para quem está entrando"
+      ],
+      "temasCandidatosNota": "Sugestões, ainda não aprovados pela Alessandra.",
+      "regra": "Nenhuma submissão sem aprovação explícita da Alessandra do texto final.",
+      "acompanhamento": "Acompanhamento mensal de prazos ativo."
+    }
+  },
   "_updatedAt": "2026-12-17T20:46:21.556Z"
 }
