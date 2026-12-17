@@ -4800,7 +4800,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-21",
+      "data": "",
       "status": "editando",
       "plataformas": [
         "ig",
@@ -5693,7 +5693,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-17",
+      "data": "2026-12-21",
       "status": "pronto",
       "plataformas": [
         "ig",
@@ -9283,5 +9283,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T20:08:44.000Z"
+  "_updatedAt": "2026-12-17T20:10:42.000Z"
 }
