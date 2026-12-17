@@ -293,6 +293,12 @@
   .week-post-status-row .status-pill { padding: 1px 7px; font-size: 10px; gap: 4px; }
   .week-post-status-row .status-pill .status-dot { width: 5px; height: 5px; }
   .month-day-cell .week-post-status-row .status-pill { padding: 1px 6px; font-size: 9px; }
+  .week-post-estrategia-row { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 3px; }
+  .estrategia-chip { font-size: 10px; font-weight: 600; color: #4a3fb0; background: #efecff; border: 1px solid #d8d2fb; border-radius: 999px; padding: 1px 7px; line-height: 1.5; white-space: nowrap; }
+  .estrategia-chip.serie { color: #8a4b00; background: #fff3e0; border-color: #f3d9ae; }
+  .estrategia-chip.dificuldade { color: #7a2e0e; background: #fdeee6; border-color: #f5cdb4; }
+  .m-estrategia-controls { display: flex; flex-wrap: wrap; gap: 6px; }
+  .m-estrategia-controls select, .m-estrategia-controls input { font: inherit; font-size: 13px; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; }
   .week-post-partner { font-size: 11px; font-weight: 600; color: #5b30b8; background: #f0eafe; border-radius: 999px; padding: 2px 9px; line-height: 1.5; white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; }
   .plat-ig { border-left: 3px solid #f6b9cd; }
   .plat-tt { border-left: 3px solid #c9c9c9; }
@@ -2378,6 +2384,20 @@
         <div class="meta-label">📌 Estratégia</div>
         <div class="meta-value" id="m-reqtag"></div>
       </div>
+      <div class="meta-row full" id="m-estrategia-row">
+        <div class="meta-label">🧭 Pilar · Objetivo · Série</div>
+        <div class="meta-value">
+          <div class="m-estrategia-controls">
+            <select id="m-pilar" title="Pilar" onchange="updateCurrentPostEstrategia('pilar', this.value)">
+              <option value="">Pilar…</option><option>Técnica</option><option>Educacional</option><option>Prática</option><option>Autoridade</option><option>Inspiração</option>
+            </select>
+            <select id="m-objetivo" title="Objetivo" onchange="updateCurrentPostEstrategia('objetivo', this.value)">
+              <option value="">Objetivo…</option><option value="descoberta">descoberta</option><option value="saves">saves</option><option value="conexão">conexão</option><option value="conversão">conversão</option>
+            </select>
+            <input id="m-serie" title="Série" placeholder="Série (ex.: Fofocas da Tech)" onchange="updateCurrentPostEstrategia('serie', this.value.trim())" />
+          </div>
+        </div>
+      </div>
       <div class="meta-row full" id="m-prodschedule-row" style="display:none;">
         <div class="meta-label">🗓️ Cronograma</div>
         <div class="meta-value" id="m-prodschedule"></div>
@@ -3411,6 +3431,19 @@ const GH_TOKEN_KEY = 'gh-sync-token-v1';
 // Guarda quando os dados LOCAIS foram alterados pela última vez, pra nunca
 // deixar um data.json antigo/incompleto da nuvem sobrescrever dados locais mais novos.
 const LOCAL_UPDATED_KEY = 'content-manager-local-updated-at-v1';
+// Chaves de topo do data.json que este app não conhece (ex.: `estrategia`,
+// gravada por automações) são guardadas aqui e devolvidas intactas em todo
+// salvamento — o app nunca apaga o que não sabe interpretar.
+const EXTRA_DATA_KEY = 'content-manager-extra-data-v1';
+const KNOWN_DATA_KEYS = new Set(['posts','partners','collaborations','lectures','finances','igChannels','channelMsgs','guidelines','analyticsOverrides','analyticsGoals','brainstormNotes','inspirations','inspTipos','requiredPostsByMonth','fixedRequiredPosts','annualRequiredPostsByYear','fixedAnnualRequiredPosts','requiredPostRecurrence','requiredPostsHistory','productionTimes','platHoras','platDias','requiredPosts','_updatedAt']);
+let extraRemoteData = (() => { try { const v = JSON.parse(localStorage.getItem(EXTRA_DATA_KEY) || '{}'); return (v && typeof v === 'object' && !Array.isArray(v)) ? v : {}; } catch (e) { return {}; } })();
+function captureExtraData(data) {
+  if (!data || typeof data !== 'object') return;
+  const extra = {};
+  Object.keys(data).forEach(k => { if (!KNOWN_DATA_KEYS.has(k)) extra[k] = data[k]; });
+  extraRemoteData = extra;
+  try { localStorage.setItem(EXTRA_DATA_KEY, JSON.stringify(extra)); } catch (e) {}
+}
 let ghFileSha   = null;   // sha do último arquivo lido/gravado (necessário pro GitHub aceitar updates)
 let ghSyncTimer = null;
 let ghIsSyncing = false;
@@ -3447,6 +3480,7 @@ function setSyncStatus(state, msg) {
 /* Reúne todos os datasets num único objeto pra salvar em um arquivo só */
 function collectAllData() {
   return {
+    ...extraRemoteData,
     posts, partners, collaborations, lectures, finances, igChannels, channelMsgs, guidelines, analyticsOverrides, analyticsGoals, brainstormNotes, inspirations, inspTipos: INSP_TIPOS,
     requiredPostsByMonth, fixedRequiredPosts, annualRequiredPostsByYear, fixedAnnualRequiredPosts,
     requiredPostRecurrence,
@@ -3456,6 +3490,7 @@ function collectAllData() {
 }
 
 function applyRemoteData(data) {
+  captureExtraData(data);
   if (Array.isArray(data.posts)) {
     posts = data.posts;
     nextId = posts.length ? Math.max(...posts.map(p => Number(p.id) || 0)) + 1 : 1;
@@ -3523,6 +3558,7 @@ function applyRemoteData(data) {
   }
   if (data.requiredPostRecurrence && typeof data.requiredPostRecurrence === 'object' && Array.isArray(data.requiredPostRecurrence.keys)) {
     requiredPostRecurrence = {
+      ...data.requiredPostRecurrence,
       keys: data.requiredPostRecurrence.keys.filter(key => typeof key === 'string'),
       effectiveFrom: typeof data.requiredPostRecurrence.effectiveFrom === 'string' ? data.requiredPostRecurrence.effectiveFrom : null,
     };
@@ -3551,7 +3587,7 @@ function applyRemoteData(data) {
     localStorage.setItem(STRATEGY_HISTORY_KEY, JSON.stringify(data.requiredPostsHistory));
   }
   if (data.productionTimes && typeof data.productionTimes === 'object') {
-    productionTimes = { byFormato: data.productionTimes.byFormato || {}, overrides: Array.isArray(data.productionTimes.overrides) ? data.productionTimes.overrides : [] };
+    productionTimes = { ...data.productionTimes, byFormato: data.productionTimes.byFormato || {}, overrides: Array.isArray(data.productionTimes.overrides) ? data.productionTimes.overrides : [] };
     localStorage.setItem(PRODUCTION_TIMES_KEY, JSON.stringify(productionTimes));
   }
   if (data.platHoras && typeof data.platHoras === 'object') {
@@ -5869,6 +5905,21 @@ function filteredDayPosts(dStr) {
   });
 }
 
+function estrategiaChipsHtml(p) {
+  const chips = [
+    p.pilar ? `<span class="estrategia-chip" title="Pilar">🧭 ${escapeHtml(p.pilar)}</span>` : '',
+    p.objetivo ? `<span class="estrategia-chip" title="Objetivo">🎯 ${escapeHtml(p.objetivo)}</span>` : '',
+    p.serie ? `<span class="estrategia-chip serie" title="Série">🎬 ${escapeHtml(p.serie)}</span>` : '',
+  ].filter(Boolean).join('');
+  return chips ? `<div class="week-post-estrategia-row">${chips}</div>` : '';
+}
+function updateCurrentPostEstrategia(field, value) {
+  const p = posts.find(x => x.id === currentPostId);
+  if (!p) return;
+  p[field] = value || null;
+  savePosts();
+  renderAll();
+}
 function renderPostCard(p, dStr) {
   const partnerNames = partnersForPost(p.id);
   const partnerRow = partnerNames.length
@@ -5907,6 +5958,7 @@ function renderPostCard(p, dStr) {
       <span class="week-post-fmt">${FORMAT_ICON[p.formato]||''} ${p.formato}</span>
     </div>
     <div class="week-post-status-row">${statusRowHtml}</div>
+    ${estrategiaChipsHtml(p)}
     ${partnerRow}
   </div>`;
 }
@@ -6287,6 +6339,9 @@ function openPost(id) {
   document.getElementById('m-type').textContent         = p.formato;
   document.getElementById('m-plat').innerHTML           = (p.plataformas || []).map(pl => { const h = platHoraOnDate(pl, platEffectiveDate(p, pl)); return `<span class="plat-pill ${pl}" style="display:inline-flex;align-items:center;gap:4px;">${PLATFORM_ICONS[pl]||''} ${PLATFORM_LABELS[pl]||pl}${h ? ' · ' + h : ''}</span>`; }).join('');
   updateModalDateField(p);
+  document.getElementById('m-pilar').value = p.pilar || '';
+  document.getElementById('m-objetivo').value = p.objetivo || '';
+  document.getElementById('m-serie').value = p.serie || '';
   renderProductionScheduleBlock(p);
   renderDetalheEvento(p);
   if (p.formato === 'Carousel' || p.formato === 'Foto' || p.formato === 'Pin') {
@@ -8766,6 +8821,10 @@ function renderLectures() {
         l.local ? `<span>📍 ${escapeHtml(l.local)}${l.formato ? ' · ' + escapeHtml(l.formato) : ''}</span>` : '',
         l.cache ? `<span>💰 ${fmtCache(l.cache)}</span>` : '',
         l.contato ? `<span>👤 ${escapeHtml(l.contato)}</span>` : '',
+        l.dificuldade ? `<span>🎚️ Dificuldade: ${escapeHtml(l.dificuldade)}</span>` : '',
+        (Array.isArray(l.eventosAlvo) && l.eventosAlvo.length) ? `<span>🎤 Eventos-alvo: ${l.eventosAlvo.map(e => escapeHtml(e)).join(', ')}</span>` : '',
+        l.pilar ? `<span>🧭 Pilar: ${escapeHtml(l.pilar)}</span>` : '',
+        l.resumo ? `<span>📝 ${escapeHtml(l.resumo)}</span>` : '',
         l.avaliacao ? `<span>${renderStarsHtml(l.avaliacao)}</span>` : '',
         (() => {
           const cbs = collabsForLecture(l.id);
@@ -9066,6 +9125,7 @@ function renderLectureKanbanCard(l) {
     ${suggestion ? `<div class="agenda-strategy-date agenda-strategy-date-below" title="Palestra: ${fmtDateBR(l.data)}${l.hora ? ' ' + l.hora : ''}"><span class="prod-suggestion-tag">preparar</span> ${suggestion}</div>` : ''}
     ${l.evento ? `<div class="week-post-meta"><span class="week-post-fmt">🏢 ${escapeHtml(l.evento)}</span></div>` : ''}
     ${l.local ? `<div class="week-post-meta"><span class="week-post-fmt">📍 ${escapeHtml(l.local)}</span></div>` : ''}
+    ${(l.dificuldade || (Array.isArray(l.eventosAlvo) && l.eventosAlvo.length)) ? `<div class="week-post-estrategia-row">${l.dificuldade ? `<span class="estrategia-chip dificuldade" title="Dificuldade">🎚️ ${escapeHtml(l.dificuldade)}</span>` : ''}${(Array.isArray(l.eventosAlvo) ? l.eventosAlvo : []).map(e => `<span class="estrategia-chip" title="Evento-alvo">🎤 ${escapeHtml(e)}</span>`).join('')}</div>` : ''}
   </div>`;
 }
 
@@ -9733,6 +9793,7 @@ function saveAnalyticsGoals() {
       return;
     }
     goals[field] = {
+      ...(getAnalyticsGoalsForYear(plat, year)[field] || {}),
       target: goal,
       period: document.getElementById(`an-goal-period-${field}`).value === 'monthly' ? 'monthly' : 'annual',
     };
@@ -9767,6 +9828,7 @@ function getAnalyticsGoalsForYear(plat, year) {
 function normalizeAnalyticsGoal(goal) {
   if (goal && typeof goal === 'object') {
     return {
+      ...goal,
       target: Number(goal.target) || 0,
       period: goal.period === 'monthly' ? 'monthly' : 'annual',
     };
