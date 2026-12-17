@@ -5917,7 +5917,8 @@
       "data": "2026-12-18",
       "status": "pronto",
       "plataformas": [
-        "ig"
+        "ig",
+        "li"
       ],
       "formato": "Carousel",
       "requiredTags": [],
@@ -9283,5 +9284,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T20:13:41.000Z"
+  "_updatedAt": "2026-12-17T20:28:01.000Z"
 }
