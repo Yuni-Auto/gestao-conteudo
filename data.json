@@ -5802,12 +5802,18 @@
       ],
       "plataformasStatus": {
         "ig": "publicada",
+        "tt": "publicada",
         "yt": "publicada"
       },
       "plataformasDatas": {
         "ig": "2026-12-16",
+        "tt": "2026-12-17",
         "yt": "2026-12-17"
-      }
+      },
+      "carouselLegenda": "",
+      "slides": [],
+      "parceiroId": null,
+      "dificuldade": ""
     },
     {
       "id": 154,
@@ -9172,5 +9178,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T19:35:40.784Z"
+  "_updatedAt": "2026-12-17T19:36:39.836Z"
 }
