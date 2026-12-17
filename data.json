@@ -42,7 +42,10 @@
       "requiredTags": [
         "slot1"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 5,
@@ -80,7 +83,10 @@
         "slot12"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 6,
@@ -120,7 +126,10 @@
         "slot12"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 7,
@@ -159,7 +168,10 @@
         "slot12"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 8,
@@ -198,7 +210,10 @@
         "slot12"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 9,
@@ -226,7 +241,10 @@
       "requiredTags": [
         "slot6"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 11,
@@ -268,7 +286,10 @@
           "sends": 8,
           "saves": 45
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 12,
@@ -331,7 +352,10 @@
           "sends": 0,
           "saves": 3
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 13,
@@ -388,7 +412,10 @@
       "plataformasStatus": null,
       "requiredTags": [],
       "parceiroId": null,
-      "dificuldade": 3
+      "dificuldade": 3,
+      "pilar": "Técnica",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 14,
@@ -410,7 +437,10 @@
         }
       ],
       "scenes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 17,
@@ -433,7 +463,10 @@
           "cena": ""
         }
       ],
-      "requiredTag": "slot13"
+      "requiredTag": "slot13",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 18,
@@ -477,7 +510,10 @@
           "sends": 8,
           "saves": 14
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 19,
@@ -511,7 +547,10 @@
           "sends": 0,
           "saves": 17
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 20,
@@ -570,7 +609,10 @@
       "requiredTags": [
         "slot13"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 21,
@@ -624,7 +666,10 @@
         "slot4"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 23,
@@ -668,7 +713,10 @@
         "slot14"
       ],
       "dificuldade": 5,
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 24,
@@ -713,7 +761,10 @@
       "requiredTags": [
         "slot4"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 25,
@@ -735,7 +786,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 26,
@@ -785,7 +839,10 @@
           "sends": 1700,
           "saves": 1600
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 27,
@@ -831,7 +888,10 @@
       "requiredTags": [
         "slot4"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 29,
@@ -880,7 +940,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [],
-      "requiredTag": "slot15"
+      "requiredTag": "slot15",
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 30,
@@ -901,7 +964,10 @@
       ],
       "formato": "Foto",
       "inspiracoes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 31,
@@ -959,7 +1025,10 @@
       "requiredTags": [
         "slot14"
       ],
-      "dificuldade": "3"
+      "dificuldade": "3",
+      "pilar": "Prática",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 35,
@@ -1015,7 +1084,10 @@
         "slot14"
       ],
       "eventoId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 37,
@@ -1050,7 +1122,10 @@
           "sends": 0,
           "saves": 5
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 38,
@@ -1104,7 +1179,10 @@
         "slot8"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 39,
@@ -1152,7 +1230,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 40,
@@ -1194,7 +1275,10 @@
           "sends": 2,
           "saves": 21
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 41,
@@ -1289,7 +1373,10 @@
         "slot13"
       ],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 42,
@@ -1323,7 +1410,10 @@
           "sends": 273,
           "saves": 235
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 43,
@@ -1388,7 +1478,10 @@
           "saves": 6
         }
       },
-      "eventoId": null
+      "eventoId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 44,
@@ -1433,7 +1526,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 45,
@@ -1454,7 +1550,10 @@
       ],
       "formato": "Carousel",
       "inspiracoes": [],
-      "requiredTag": "slot3"
+      "requiredTag": "slot3",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 47,
@@ -1497,7 +1596,10 @@
       ],
       "parceiroId": null,
       "eventoId": null,
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "pilar": "Prática",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 48,
@@ -1529,7 +1631,10 @@
       "inspiracoes": [
         "https://www.instagram.com/p/Da38wfDjN0N/?igsh=cTZ3cWFoNnF0bDZm"
       ],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 49,
@@ -1568,7 +1673,10 @@
         "slot5"
       ],
       "parceiroId": null,
-      "dificuldade": "3"
+      "dificuldade": "3",
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 50,
@@ -1623,7 +1731,10 @@
       },
       "requiredTags": [
         "slot4"
-      ]
+      ],
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 51,
@@ -1676,7 +1787,10 @@
           "saves": 22
         }
       },
-      "dificuldade": "2"
+      "dificuldade": "2",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 52,
@@ -1731,7 +1845,10 @@
       "requiredTags": [
         "slot4"
       ],
-      "dificuldade": "3"
+      "dificuldade": "3",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 53,
@@ -1758,7 +1875,10 @@
           "link": "https://www.instagram.com/reel/DbAA2tiRRTB/?igsh=aXQzOW80M3pnaXhm"
         }
       ],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 54,
@@ -1779,7 +1899,10 @@
       ],
       "formato": "Foto",
       "inspiracoes": [],
-      "requiredTag": null
+      "requiredTag": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 55,
@@ -1818,7 +1941,10 @@
           "sends": 3,
           "saves": 23
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 56,
@@ -1881,7 +2007,10 @@
       "requiredTags": [
         "slot2"
       ],
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": "Prática",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 58,
@@ -1916,7 +2045,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 62,
@@ -1963,7 +2095,10 @@
           "sends": 2,
           "saves": 21
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 65,
@@ -2013,7 +2148,10 @@
         "slot13"
       ],
       "parceiroId": null,
-      "dificuldade": "3"
+      "dificuldade": "3",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 66,
@@ -2058,7 +2196,10 @@
           "sends": 1,
           "saves": 6
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 67,
@@ -2114,7 +2255,10 @@
       "requiredTags": [
         "slot13"
       ],
-      "dificuldade": 5
+      "dificuldade": 5,
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 68,
@@ -2169,7 +2313,10 @@
           "sends": 69,
           "saves": 112
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 70,
@@ -2230,7 +2377,10 @@
           "sends": 1,
           "saves": 8
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 71,
@@ -2276,7 +2426,10 @@
         "slot5"
       ],
       "dificuldade": "",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 72,
@@ -2368,7 +2521,10 @@
           "sends": 1,
           "saves": 6
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 73,
@@ -2435,7 +2591,10 @@
       "requiredTags": [
         "slot1"
       ],
-      "dificuldade": "2"
+      "dificuldade": "2",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 78,
@@ -2489,7 +2648,10 @@
       "requiredTags": [
         "slot13"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 79,
@@ -2517,7 +2679,10 @@
       "requiredTags": [
         "slot1"
       ],
-      "parceiroId": null
+      "parceiroId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 82,
@@ -2559,7 +2724,10 @@
           "sends": 1,
           "saves": 3
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 83,
@@ -2600,7 +2768,10 @@
       "parceiroId": null,
       "eventoId": 1,
       "requiredTags": [],
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 84,
@@ -2657,7 +2828,10 @@
       "requiredTags": [
         "slot4"
       ],
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 85,
@@ -2685,7 +2859,10 @@
       "inspiracoes": [],
       "requiredTag": null,
       "parceiroId": null,
-      "eventoId": null
+      "eventoId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 86,
@@ -2728,7 +2905,10 @@
       "requiredTags": [
         "slot4"
       ],
-      "dificuldade": 4
+      "dificuldade": 4,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 87,
@@ -2785,7 +2965,10 @@
           "sends": 8,
           "saves": 13
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 88,
@@ -2841,7 +3024,10 @@
           "sends": 0,
           "saves": 3
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 89,
@@ -2897,7 +3083,10 @@
       "requiredTags": [
         "custommvzfmp7wggt8"
       ],
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 91,
@@ -2940,7 +3129,10 @@
           "sends": 1,
           "saves": 7
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 92,
@@ -2990,7 +3182,10 @@
           "sends": 1,
           "saves": 0
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 94,
@@ -3037,7 +3232,10 @@
       "plataformasStatus": null,
       "parceiroId": null,
       "requiredTags": [],
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 95,
@@ -3085,7 +3283,10 @@
           "sends": 1,
           "saves": 4
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 96,
@@ -3127,7 +3328,10 @@
           "sends": 218,
           "saves": 160
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 97,
@@ -3156,7 +3360,10 @@
       "requiredTags": [
         "slot1"
       ],
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 98,
@@ -3191,7 +3398,10 @@
       ],
       "parceiroId": null,
       "eventoId": null,
-      "requiredTags": []
+      "requiredTags": [],
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 99,
@@ -3231,7 +3441,10 @@
       },
       "requiredTags": [
         "slot4"
-      ]
+      ],
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 101,
@@ -3298,7 +3511,10 @@
           "sends": 28,
           "saves": 30
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 102,
@@ -3339,7 +3555,10 @@
           "sends": 1200,
           "saves": 980
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 103,
@@ -3378,7 +3597,10 @@
           "sends": 1,
           "saves": 6
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 104,
@@ -3418,7 +3640,10 @@
           "sends": 4,
           "saves": 15
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 105,
@@ -3468,7 +3693,10 @@
           "sends": 1,
           "saves": 9
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 106,
@@ -3509,7 +3737,10 @@
           "sends": 2,
           "saves": 12
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 107,
@@ -3590,7 +3821,10 @@
           "sends": 2,
           "saves": 9
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 108,
@@ -3652,7 +3886,10 @@
           "sends": 0,
           "saves": 4
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 109,
@@ -3703,7 +3940,10 @@
           "sends": 6,
           "saves": 13
         }
-      }
+      },
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 110,
@@ -3744,7 +3984,10 @@
           "sends": 3,
           "saves": 5
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 111,
@@ -3773,7 +4016,10 @@
       "requiredTags": [
         "slot1"
       ],
-      "dificuldade": "4"
+      "dificuldade": "4",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 112,
@@ -3803,7 +4049,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 113,
@@ -3844,7 +4093,10 @@
           "sends": 3,
           "saves": 4
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 114,
@@ -3904,7 +4156,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 115,
@@ -3965,7 +4220,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 116,
@@ -4000,7 +4258,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "1",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 117,
@@ -4062,7 +4323,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "4",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 118,
@@ -4127,7 +4391,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "4",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 119,
@@ -4188,7 +4455,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 120,
@@ -4249,7 +4519,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 121,
@@ -4305,7 +4578,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 122,
@@ -4359,7 +4635,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 123,
@@ -4415,7 +4694,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 124,
@@ -4481,7 +4763,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "3",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 125,
@@ -4527,7 +4812,10 @@
           "sends": 2,
           "saves": 6
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 126,
@@ -4575,7 +4863,10 @@
           "cena": "Fechamento. Texto na tela: \"front = o que você vê | back = o que faz funcionar\" Fala: \"No próximo episódio: o que é uma API. Me segue pra não perder.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 127,
@@ -4623,7 +4914,10 @@
           "cena": "Fechamento. Texto na tela: \"API: quem conecta um sistema no outro\" Fala: \"Salva pra lembrar e me conta qual conceito você quer no próximo episódio.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 128,
@@ -4638,7 +4932,10 @@
       "formato": "Carousel",
       "requiredTags": [
         "slot1"
-      ]
+      ],
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 129,
@@ -4686,7 +4983,10 @@
           "cena": "Eu no meu apartamento. Texto na tela: \"meu cantinho 🏠\" Fala: \"E conquistei meu apartamento. Se você tá no começo: continua. Vale a pena.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 130,
@@ -4702,7 +5002,10 @@
       "formato": "Reels",
       "requiredTags": [
         "slot4"
-      ]
+      ],
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 132,
@@ -4741,7 +5044,10 @@
           "saves": 3
         }
       },
-      "eventoId": null
+      "eventoId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 133,
@@ -4784,7 +5090,10 @@
           "saves": 17
         }
       },
-      "eventoId": null
+      "eventoId": null,
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 134,
@@ -4814,7 +5123,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 135,
@@ -4872,7 +5184,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 136,
@@ -4940,7 +5255,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 137,
@@ -4998,7 +5316,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 138,
@@ -5056,7 +5377,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 139,
@@ -5114,7 +5438,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 140,
@@ -5172,7 +5499,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 141,
@@ -5230,7 +5560,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 142,
@@ -5288,7 +5621,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 143,
@@ -5350,7 +5686,10 @@
           "sends": 2,
           "saves": 9
         }
-      }
+      },
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "data": "",
@@ -5403,7 +5742,10 @@
           "cena": "Fechamento pra câmera. Fala: \"Você já migrou ou ainda tá no Angular 16/17? Salva pra revisar no seu projeto.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Técnica",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "data": "",
@@ -5456,7 +5798,10 @@
           "cena": "Fechamento pra câmera. Fala: \"Qual desses você não sabia? Comenta e salva pra parte 2.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Técnica",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "data": "",
@@ -5509,7 +5854,10 @@
           "cena": "Fechamento pra câmera. Fala: \"Há quanto tempo você tá na TI? Comenta aqui.\"",
           "feito": false
         }
-      ]
+      ],
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 147,
@@ -5543,7 +5891,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 148,
@@ -5576,7 +5927,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 149,
@@ -5610,7 +5964,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 150,
@@ -5644,7 +6001,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 151,
@@ -5677,7 +6037,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "serie": null
     },
     {
       "id": 152,
@@ -5707,7 +6070,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 153,
@@ -5813,7 +6179,10 @@
       "carouselLegenda": "",
       "slides": [],
       "parceiroId": null,
-      "dificuldade": ""
+      "dificuldade": "",
+      "pilar": null,
+      "objetivo": null,
+      "serie": null
     },
     {
       "id": 154,
@@ -5848,7 +6217,10 @@
       ],
       "parceiroId": null,
       "dificuldade": "",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     },
     {
       "id": 155,
@@ -5908,7 +6280,10 @@
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "",
-      "eventoId": null
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": null
     },
     {
       "id": 156,
@@ -5954,7 +6329,10 @@
           "creator": "@brunanba",
           "link": ""
         }
-      ]
+      ],
+      "pilar": "Autoridade",
+      "objetivo": "conversão",
+      "serie": "Fofocas da Tech"
     }
   ],
   "partners": [
@@ -6759,6 +7137,52 @@
           "target": 10,
           "period": "monthly"
         }
+      },
+      "2027": {
+        "seguidores": {
+          "target": 10000,
+          "period": "annual",
+          "prazo": "2027-12",
+          "ritmoMensalLiquido": 115,
+          "marcos": [
+            {
+              "quando": "2027-03",
+              "target": 9000
+            },
+            {
+              "quando": "2027-07/08",
+              "target": 9500
+            },
+            {
+              "quando": "2027-12",
+              "target": 10000
+            }
+          ]
+        },
+        "views": {
+          "target": 50000,
+          "period": "monthly",
+          "viralTarget": 150000,
+          "nota": "base mensal; 150 mil e meta de mes com reel viral (ex. Acontece, 133,8 mil Views)"
+        },
+        "alcance": {
+          "target": 20000,
+          "period": "monthly",
+          "nota": "Viewers/mes"
+        },
+        "eng": {
+          "target": 3500,
+          "period": "monthly",
+          "nota": "Content interactions/mes"
+        },
+        "conteudo": {
+          "target": 13,
+          "period": "monthly"
+        },
+        "clicks": {
+          "target": 10,
+          "period": "monthly"
+        }
       }
     },
     "tt": {
@@ -6766,6 +7190,33 @@
         "followers": {
           "target": 1000,
           "period": "annual"
+        },
+        "seguidores": {
+          "target": 15,
+          "period": "monthly"
+        },
+        "views": {
+          "target": 100,
+          "period": "monthly"
+        },
+        "alcance": {
+          "target": 10,
+          "period": "monthly"
+        },
+        "eng": {
+          "target": 1,
+          "period": "monthly"
+        },
+        "conteudo": {
+          "target": 1,
+          "period": "monthly"
+        }
+      },
+      "2027": {
+        "followers": {
+          "target": 1500,
+          "period": "annual",
+          "prazo": "2027-12"
         },
         "seguidores": {
           "target": 15,
@@ -6815,6 +7266,32 @@
           "target": 1,
           "period": "monthly"
         }
+      },
+      "2027": {
+        "seguidores": {
+          "target": 3000,
+          "period": "annual"
+        },
+        "views": {
+          "target": 150,
+          "period": "monthly"
+        },
+        "alcance": {
+          "target": 35,
+          "period": "monthly"
+        },
+        "eng": {
+          "target": 50,
+          "period": "monthly"
+        },
+        "conteudo": {
+          "target": 2,
+          "period": "monthly"
+        },
+        "clicks": {
+          "target": 1,
+          "period": "monthly"
+        }
       }
     },
     "yt": {
@@ -6822,6 +7299,25 @@
         "seguidores": {
           "target": 15,
           "period": "annual"
+        },
+        "views": {
+          "target": 5000,
+          "period": "monthly"
+        },
+        "alcance": {
+          "target": 6,
+          "period": "monthly"
+        },
+        "eng": {
+          "target": 100,
+          "period": "monthly"
+        }
+      },
+      "2027": {
+        "seguidores": {
+          "target": 100,
+          "period": "annual",
+          "prazo": "2027-12"
         },
         "views": {
           "target": 5000,
@@ -7578,6 +8074,50 @@
         "tag": "reel",
         "fixed": true
       }
+    ],
+    "2027-01": [
+      {
+        "key": "slot8",
+        "title": "Conteúdo para te deixar inteligente",
+        "formato": "Carousel",
+        "tag": "post"
+      },
+      {
+        "key": "aprendendo-na-pratica",
+        "title": "Aprendendo na prática",
+        "formato": "Reels",
+        "tag": "reel"
+      },
+      {
+        "key": "entrevistador",
+        "title": "Entrevistador (mock interview técnica)",
+        "formato": "Reels",
+        "tag": "reel"
+      },
+      {
+        "key": "fofocas-tech",
+        "title": "Fofocas da Tech da Semana",
+        "formato": "Carousel",
+        "tag": "post"
+      },
+      {
+        "key": "slot3",
+        "title": "Programa de estágio",
+        "formato": "Carousel",
+        "tag": "post"
+      },
+      {
+        "key": "slot1",
+        "title": "Dump do mês",
+        "formato": "Carousel",
+        "tag": "post"
+      },
+      {
+        "key": "diario-de-reforma",
+        "title": "Diário de Reforma",
+        "formato": "Reels",
+        "tag": "reel"
+      }
     ]
   },
   "fixedRequiredPosts": [
@@ -7586,120 +8126,218 @@
       "title": "Dump do mês",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "frequencia": "fixo mensal",
+      "grade": "mensal (fim de mês)"
     },
     {
       "key": "slot2",
       "title": "Um problema = uma solução",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Prática",
+      "objetivo": "saves",
+      "frequencia": "~1x/mês",
+      "grade": "quarta prática"
     },
     {
       "key": "slot3",
       "title": "Programa de estágio",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Autoridade",
+      "objetivo": "conversão",
+      "frequencia": "fixo mensal",
+      "grade": "mensal"
     },
     {
       "key": "slot4",
       "title": "Trends",
       "formato": "Reels",
       "tag": "reel",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "frequencia": "oportunista (só com trend quente)",
+      "grade": "sexta extra"
     },
     {
       "key": "slot5",
       "title": "3 projetos para iniciantes",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "frequencia": "~1x/mês",
+      "grade": "segunda educacional (carrossel)"
     },
     {
       "key": "slot7",
       "title": "Vídeos grátis que eu pagaria caro para ver",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "frequencia": "~1x/mês",
+      "grade": "segunda educacional (carrossel)"
     },
     {
       "key": "slot8",
       "title": "Conteúdo para te deixar inteligente",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "frequencia": "semanal",
+      "grade": "segunda educacional salvável"
     },
     {
       "key": "slot9",
       "title": "Vocabulário da programação (tech)",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "frequencia": "dentro da série Aprendendo na prática",
+      "grade": "quarta"
     },
     {
       "key": "slot11",
       "title": "Calendário de eventos do mês",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Autoridade",
+      "objetivo": "conversão",
+      "frequencia": "canal Eventos + carrossel ocasional",
+      "grade": "ocasional"
     },
     {
       "key": "slot12",
       "title": "Verdades duras sobre programação",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Autoridade",
+      "objetivo": "conexão",
+      "frequencia": "~1x/mês",
+      "grade": "segunda ou quarta"
     },
     {
       "key": "slot13",
       "title": "Minha rotina como engenheira de software",
       "formato": "Reels",
       "tag": "reel",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "frequencia": "~1x/mês",
+      "grade": "série narrada mensal"
     },
     {
       "key": "slot14",
       "title": "Achadinhos de setup",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "frequencia": "ocasional, junto ao Diário de Reforma",
+      "grade": "mensal/extra"
     },
     {
       "key": "slot15",
       "title": "Coisas legais que aprendi ou fiz no último mês",
       "formato": "Carousel",
       "tag": "post",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "frequencia": "mensal (fim de mês)",
+      "grade": "dump/inspiração"
     },
     {
       "key": "custommvzfmp7wggt8",
       "title": "Divulgações",
       "formato": "Reels",
       "tag": "reel",
-      "fixed": true
+      "fixed": true,
+      "pilar": "Autoridade",
+      "objetivo": "conversão",
+      "frequencia": "sob demanda",
+      "grade": "conforme parceria/evento"
+    },
+    {
+      "key": "fofocas-tech",
+      "title": "Fofocas da Tech da Semana",
+      "formato": "Carousel",
+      "tag": "post",
+      "fixed": true,
+      "pilar": "Autoridade",
+      "objetivo": "conversão",
+      "frequencia": "semanal",
+      "grade": "sexta fixa (Instagram + LinkedIn, sem TikTok)",
+      "serie": "Fofocas da Tech"
+    },
+    {
+      "key": "aprendendo-na-pratica",
+      "title": "Aprendendo na prática",
+      "formato": "Reels",
+      "tag": "reel",
+      "fixed": true,
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "frequencia": "quinzenal (alterna com Entrevistador)",
+      "grade": "quarta (front-end, visual gerado com IA)",
+      "serie": "Aprendendo na prática"
+    },
+    {
+      "key": "entrevistador",
+      "title": "Entrevistador (mock interview técnica)",
+      "formato": "Reels",
+      "tag": "reel",
+      "fixed": true,
+      "pilar": "Técnica",
+      "objetivo": "saves",
+      "frequencia": "quinzenal (alterna com Aprendendo na prática)",
+      "grade": "quarta",
+      "serie": "Entrevistador"
+    },
+    {
+      "key": "diario-de-reforma",
+      "title": "Diário de Reforma",
+      "formato": "Reels",
+      "tag": "reel",
+      "fixed": true,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "frequencia": "~1x/mês (série narrada)",
+      "grade": "mensal",
+      "serie": "Diário de Reforma"
     }
   ],
   "annualRequiredPostsByYear": {},
   "fixedAnnualRequiredPosts": [],
   "requiredPostRecurrence": {
     "keys": [
-      "slot1",
-      "slot2",
-      "slot3",
-      "slot4",
-      "slot5",
-      "slot7",
       "slot8",
-      "slot9",
-      "slot11",
-      "slot12",
-      "slot13",
-      "slot14",
-      "slot15",
-      "custommvzfmp7wggt8"
+      "aprendendo-na-pratica",
+      "entrevistador",
+      "fofocas-tech",
+      "slot3",
+      "slot1",
+      "diario-de-reforma"
     ],
-    "effectiveFrom": "2027-01"
+    "effectiveFrom": "2027-01",
+    "nota": "Ancoras da grade seg/qua/sex + mensais. Fofocas e semanal (sexta); Aprendendo na pratica e Entrevistador alternam as quartas. Formatos oportunistas/sob demanda (Trends, Divulgacoes etc.) ficam no catalogo, sem obrigacao mensal."
   },
   "requiredPostsHistory": [
     {
@@ -9270,7 +9908,8 @@
   },
   "platHoras": {
     "ig": "18:00",
-    "tt": "20:00"
+    "tt": "20:00",
+    "yt": "18:00"
   },
   "platDias": {
     "ig": [
@@ -9282,7 +9921,222 @@
       1,
       3,
       5
+    ],
+    "li": [
+      5
+    ],
+    "yt": [
+      1,
+      3,
+      5
     ]
   },
-  "_updatedAt": "2026-12-17T20:28:01.000Z"
+  "_updatedAt": "2026-12-17T20:44:41.000Z",
+  "estrategia": {
+    "atualizadaEm": "2026-12-17",
+    "metaPrincipal": "10.000 seguidores no @nast.dev ate dezembro/2027 (+115/mes liquido; marcos ~9.000 mar/2027 e ~9.500 jul-ago/2027)",
+    "gradeSemanal": {
+      "segunda": "Educacional salvavel (conceito dificil explicado simples)",
+      "quarta": "Aprendendo na pratica (front-end, visual gerado com IA) alternando com Entrevistador (mock interview tecnica)",
+      "sexta": "Fofocas da Tech fixo (Instagram + LinkedIn, sem TikTok); trend/humor so oportunista, quando houver trend quente",
+      "mensais": [
+        "Carrossel de estagio",
+        "Serie narrada tipo Diario de Reforma",
+        "Dump do mes"
+      ]
+    },
+    "horarioFeed": "18:00 (pico 18h-21h seg-sex, America/Sao_Paulo)",
+    "pilares": [
+      "Técnica",
+      "Educacional",
+      "Prática",
+      "Autoridade",
+      "Inspiração"
+    ],
+    "objetivos": [
+      "descoberta",
+      "saves",
+      "conexão",
+      "conversão"
+    ],
+    "series": [
+      {
+        "nome": "Aprendendo na prática",
+        "descricao": "Conceitos de front-end explicados simples, visual gerado com IA",
+        "grade": "quarta, alternando com Entrevistador"
+      },
+      {
+        "nome": "Entrevistador",
+        "descricao": "Mock interview tecnica",
+        "grade": "quarta, alternando com Aprendendo na pratica"
+      },
+      {
+        "nome": "Fofocas da Tech",
+        "descricao": "Resumo semanal das noticias aprovadas e postadas no Radar Tech",
+        "grade": "sexta fixa, Instagram + LinkedIn, sem TikTok"
+      },
+      {
+        "nome": "Diário de Reforma",
+        "descricao": "Serie narrada pessoal (setup/rotina)",
+        "grade": "~1x/mes"
+      }
+    ],
+    "canaisCuradoria": "Cursos & Vagas, Eventos Tech e Radar Tech como frente de distribuicao; Alessandra aprova antes de postar",
+    "regrasPlataformas": {
+      "tiktok": "Postar sempre no melhor horario do analytics da conta (pico dos seguidores), sem horario fixo. platHoras.tt mantem 20:00 apenas como valor valido para o app.",
+      "youtube": "Shorts entre 18h e 20h ate o analytics liberar o mapa de horarios; depois, sempre no pico do analytics.",
+      "fofocas": "Instagram + LinkedIn, fora do TikTok por enquanto (excecao a regra geral de cross-post)."
+    },
+    "indicadoresAcompanhados": [
+      "follows liquidos/mes",
+      "Profile Visits",
+      "saves+shares por post"
+    ],
+    "catalogoFormatos": [
+      {
+        "key": "slot1",
+        "formato": "Dump do mês",
+        "pilar": "Inspiração",
+        "objetivo": "conexão",
+        "frequencia": "fixo mensal",
+        "grade": "mensal (fim de mês)"
+      },
+      {
+        "key": "slot2",
+        "formato": "Um problema = uma solução",
+        "pilar": "Prática",
+        "objetivo": "saves",
+        "frequencia": "~1x/mês",
+        "grade": "quarta prática"
+      },
+      {
+        "key": "slot3",
+        "formato": "Programa de estágio",
+        "pilar": "Autoridade",
+        "objetivo": "conversão",
+        "frequencia": "fixo mensal",
+        "grade": "mensal"
+      },
+      {
+        "key": "slot4",
+        "formato": "Trends",
+        "pilar": "Inspiração",
+        "objetivo": "descoberta",
+        "frequencia": "oportunista (só com trend quente)",
+        "grade": "sexta extra"
+      },
+      {
+        "key": "slot5",
+        "formato": "3 projetos para iniciantes",
+        "pilar": "Educacional",
+        "objetivo": "saves",
+        "frequencia": "~1x/mês",
+        "grade": "segunda educacional (carrossel)"
+      },
+      {
+        "key": "slot7",
+        "formato": "Vídeos grátis que eu pagaria caro para ver",
+        "pilar": "Educacional",
+        "objetivo": "saves",
+        "frequencia": "~1x/mês",
+        "grade": "segunda educacional (carrossel)"
+      },
+      {
+        "key": "slot8",
+        "formato": "Conteúdo para te deixar inteligente",
+        "pilar": "Educacional",
+        "objetivo": "saves",
+        "frequencia": "semanal",
+        "grade": "segunda educacional salvável"
+      },
+      {
+        "key": "slot9",
+        "formato": "Vocabulário da programação (tech)",
+        "pilar": "Educacional",
+        "objetivo": "saves",
+        "frequencia": "dentro da série Aprendendo na prática",
+        "grade": "quarta"
+      },
+      {
+        "key": "slot11",
+        "formato": "Calendário de eventos do mês",
+        "pilar": "Autoridade",
+        "objetivo": "conversão",
+        "frequencia": "canal Eventos + carrossel ocasional",
+        "grade": "ocasional"
+      },
+      {
+        "key": "slot12",
+        "formato": "Verdades duras sobre programação",
+        "pilar": "Autoridade",
+        "objetivo": "conexão",
+        "frequencia": "~1x/mês",
+        "grade": "segunda ou quarta"
+      },
+      {
+        "key": "slot13",
+        "formato": "Minha rotina como engenheira de software",
+        "pilar": "Inspiração",
+        "objetivo": "conexão",
+        "frequencia": "~1x/mês",
+        "grade": "série narrada mensal"
+      },
+      {
+        "key": "slot14",
+        "formato": "Achadinhos de setup",
+        "pilar": "Inspiração",
+        "objetivo": "conexão",
+        "frequencia": "ocasional, junto ao Diário de Reforma",
+        "grade": "mensal/extra"
+      },
+      {
+        "key": "slot15",
+        "formato": "Coisas legais que aprendi ou fiz no último mês",
+        "pilar": "Inspiração",
+        "objetivo": "conexão",
+        "frequencia": "mensal (fim de mês)",
+        "grade": "dump/inspiração"
+      },
+      {
+        "key": "custommvzfmp7wggt8",
+        "formato": "Divulgações",
+        "pilar": "Autoridade",
+        "objetivo": "conversão",
+        "frequencia": "sob demanda",
+        "grade": "conforme parceria/evento"
+      },
+      {
+        "key": "fofocas-tech",
+        "formato": "Fofocas da Tech da Semana",
+        "pilar": "Autoridade",
+        "objetivo": "conversão",
+        "frequencia": "semanal",
+        "grade": "sexta fixa (Instagram + LinkedIn, sem TikTok)"
+      },
+      {
+        "key": "aprendendo-na-pratica",
+        "formato": "Aprendendo na prática",
+        "pilar": "Educacional",
+        "objetivo": "saves",
+        "frequencia": "quinzenal (alterna com Entrevistador)",
+        "grade": "quarta (front-end, visual gerado com IA)"
+      },
+      {
+        "key": "entrevistador",
+        "formato": "Entrevistador (mock interview técnica)",
+        "pilar": "Técnica",
+        "objetivo": "saves",
+        "frequencia": "quinzenal (alterna com Aprendendo na prática)",
+        "grade": "quarta"
+      },
+      {
+        "key": "diario-de-reforma",
+        "formato": "Diário de Reforma",
+        "pilar": "Inspiração",
+        "objetivo": "conexão",
+        "frequencia": "~1x/mês (série narrada)",
+        "grade": "mensal"
+      }
+    ]
+  }
 }
