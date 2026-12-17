@@ -4228,8 +4228,8 @@
           "feito": false
         }
       ],
-      "data": "2026-12-18",
-      "status": "roteiro_ia",
+      "data": "",
+      "status": "ideia",
       "plataformas": [
         "ig",
         "tt",
@@ -5846,6 +5846,66 @@
       "requiredTags": [
         "slot12"
       ],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null
+    },
+    {
+      "id": 155,
+      "titulo": "[reels] Minhas desconquistas de 2026 como dev",
+      "desc": "Nem toda retrospectiva é só conquista, né? 😅\nEssas foram minhas desconquistas de 2026 como dev.\nMe conta a sua nos comentários pra eu não me sentir sozinha 👇\n#dev #tech #programacao #mulheresnatecnologia",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "[AGUARDANDO CONFIRMAÇÃO DA ALESSANDRA: desconquistas candidatas, confirmar/trocar pelas reais dela] Pra câmera, setup em reforma ao fundo. Texto na tela: \"Minhas desconquistas de 2026\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 7,
+          "cena": "Texto na tela/fala: \"Não postei toda semana do jeito que eu planejei\"",
+          "feito": false
+        },
+        {
+          "inicio": 7,
+          "fim": 11,
+          "cena": "Texto na tela/fala: \"Comecei o ano querendo organizar tudo… e terminei dezembro com o setup desmontado pra reforma\"",
+          "feito": false
+        },
+        {
+          "inicio": 11,
+          "fim": 15,
+          "cena": "Texto na tela/fala: \"O TCC ainda tá me acompanhando na reta final do ano\"",
+          "feito": false
+        },
+        {
+          "inicio": 15,
+          "fim": 19,
+          "cena": "Texto na tela/fala: \"E os 10 mil seguidores? Ficaram pra 2027 — com plano, pelo menos\"",
+          "feito": false
+        },
+        {
+          "inicio": 19,
+          "fim": 23,
+          "cena": "Texto na tela/fala: \"Mas sigo programando, postando e tentando. E você, qual foi sua maior desconquista?\"",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-19",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "",
       "eventoId": null
@@ -9178,5 +9238,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T19:36:39.836Z"
+  "_updatedAt": "2026-12-17T19:40:03.536Z"
 }
