@@ -5801,10 +5801,12 @@
         }
       ],
       "plataformasStatus": {
-        "ig": "publicada"
+        "ig": "publicada",
+        "yt": "publicada"
       },
       "plataformasDatas": {
-        "ig": "2026-12-16"
+        "ig": "2026-12-16",
+        "yt": "2026-12-17"
       }
     },
     {
@@ -9170,5 +9172,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-17T13:07:56.000Z"
+  "_updatedAt": "2026-12-17T15:22:08.000Z"
 }
