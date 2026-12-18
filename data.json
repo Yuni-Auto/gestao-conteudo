@@ -8591,8 +8591,8 @@
       "fixed": true,
       "pilar": "Autoridade",
       "objetivo": "conversão",
-      "frequencia": "semanal",
-      "grade": "sexta fixa (Instagram + LinkedIn, sem TikTok)",
+      "frequencia": "semanal (quinta, em teste desde 18/12/2026)",
+      "grade": "quinta fixa em teste (Instagram + LinkedIn pagina Nast Dev, sem TikTok)",
       "serie": "Fofocas da Tech"
     },
     {
@@ -10230,7 +10230,7 @@
       5
     ],
     "li": [
-      5
+      4
     ],
     "yt": [
       1,
@@ -10239,12 +10239,13 @@
     ]
   },
   "estrategia": {
-    "atualizadaEm": "2026-12-17",
+    "atualizadaEm": "2026-12-18",
     "metaPrincipal": "10.000 seguidores no @nast.dev ate dezembro/2027 (+115/mes liquido; marcos ~9.000 mar/2027 e ~9.500 jul-ago/2027)",
     "gradeSemanal": {
       "segunda": "Educacional salvavel (conceito dificil explicado simples)",
       "quarta": "Aprendendo na pratica (front-end, visual gerado com IA) alternando com Entrevistador (mock interview tecnica)",
-      "sexta": "Fofocas da Tech fixo (Instagram + LinkedIn, sem TikTok); trend/humor so oportunista, quando houver trend quente",
+      "quinta": "Fofocas da Tech fixo em teste na quinta (decisao 18/12/2026 apos estreia de sexta; Instagram + LinkedIn pagina Nast Dev, sem TikTok)",
+      "sexta": "Trend/humor so oportunista, quando houver trend quente",
       "mensais": [
         "Carrossel de estagio",
         "Serie narrada tipo Diario de Reforma",
@@ -10279,7 +10280,7 @@
       {
         "nome": "Fofocas da Tech",
         "descricao": "Resumo semanal das noticias aprovadas e postadas no Radar Tech",
-        "grade": "sexta fixa, Instagram + LinkedIn, sem TikTok"
+        "grade": "quinta fixa em teste (decisao 18/12/2026), Instagram + LinkedIn pagina Nast Dev, sem TikTok"
       },
       {
         "nome": "Diário de Reforma",
@@ -10416,8 +10417,8 @@
         "formato": "Fofocas da Tech da Semana",
         "pilar": "Autoridade",
         "objetivo": "conversão",
-        "frequencia": "semanal",
-        "grade": "sexta fixa (Instagram + LinkedIn, sem TikTok)"
+        "frequencia": "semanal (quinta, em teste desde 18/12/2026)",
+        "grade": "quinta fixa em teste (Instagram + LinkedIn pagina Nast Dev, sem TikTok)"
       },
       {
         "key": "aprendendo-na-pratica",
@@ -10478,5 +10479,5 @@
       "acompanhamento": "Acompanhamento mensal de prazos ativo."
     }
   },
-  "_updatedAt": "2026-12-17T20:52:33.188121Z"
+  "_updatedAt": "2026-12-18T23:10:07.600500Z"
 }
