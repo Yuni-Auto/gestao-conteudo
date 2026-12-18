@@ -1001,7 +1001,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "status": "gravando",
       "plataformas": [
         "ig",
@@ -4434,7 +4434,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-25",
+      "data": "2026-12-26",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6056,7 +6056,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-21",
+      "data": "2026-12-22",
       "status": "pronto",
       "plataformas": [
         "ig",
@@ -6333,6 +6333,39 @@
       "pilar": "Autoridade",
       "objetivo": "conversão",
       "serie": "Fofocas da Tech"
+    },
+    {
+      "id": 157,
+      "titulo": "[reels] Marco Legal da IA: o que é e por que dev deveria se importar",
+      "desc": "Reel narrado no dia da votação (segunda 21/12). Gancho real: comentei com dois colegas no trabalho sobre o Marco Legal da IA e eles nem sabiam o que era — sendo que afeta quem programa. Explicar simples: o que é o PL 2338/23, o que muda pra dev/front-end, polêmica da pressa (Google/setor criticaram texto novo sem debate; 70 entidades se mobilizaram), votação adiada pra 21/12. Fechar com: me segue que eu te conto o resultado. Fontes: UOL 18/12 setor critica pressa; Marco Legal votação segunda 21/12.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-21",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "autoridade",
+      "serie": null
     }
   ],
   "partners": [
