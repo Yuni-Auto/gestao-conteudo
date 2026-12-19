@@ -6428,19 +6428,49 @@
     {
       "id": 154,
       "titulo": "[caroussel] pequenas vitórias de quem é de tech",
-      "desc": "",
+      "desc": "Tem vitória que só quem é de tech entende 😭✨\n\nCódigo rodando de primeira, reunião cancelada, bug besta finalmente achado e olhar um código antigo percebendo o quanto você evoluiu.\n\nQual foi a sua pequena vitória de hoje? Me conta nos comentários 👇\n\n#dev #programação #frontend #tech #vidareal",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 5,
+          "cena": "Você no setup, olhando pra câmera com cara de quem venceu o dia. Texto na tela: \"pequenas vitórias de quem é de tech ✨\" Fala: \"Tem dia que a vitória é pequena, mas pra quem é de tech ela vale ouro.\"",
+          "feito": false
+        },
+        {
+          "inicio": 5,
+          "fim": 14,
+          "cena": "Close na tela: build verde, sem erro. Você comemora discreto na cadeira. Texto na tela: \"o código rodou de primeira 😭\" Fala: \"O código funcionou de primeira. Sem erro, sem ajuste, sem eu precisar fingir que entendi o que aconteceu.\"",
+          "feito": false
+        },
+        {
+          "inicio": 14,
+          "fim": 23,
+          "cena": "Notificação de reunião cancelada no celular; você fecha a aba da call e abre o editor sorrindo. Texto na tela: \"a reunião de 1h foi cancelada 🙌\" Fala: \"A reunião de uma hora foi cancelada e eu ganhei uma hora de volta pra programar em paz.\"",
+          "feito": false
+        },
+        {
+          "inicio": 23,
+          "fim": 34,
+          "cena": "Você encarando a tela, zoom no detalhe bobo do código (uma vírgula, um nome de variável). Texto na tela: \"3 horas pra achar ISSO\" Fala: \"Depois de três horas caçando o bug, era um detalhezinho bobo. Dói, mas achar também é vitória.\"",
+          "feito": false
+        },
+        {
+          "inicio": 34,
+          "fim": 44,
+          "cena": "Você abre um código antigo seu e ri, depois mostra um atual, organizado. Texto na tela: \"antes x agora\" Fala: \"E a maior: olhar um código antigo meu e perceber o quanto eu evoluí. Isso ninguém tira.\"",
+          "feito": false
+        },
+        {
+          "inicio": 44,
+          "fim": 50,
+          "cena": "Você pra câmera, fechamento leve. Texto na tela: \"qual foi a sua hoje? 👇\" Fala: \"Me conta nos comentários: qual foi a sua pequena vitória de hoje? E me segue pra mais vida real de dev.\"",
           "feito": false
         }
       ],
       "data": "",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig"
       ],
@@ -6590,38 +6620,14 @@
     {
       "id": 157,
       "titulo": "[reels] Marco Legal da IA: o que é e por que dev deveria se importar",
-      "desc": "Reel narrado no dia da votação (segunda 21/12). Gancho real: comentei com dois colegas no trabalho sobre o Marco Legal da IA e eles nem sabiam o que era — sendo que afeta quem programa. Explicar simples: o que é o PL 2338/23, o que muda pra dev/front-end, polêmica da pressa (Google/setor criticaram texto novo sem debate; 70 entidades se mobilizaram), votação adiada pra 21/12. Fechar com: me segue que eu te conto o resultado. Fontes: UOL 18/12 setor critica pressa; Marco Legal votação segunda 21/12.\n\nAtualização 19/12 (Mobile Time, análise do ITS-Rio): o substitutivo do relator Aguinaldo Ribeiro na Câmara alterou ou suprimiu 81% do conteúdo aprovado pelo Senado, com cerca de 30 novos dispositivos — na prática, quase um projeto novo, com votação prevista pra segunda 21/12 (já adiada duas vezes). Multa: até 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões que existia no texto do Senado (antes era 2% do faturamento nacional com teto). Prazo de adaptação das empresas cai de 24 pra 12 meses após a sanção. Estudo do IBIRA citado na matéria: o substitutivo adota 90% das exigências analisadas, contra 59% do texto do Senado e 55% do AI Act europeu — seria a lei de IA mais rigorosa entre as comparadas. Governança também muda: coordenação sai da ANPD e vai pro Conselho Brasileiro de IA (CBIA), ligado à Casa Civil; ANPD vira secretaria-executiva e reguladora de modelos/sistemas de propósito geral e generativos. Enquadramento: regular é necessário, a polêmica é votar um texto praticamente novo sem debate amplo. Fonte: https://www.mobiletime.com.br/noticias/19/12/2026/marco-legal-da-ia-espec-2/",
+      "desc": "Reel narrado no dia da votação (segunda 21/12). Gancho real: comentei com dois colegas no trabalho sobre o Marco Legal da IA e eles nem sabiam o que era — sendo que afeta quem programa. Explicar simples: o que é o PL 2338/23, o que muda pra dev/front-end, polêmica da pressa (Google/setor criticaram texto novo sem debate; 70 entidades se mobilizaram), votação adiada pra 21/12. Fechar com: me segue que eu te conto o resultado. Fontes: UOL 18/12 setor critica pressa; Marco Legal votação segunda 21/12.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [
         {
           "inicio": 0,
-          "fim": 3,
-          "cena": "Gancho, já falando sem intro. Fala: \"Comentei com dois colegas de trabalho sobre o Marco Legal da IA… e eles nem sabiam o que era.\" Texto na tela (ela adiciona no CapCut): Marco Legal da IA 👀",
-          "feito": false
-        },
-        {
-          "inicio": 3,
-          "fim": 15,
-          "cena": "Fala: \"Sendo que é o projeto que cria as regras pra inteligência artificial no Brasil. E olha isso: segundo o ITS-Rio, 81% do texto que o Senado aprovou foi alterado ou cortado na Câmara. Na prática, é quase um projeto novo — e ele pode ser votado hoje, segunda-feira.\" Texto na tela: 81% do texto mudou 😳",
-          "feito": false
-        },
-        {
-          "inicio": 15,
-          "fim": 30,
-          "cena": "Explicação simples. Fala: \"Pensa assim: nem toda IA é igual. Um filtro de foto é uma coisa. Uma IA que decide quem passa num processo seletivo, ou quem é atendido primeiro num hospital, é outra. O projeto separa por risco: o que é proibido, o que é alto risco e precisa de regra dura, e o resto.\" Texto na tela: proibido × alto risco × resto",
-          "feito": false
-        },
-        {
-          "inicio": 30,
-          "fim": 48,
-          "cena": "O que muda na prática. Fala: \"Na prática: se uma IA te eliminar de uma vaga, você poderia pedir explicação e contestar. Conteúdo feito por IA teria que ser identificado. E a multa pode chegar a 2% do faturamento mundial da empresa — sem teto, porque tiraram o limite de 50 milhões. As empresas teriam só 12 meses pra se adaptar.\" Texto na tela: explicação + contestação • IA identificada • multa até 2% sem teto",
-          "feito": false
-        },
-        {
-          "inicio": 48,
-          "fim": 60,
-          "cena": "Fechamento, escolher conforme a segunda. Opção A, se aprovar na Câmara: \"A Câmara aprovou hoje, mas calma: como o texto mudou, ele ainda volta pro Senado. Não virou lei ainda. Regular IA é necessário — a pergunta é se votar um texto novo nessa pressa vai dar bom. Me segue que eu te conto o próximo capítulo, e me fala: você já tinha ouvido falar disso?\" Opção B, se adiar de novo: \"E adiaram de novo. Ou seja: a regra que vai mexer com quem programa continua em aberto. Me segue que eu acompanho — e me fala: você já tinha ouvido falar disso?\" Texto na tela: aprovou → volta pro Senado / ou votação adiada de novo",
+          "fim": 0,
+          "cena": "",
           "feito": false
         }
       ],
@@ -10503,5 +10509,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-19T00:58:43.606Z"
+  "_updatedAt": "2026-12-19T12:54:06.000Z"
 }
