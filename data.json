@@ -6460,6 +6460,10 @@
       "inspiracoes": [
         {
           "creator": "@meruanfavella",
+          "link": "https://www.instagram.com/share/FKfHRLKDA"
+        },
+        {
+          "creator": "@meruanfavella",
           "link": "https://www.instagram.com/reel/DhG8V4mhy9h/"
         }
       ],
@@ -6481,7 +6485,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "ideia",
+      "status": "pesquisar",
       "plataformas": [
         "ig",
         "tt",
@@ -6489,6 +6493,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [
+        {
+          "creator": "@lucienevoliveira",
+          "link": "https://www.instagram.com/share/DnrIW1gsy"
+        },
         {
           "creator": "@lucienevoliveira",
           "link": "https://www.instagram.com/reel/DgvBeDZxpIJ/"
@@ -6512,7 +6520,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "ideia",
+      "status": "pesquisar",
       "plataformas": [
         "ig",
         "tt",
@@ -6520,6 +6528,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [
+        {
+          "creator": "@liderbpo",
+          "link": "https://www.instagram.com/share/F1Rlv08XM"
+        },
         {
           "creator": "@liderbpo",
           "link": "https://www.instagram.com/reel/DfmqqbaSpzy/"
@@ -6553,6 +6565,10 @@
       "inspiracoes": [
         {
           "creator": "@carolinevonjelita.interiores",
+          "link": "https://www.instagram.com/share/LV-Dpa3_f"
+        },
+        {
+          "creator": "@carolinevonjelita.interiores",
           "link": "https://www.instagram.com/reel/Df7UP4IAJJB/"
         }
       ],
@@ -6574,7 +6590,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "ideia",
+      "status": "pesquisar",
       "plataformas": [
         "ig",
         "tt",
@@ -6582,6 +6598,10 @@
       ],
       "formato": "Reels",
       "inspiracoes": [
+        {
+          "creator": "@cl4udiojunior",
+          "link": "https://www.instagram.com/share/ICPJATxUZ"
+        },
         {
           "creator": "@cl4udiojunior",
           "link": "https://www.instagram.com/reel/DgIRwURRkKP/"
@@ -6620,6 +6640,41 @@
         {
           "creator": "@keren_pinheiro_",
           "link": "https://www.instagram.com/reel/DhAp4mzIFx_/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
+    },
+    {
+      "id": 165,
+      "titulo": "[reels] Trend garota corporativa (CJ)",
+      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Mais uma trend\". Referência da @lejadaily enviada por ela (https://www.instagram.com/share/FGdwzvEnX): formato \"pov: você é apenas uma garota corporativa 🎀\", com o CJ do GTA San Andreas reimaginado como corporate girl — bolsinha rosa, laptop, embaixo da mesa plugando o carregador, marmita na mesa e bocejando tarde da noite (546 mil plays, 50 mil likes). Adaptação dev corporativa dela: ela no banco, entre home office e escritório, com bolsinha, laptop, marmita na mesa, plugando carregador embaixo da mesa e bocejando no deploy tarde da noite. Link dela nas referências (inspiracoes), junto do permalink.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@lejadaily",
+          "link": "https://www.instagram.com/share/FGdwzvEnX"
+        },
+        {
+          "creator": "@lejadaily",
+          "link": "https://www.instagram.com/reel/DgnvFpnPHJz/"
         }
       ],
       "plataformasDatas": null,
