@@ -6472,6 +6472,37 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 160,
+      "titulo": "[reels] Trend colega sem laudo — reserva de sexta",
+      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Salvar pra primeira sexta de 2027 sem o que postar\". Sem data fixa — usar na primeira sexta de 2027 em que não houver trend quente ou outro conteúdo pra postar. Referência da @lucienevoliveira enviada por ela (https://www.instagram.com/share/DnrIW1gsy): formato \"Eu tentando me concentrar no trabalho... Meu colega sem laudo que trabalha do meu lado:\", com beatbox repetitivo e cara de exaustão crescendo (3,9M plays, 321 mil likes). Adaptação sugerida: \"Eu tentando debugar um bug em produção… / meu colega do lado:\", usando o áudio original da referência.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@lucienevoliveira",
+          "link": "https://www.instagram.com/reel/DgvBeDZxpIJ/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
