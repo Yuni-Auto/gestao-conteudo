@@ -6686,6 +6686,41 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 166,
+      "titulo": "[reels] Trend hoje vou ficar quieta — 5 minutos depois",
+      "desc": "Agendada para sexta 12/02/2027 às 18h, seguindo a fila de trends de sexta (decisão da Alessandra em 18/12/2026: \"vai add essas trends na sexta que é o dia delas\"). Trend pedida pela Alessandra em 18/12/2026: \"Mais uma trend\". Referência do @jvabreugomes enviada por ela (https://www.instagram.com/share/HBQUhaK3B): formato \"Hoje no trabalho eu vou ficar quieto na minha, não tô bem...\" e corte para \"5 minutos depois\" com ela cantando/gritando alto (1,7M plays, 155 mil likes). Adaptação dela: ela no setup prometendo ficar quieta e, 5 minutos depois, cantando alto e dançando na cadeira. Link dela nas referências (inspiracoes), junto do permalink.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "2027-02-12",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@jvabreugomes",
+          "link": "https://www.instagram.com/share/HBQUhaK3B"
+        },
+        {
+          "creator": "@jvabreugomes",
+          "link": "https://www.instagram.com/reel/Dfu5YSDhilT/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
