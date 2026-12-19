@@ -6441,6 +6441,37 @@
       "pilar": "Inspiração",
       "objetivo": "conexão",
       "serie": "Diário de Reforma"
+    },
+    {
+      "id": 159,
+      "titulo": "[reels] Trend retrospectiva 2026 — véspera de Natal",
+      "desc": "Trend de retrospectiva 2026 com \"Coming Up Roses\" (Harry Styles), referência do @meruanfavella enviada por ela em 18/12/2026 (https://www.instagram.com/share/FKfHRLKDA). Ela já acabou o vídeo (\"Acabei a trend pra véspera do Natal\") e decidiu agendar pra véspera, 24/12 às 18h. Aguardando ela enviar o arquivo final e a legenda para agendar de verdade no Instagram.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "2026-12-24",
+      "status": "pronto",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@meruanfavella",
+          "link": "https://www.instagram.com/reel/DhG8V4mhy9h/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
