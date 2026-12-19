@@ -6480,7 +6480,7 @@
     {
       "id": 160,
       "titulo": "[reels] Trend colega sem laudo — reserva de sexta",
-      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Salvar pra primeira sexta de 2027 sem o que postar\". Sem data fixa — usar na primeira sexta de 2027 em que não houver trend quente ou outro conteúdo pra postar. Referência da @lucienevoliveira enviada por ela (https://www.instagram.com/share/DnrIW1gsy): formato \"Eu tentando me concentrar no trabalho... Meu colega sem laudo que trabalha do meu lado:\", com beatbox repetitivo e cara de exaustão crescendo (3,9M plays, 321 mil likes). Adaptação sugerida: \"Eu tentando debugar um bug em produção… / meu colega do lado:\", usando o áudio original da referência.",
+      "desc": "CONFLITO DE DATA (18/12/2026): sexta 08/01/2027 já tem o id 124 \"[caroussel] coisas normais de quem trabalha com tecnologia\" (criado_ia). Não datada ainda para não empilhar dois posts no mesmo dia — aguardando decisão da Alessandra sobre qual fica na sexta 08/01. Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Salvar pra primeira sexta de 2027 sem o que postar\". Sem data fixa — usar na primeira sexta de 2027 em que não houver trend quente ou outro conteúdo pra postar. Referência da @lucienevoliveira enviada por ela (https://www.instagram.com/share/DnrIW1gsy): formato \"Eu tentando me concentrar no trabalho... Meu colega sem laudo que trabalha do meu lado:\", com beatbox repetitivo e cara de exaustão crescendo (3,9M plays, 321 mil likes). Adaptação sugerida: \"Eu tentando debugar um bug em produção… / meu colega do lado:\", usando o áudio original da referência.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
@@ -6514,12 +6514,12 @@
     },
     {
       "id": 161,
-      "titulo": "[reels] Trend dev pelos olhos dos outros — reserva de sexta",
-      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Essa daqui tbm pra segunda sexta do ano\". Sem data fixa — usar na segunda sexta de 2027 sem conteúdo, depois da trend colega sem laudo (id 160, primeira reserva). Referência da @liderbpo enviada por ela (https://www.instagram.com/share/F1Rlv08XM): formato \"Nossos técnicos de TI pelos olhos dos colaboradores:\", com fantasias por pedido — Flash \"acessa aqui rapidinho\", médico \"é urgente\", mago \"não sei o que aconteceu\", palhaço \"precisa abrir chamado?\", mágico \"você chegou, voltou a funcionar\", detetive \"esqueci minha senha\" (1,25M plays, 53 mil likes). Adaptação sugerida: \"Eu, dev front-end, pelos olhos de quem pede favor:\", com pedidos tipo \"muda só a cor rapidinho\", \"tá quebrado, é urgente\", \"não sei o que eu cliquei\", \"precisa abrir chamado mesmo?\", \"você chegou e voltou a funcionar\", \"esqueci minha senha\".",
+      "titulo": "[reels] Trend dev pelos olhos dos outros",
+      "desc": "Agendada para sexta 15/01/2027 às 18h (decisão da Alessandra em 18/12/2026: \"vai add essas trends na sexta que é o dia delas\"). Trend de sexta, decisão da Alessandra em 18/12/2026: \"Essa daqui tbm pra segunda sexta do ano\". Referência da @liderbpo enviada por ela (https://www.instagram.com/share/F1Rlv08XM): formato \"Nossos técnicos de TI pelos olhos dos colaboradores:\", com fantasias por pedido — Flash \"acessa aqui rapidinho\", médico \"é urgente\", mago \"não sei o que aconteceu\", palhaço \"precisa abrir chamado?\", mágico \"você chegou, voltou a funcionar\", detetive \"esqueci minha senha\" (1,25M plays, 53 mil likes). Adaptação sugerida: \"Eu, dev front-end, pelos olhos de quem pede favor:\", com pedidos tipo \"muda só a cor rapidinho\", \"tá quebrado, é urgente\", \"não sei o que eu cliquei\", \"precisa abrir chamado mesmo?\", \"você chegou e voltou a funcionar\", \"esqueci minha senha\".",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
-      "data": "",
+      "data": "2027-01-15",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6550,11 +6550,11 @@
     {
       "id": 162,
       "titulo": "[reels] Trend parece que não fiz nada esse ano",
-      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Add este vídeo ao pesquisar tbm dá trend de parece que não fiz nada\". Referência da @carolinevonjelita.interiores enviada por ela (https://www.instagram.com/share/LV-Dpa3_f): abertura \"parece que eu não fiz muita coisa esse ano..\" e montagem mês a mês \"um dia aleatório de JANEIRO... DEZEMBRO\" mostrando conquistas do ano (51 mil plays). Adaptação para o ano dela como dev/criadora: retrospectiva com setup, palestras, eventos, @nast.dev crescendo e reforma do cantinho. Momentos de cada mês a preencher por ela — JANEIRO: [preencher]; FEVEREIRO: [preencher]; MARÇO: [preencher]; ABRIL: [preencher]; MAIO: [preencher]; JUNHO: [preencher]; JULHO: [preencher]; AGOSTO: [preencher]; SETEMBRO: [preencher]; OUTUBRO: [preencher]; NOVEMBRO: [preencher]; DEZEMBRO: [preencher].",
+      "desc": "Agendada para sexta 29/01/2027 às 18h (decisão da Alessandra em 18/12/2026: \"vai add essas trends na sexta que é o dia delas\"). Trend pedida pela Alessandra em 18/12/2026: \"Add este vídeo ao pesquisar tbm dá trend de parece que não fiz nada\". Referência da @carolinevonjelita.interiores enviada por ela (https://www.instagram.com/share/LV-Dpa3_f): abertura \"parece que eu não fiz muita coisa esse ano..\" e montagem mês a mês \"um dia aleatório de JANEIRO... DEZEMBRO\" mostrando conquistas do ano (51 mil plays). Adaptação para o ano dela como dev/criadora: retrospectiva com setup, palestras, eventos, @nast.dev crescendo e reforma do cantinho. Momentos de cada mês a preencher por ela — JANEIRO: [preencher]; FEVEREIRO: [preencher]; MARÇO: [preencher]; ABRIL: [preencher]; MAIO: [preencher]; JUNHO: [preencher]; JULHO: [preencher]; AGOSTO: [preencher]; SETEMBRO: [preencher]; OUTUBRO: [preencher]; NOVEMBRO: [preencher]; DEZEMBRO: [preencher].",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
-      "data": "",
+      "data": "2027-01-29",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6584,12 +6584,12 @@
     },
     {
       "id": 163,
-      "titulo": "[reels] Trend queria ter sua rotina — reserva de sexta",
-      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Mais uma trend pra sexta\". Sem data fixa — terceira reserva de sexta de 2027, depois da trend colega sem laudo (id 160, primeira reserva) e da trend dev pelos olhos dos outros (id 161, segunda reserva); usar na terceira sexta de 2027 sem conteúdo. Referência do @cl4udiojunior enviada por ela (https://www.instagram.com/share/ICPJATxUZ): texto \"Queria ter sua rotina, trabalha sentado e vive na frente do computador\" e corte para \"A rotina:\" com montagem de memes do caos de TI — erros do Windows, Michael Scott levantando monitor, exaustão, choro e grito (179 mil plays, 8,8 mil likes). Adaptação sugerida: abertura ela no setup, \"Queria ter sua rotina, trabalha de casa sentada no computador\", e corte para \"A rotina:\" com memes de bug em produção, deploy na sexta, reunião que podia ser e-mail e PR rejeitada.",
+      "titulo": "[reels] Trend queria ter sua rotina",
+      "desc": "Agendada para sexta 22/01/2027 às 18h (decisão da Alessandra em 18/12/2026: \"vai add essas trends na sexta que é o dia delas\"). Trend de sexta, decisão da Alessandra em 18/12/2026: \"Mais uma trend pra sexta\". Referência do @cl4udiojunior enviada por ela (https://www.instagram.com/share/ICPJATxUZ): texto \"Queria ter sua rotina, trabalha sentado e vive na frente do computador\" e corte para \"A rotina:\" com montagem de memes do caos de TI — erros do Windows, Michael Scott levantando monitor, exaustão, choro e grito (179 mil plays, 8,8 mil likes). Adaptação sugerida: abertura ela no setup, \"Queria ter sua rotina, trabalha de casa sentada no computador\", e corte para \"A rotina:\" com memes de bug em produção, deploy na sexta, reunião que podia ser e-mail e PR rejeitada.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
-      "data": "",
+      "data": "2027-01-22",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6620,7 +6620,7 @@
     {
       "id": 164,
       "titulo": "[reels] Trend Para 2027 — postar em teste (trial)",
-      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Trend pra postar em teste no insta\". Referência da @keren_pinheiro_ enviada por ela (https://www.instagram.com/share/Gwc4R4coN): formato \"Para 2027\" — foto/vídeo estático dela olhando pra cima, poema em texto amarelo sobre calcular os passos, visualizar um futuro bom, não se comparar e transformar plano em evolução, com o áudio ritmado da letra. Adaptação: usar uma foto dela no mesmo enquadramento, com o poema/áudio da trend. Legenda sugerida: \"Para 2027 segue @nast.dev\". Postar como trial reel no Instagram (recurso de teste para não seguidores) — a postagem em teste é no Instagram; tt/yt registrados no padrão dela, sem trial.",
+      "desc": "CONFLITO DE DATA (18/12/2026): sexta 01/01/2027 já tem o id 130 \"[reels] Trend de Ano Novo\" (ideia, trend ainda não definida). Não datada ainda para não empilhar dois posts no mesmo dia — aguardando decisão da Alessandra (ex.: substituir o id 130 por esta, que combina com a virada, ou mover um dos dois). Trend pedida pela Alessandra em 18/12/2026: \"Trend pra postar em teste no insta\". Referência da @keren_pinheiro_ enviada por ela (https://www.instagram.com/share/Gwc4R4coN): formato \"Para 2027\" — foto/vídeo estático dela olhando pra cima, poema em texto amarelo sobre calcular os passos, visualizar um futuro bom, não se comparar e transformar plano em evolução, com o áudio ritmado da letra. Adaptação: usar uma foto dela no mesmo enquadramento, com o poema/áudio da trend. Legenda sugerida: \"Para 2027 segue @nast.dev\". Postar como trial reel no Instagram (recurso de teste para não seguidores) — a postagem em teste é no Instagram; tt/yt registrados no padrão dela, sem trial.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
@@ -6655,11 +6655,11 @@
     {
       "id": 165,
       "titulo": "[reels] Trend garota corporativa (CJ)",
-      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Mais uma trend\". Referência da @lejadaily enviada por ela (https://www.instagram.com/share/FGdwzvEnX): formato \"pov: você é apenas uma garota corporativa 🎀\", com o CJ do GTA San Andreas reimaginado como corporate girl — bolsinha rosa, laptop, embaixo da mesa plugando o carregador, marmita na mesa e bocejando tarde da noite (546 mil plays, 50 mil likes). Adaptação dev corporativa dela: ela no banco, entre home office e escritório, com bolsinha, laptop, marmita na mesa, plugando carregador embaixo da mesa e bocejando no deploy tarde da noite. Link dela nas referências (inspiracoes), junto do permalink.",
+      "desc": "Agendada para sexta 05/02/2027 às 18h (decisão da Alessandra em 18/12/2026: \"vai add essas trends na sexta que é o dia delas\"). Trend pedida pela Alessandra em 18/12/2026: \"Mais uma trend\". Referência da @lejadaily enviada por ela (https://www.instagram.com/share/FGdwzvEnX): formato \"pov: você é apenas uma garota corporativa 🎀\", com o CJ do GTA San Andreas reimaginado como corporate girl — bolsinha rosa, laptop, embaixo da mesa plugando o carregador, marmita na mesa e bocejando tarde da noite (546 mil plays, 50 mil likes). Adaptação dev corporativa dela: ela no banco, entre home office e escritório, com bolsinha, laptop, marmita na mesa, plugando carregador embaixo da mesa e bocejando no deploy tarde da noite. Link dela nas referências (inspiracoes), junto do permalink.",
       "carouselLegenda": "",
       "slides": [],
       "scenes": [],
-      "data": "",
+      "data": "2027-02-05",
       "status": "pesquisar",
       "plataformas": [
         "ig",
