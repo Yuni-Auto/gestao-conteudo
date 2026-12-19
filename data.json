@@ -6534,6 +6534,37 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 162,
+      "titulo": "[reels] Trend parece que não fiz nada esse ano",
+      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Add este vídeo ao pesquisar tbm dá trend de parece que não fiz nada\". Referência da @carolinevonjelita.interiores enviada por ela (https://www.instagram.com/share/LV-Dpa3_f): abertura \"parece que eu não fiz muita coisa esse ano..\" e montagem mês a mês \"um dia aleatório de JANEIRO... DEZEMBRO\" mostrando conquistas do ano (51 mil plays). Adaptação para o ano dela como dev/criadora: retrospectiva com setup, palestras, eventos, @nast.dev crescendo e reforma do cantinho. Momentos de cada mês a preencher por ela — JANEIRO: [preencher]; FEVEREIRO: [preencher]; MARÇO: [preencher]; ABRIL: [preencher]; MAIO: [preencher]; JUNHO: [preencher]; JULHO: [preencher]; AGOSTO: [preencher]; SETEMBRO: [preencher]; OUTUBRO: [preencher]; NOVEMBRO: [preencher]; DEZEMBRO: [preencher].",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@carolinevonjelita.interiores",
+          "link": "https://www.instagram.com/reel/Df7UP4IAJJB/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": "Trend"
     }
   ],
   "partners": [
