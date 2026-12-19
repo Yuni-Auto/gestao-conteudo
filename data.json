@@ -6461,10 +6461,6 @@
         {
           "creator": "@meruanfavella",
           "link": "https://www.instagram.com/reel/DhG8V4mhy9h/"
-        },
-        {
-          "creator": "@meruanfavella",
-          "link": "https://www.instagram.com/share/FKfHRLKDA"
         }
       ],
       "plataformasDatas": null,
@@ -6485,7 +6481,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "ideia",
       "plataformas": [
         "ig",
         "tt",
@@ -6496,10 +6492,6 @@
         {
           "creator": "@lucienevoliveira",
           "link": "https://www.instagram.com/reel/DgvBeDZxpIJ/"
-        },
-        {
-          "creator": "@lucienevoliveira",
-          "link": "https://www.instagram.com/share/DnrIW1gsy"
         }
       ],
       "plataformasDatas": null,
@@ -6520,7 +6512,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "ideia",
       "plataformas": [
         "ig",
         "tt",
@@ -6531,10 +6523,6 @@
         {
           "creator": "@liderbpo",
           "link": "https://www.instagram.com/reel/DfmqqbaSpzy/"
-        },
-        {
-          "creator": "@liderbpo",
-          "link": "https://www.instagram.com/share/F1Rlv08XM"
         }
       ],
       "plataformasDatas": null,
@@ -6566,10 +6554,6 @@
         {
           "creator": "@carolinevonjelita.interiores",
           "link": "https://www.instagram.com/reel/Df7UP4IAJJB/"
-        },
-        {
-          "creator": "@carolinevonjelita.interiores",
-          "link": "https://www.instagram.com/share/LV-Dpa3_f"
         }
       ],
       "plataformasDatas": null,
@@ -6590,7 +6574,7 @@
       "slides": [],
       "scenes": [],
       "data": "",
-      "status": "pesquisar",
+      "status": "ideia",
       "plataformas": [
         "ig",
         "tt",
@@ -6601,10 +6585,41 @@
         {
           "creator": "@cl4udiojunior",
           "link": "https://www.instagram.com/reel/DgIRwURRkKP/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
+    },
+    {
+      "id": 164,
+      "titulo": "[reels] Trend Para 2027 — postar em teste (trial)",
+      "desc": "Trend pedida pela Alessandra em 18/12/2026: \"Trend pra postar em teste no insta\". Referência da @keren_pinheiro_ enviada por ela (https://www.instagram.com/share/Gwc4R4coN): formato \"Para 2027\" — foto/vídeo estático dela olhando pra cima, poema em texto amarelo sobre calcular os passos, visualizar um futuro bom, não se comparar e transformar plano em evolução, com o áudio ritmado da letra. Adaptação: usar uma foto dela no mesmo enquadramento, com o poema/áudio da trend. Legenda sugerida: \"Para 2027 segue @nast.dev\". Postar como trial reel no Instagram (recurso de teste para não seguidores) — a postagem em teste é no Instagram; tt/yt registrados no padrão dela, sem trial.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@keren_pinheiro_",
+          "link": "https://www.instagram.com/share/Gwc4R4coN"
         },
         {
-          "creator": "@cl4udiojunior",
-          "link": "https://www.instagram.com/share/ICPJATxUZ"
+          "creator": "@keren_pinheiro_",
+          "link": "https://www.instagram.com/reel/DhAp4mzIFx_/"
         }
       ],
       "plataformasDatas": null,
