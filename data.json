@@ -6565,6 +6565,37 @@
       "pilar": "Inspiração",
       "objetivo": "conexão",
       "serie": "Trend"
+    },
+    {
+      "id": 163,
+      "titulo": "[reels] Trend queria ter sua rotina — reserva de sexta",
+      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Mais uma trend pra sexta\". Sem data fixa — terceira reserva de sexta de 2027, depois da trend colega sem laudo (id 160, primeira reserva) e da trend dev pelos olhos dos outros (id 161, segunda reserva); usar na terceira sexta de 2027 sem conteúdo. Referência do @cl4udiojunior enviada por ela (https://www.instagram.com/share/ICPJATxUZ): texto \"Queria ter sua rotina, trabalha sentado e vive na frente do computador\" e corte para \"A rotina:\" com montagem de memes do caos de TI — erros do Windows, Michael Scott levantando monitor, exaustão, choro e grito (179 mil plays, 8,8 mil likes). Adaptação sugerida: abertura ela no setup, \"Queria ter sua rotina, trabalha de casa sentada no computador\", e corte para \"A rotina:\" com memes de bug em produção, deploy na sexta, reunião que podia ser e-mail e PR rejeitada.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@cl4udiojunior",
+          "link": "https://www.instagram.com/reel/DgIRwURRkKP/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
