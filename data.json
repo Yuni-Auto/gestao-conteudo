@@ -6378,6 +6378,69 @@
       "pilar": "Educacional",
       "objetivo": "autoridade",
       "serie": null
+    },
+    {
+      "id": 158,
+      "titulo": "[reels] Diário de Reforma — parte 2: pintura e estante",
+      "desc": "Parte 2 do Diário de Reforma 🎨\n\nA pintura foi a parte que eu mais adiei — e a estante, a que mais me testou 😅\n\nMas ver o cantinho tomando forma não tem preço. Falta pouco pra esse setup ficar do jeitinho que eu imaginei 💜\n\nMe segue pra acompanhar a parte 3 ✨\n\n#setup #homeoffice #reforma #dev #rotina",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "cena": "Estante montada, plano bonito do cantinho. Narração: \"Essa estante quase me venceu. Mas olha como ficou meu cantinho.\"",
+          "feito": false
+        },
+        {
+          "inicio": 3,
+          "fim": 10,
+          "cena": "Parede antes, ela olhando pra parede/tinta. Narração: \"Na parte 1 eu desmontei tudo. Agora era a vez da pintura — a parte que eu mais adiei, porque pintar morando no lugar é um caos.\"",
+          "feito": false
+        },
+        {
+          "inicio": 10,
+          "fim": 20,
+          "cena": "Pintando, timelapse/memes de gato se tiver. Narração: \"Forrei tudo, prendi o cabelo e fui. Na primeira demão eu pensei: fiz besteira. Na segunda, começou a fazer sentido.\"",
+          "feito": false
+        },
+        {
+          "inicio": 20,
+          "fim": 32,
+          "cena": "Caixas da estante, peças no chão, manual. Narração: \"Aí chegou a estante. Eu, uma chave de fenda e um manual que parecia escrito em outra língua. Teve peça sobrando, teve peça faltando — clássico.\"",
+          "feito": false
+        },
+        {
+          "inicio": 32,
+          "fim": 42,
+          "cena": "Montando, parafusando, prateleiras entrando. Narração: \"Mas foi encaixando. Cada prateleira que entrava, o cantinho parecia mais meu.\"",
+          "feito": false
+        },
+        {
+          "inicio": 42,
+          "fim": 52,
+          "cena": "Resultado final, ela sentando na cadeira, setup com luz. Narração: \"E ficou assim. Ainda falta a parte final, mas esse cantinho já tem minha cara. Me segue pra ver a parte 3.\" Obs.: texto na tela nenhum — ela adiciona os textos no CapCut (entregar limpo); sem custo de materiais (não é tutorial); memes de gato no mesmo estilo da parte 1; fechar com \"Me segue @nast.dev\" se ela quiser repetir.",
+          "feito": false
+        }
+      ],
+      "data": "",
+      "status": "roteiro_ia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": "Diário de Reforma"
     }
   ],
   "partners": [
