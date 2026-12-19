@@ -6503,6 +6503,37 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 161,
+      "titulo": "[reels] Trend dev pelos olhos dos outros — reserva de sexta",
+      "desc": "Trend reserva de sexta, decisão da Alessandra em 18/12/2026: \"Essa daqui tbm pra segunda sexta do ano\". Sem data fixa — usar na segunda sexta de 2027 sem conteúdo, depois da trend colega sem laudo (id 160, primeira reserva). Referência da @liderbpo enviada por ela (https://www.instagram.com/share/F1Rlv08XM): formato \"Nossos técnicos de TI pelos olhos dos colaboradores:\", com fantasias por pedido — Flash \"acessa aqui rapidinho\", médico \"é urgente\", mago \"não sei o que aconteceu\", palhaço \"precisa abrir chamado?\", mágico \"você chegou, voltou a funcionar\", detetive \"esqueci minha senha\" (1,25M plays, 53 mil likes). Adaptação sugerida: \"Eu, dev front-end, pelos olhos de quem pede favor:\", com pedidos tipo \"muda só a cor rapidinho\", \"tá quebrado, é urgente\", \"não sei o que eu cliquei\", \"precisa abrir chamado mesmo?\", \"você chegou e voltou a funcionar\", \"esqueci minha senha\".",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [],
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@liderbpo",
+          "link": "https://www.instagram.com/reel/DfmqqbaSpzy/"
+        }
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "parceiroId": null,
+      "eventoId": null,
+      "requiredTags": [],
+      "dificuldade": "2",
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
