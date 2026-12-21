@@ -6631,7 +6631,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-21",
+      "data": "2027-01-06",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6649,6 +6649,36 @@
       "pilar": "Educacional",
       "objetivo": "autoridade",
       "serie": null
+    },
+    {
+      "id": 158,
+      "titulo": "[reels]Trends Natal",
+      "desc": "",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-24",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null
     }
   ],
   "partners": [
@@ -10509,5 +10539,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-21T17:10:17.634Z"
+  "_updatedAt": "2026-12-21T17:16:10.945Z"
 }
