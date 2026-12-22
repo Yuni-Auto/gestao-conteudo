@@ -6497,7 +6497,7 @@
     },
     {
       "id": 155,
-      "titulo": "[reels] Minhas desconquistas de 2026 como dev",
+      "titulo": "[reels] Minhas desconquistas de 2026",
       "desc": "Nem toda retrospectiva é só conquista, né? 😅\nEssas foram minhas desconquistas de 2026 como dev.\nMe conta a sua nos comentários pra eu não me sentir sozinha 👇\n#dev #tech #programacao #mulheresnatecnologia",
       "carouselLegenda": "",
       "slides": [],
@@ -6550,7 +6550,9 @@
       "plataformasStatus": null,
       "formato": "Reels",
       "inspiracoes": [],
-      "requiredTags": [],
+      "requiredTags": [
+        "slot12"
+      ],
       "parceiroId": null,
       "dificuldade": "",
       "eventoId": null,
@@ -10541,5 +10543,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-22T00:10:28.809Z"
+  "_updatedAt": "2026-12-22T00:10:58.676Z"
 }
