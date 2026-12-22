@@ -5222,7 +5222,7 @@
       "id": 130,
       "titulo": "[reels] Trend \"Visão da mulher que não teve medo de TI 2026\"",
       "desc": "Trend/meme de sexta",
-      "data": "2026-12-31",
+      "data": "2026-12-23",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -5248,12 +5248,7 @@
       ],
       "plataformasDatas": null,
       "plataformasStatus": null,
-      "inspiracoes": [
-        {
-          "creator": "",
-          "link": "https://vt.tiktok.com/ZSGWPFuPA/"
-        }
-      ],
+      "inspiracoes": [],
       "parceiroId": null,
       "dificuldade": ""
     },
@@ -10552,5 +10547,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-22T00:42:14.164Z"
+  "_updatedAt": "2026-12-22T01:15:40.554Z"
 }
