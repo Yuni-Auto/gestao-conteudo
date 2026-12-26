@@ -7137,6 +7137,44 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 171,
+      "titulo": "[reels] Trend reserva 11 — quando não der o conteúdo do dia",
+      "desc": "Trend reserva para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-03-12",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/reel/DhLuf2FROi9/?cnvx=MXE3ZGwwY29mb3pv"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
