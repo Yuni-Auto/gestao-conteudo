@@ -7175,6 +7175,44 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 172,
+      "titulo": "[reels] Trend semana que vem",
+      "desc": "Trend para segunda 28/12/2026. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-28",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/reel/Dg2vPtaTAgW/?evlk=MWFqM21keWI4YXFsNg=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
