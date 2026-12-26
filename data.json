@@ -6977,6 +6977,48 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 167,
+      "titulo": "[reels] Trend antes do Ano Novo",
+      "desc": "Trend para a semana antes do Ano Novo (quarta 30/12/2026). Links de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2026-12-30",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/reel/Dg-1yakqB66/?cnvx=ZmlyaDlmdnlxdWQz"
+        },
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/reel/DhRYJZOxNP5/?dmpr=MWJleTh4MHRkbHFqaQ=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
