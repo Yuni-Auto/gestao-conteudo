@@ -6726,7 +6726,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-01-01",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6764,7 +6764,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-01-08",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6802,7 +6802,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-01-15",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6840,7 +6840,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-01-22",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6878,7 +6878,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-01-29",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6916,7 +6916,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-02-05",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6954,7 +6954,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-02-12",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7034,7 +7034,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-02-19",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7048,6 +7048,44 @@
         {
           "creator": "",
           "link": "https://www.instagram.com/reel/DgxaBPPxHJm/?cnvx=NTQzNzA5YzM0dWU3"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
+    },
+    {
+      "id": 169,
+      "titulo": "[reels] Trend reserva 9 — quando não der o conteúdo do dia",
+      "desc": "Trend reserva para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-02-26",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://www.instagram.com/reel/Dg8jpGcAKSA/?bqrl=OTM5djB2ZW1odGdy"
         }
       ],
       "requiredTags": [],
