@@ -6721,13 +6721,19 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 8,
+          "cena": "Você no setup, digitando e olhando pros monitores, expressão concentrada, câmera fixa de lado. Sem fala; texto na tela entrando aos poucos: \"escolhi ser front-end porque, se eu errar, no máximo o botão fica torto\"",
+          "feito": false
+        },
+        {
+          "inicio": 8,
+          "fim": 13,
+          "cena": "Você percebe algo na tela, faz cara de \"ops\", corrige rapidinho e sorri aliviada. Texto na tela completa: \"…e um F5 resolve quase tudo 😅\"",
           "feito": false
         }
       ],
       "data": "2027-01-01",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -6987,13 +6993,25 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 4,
+          "cena": "Você de frente pra câmera, luz baixa e quente, mãos juntas no peito e olhos fechados, pose de mantra. Texto na tela: \"2027, eu estou pronta.\" Áudio da trend (mantra) por baixo.",
+          "feito": false
+        },
+        {
+          "inicio": 4,
+          "fim": 12,
+          "cena": "Mantendo a pose serena, uma colagem de imagens dos seus planos pra 2027 vai aparecendo ao redor de você, uma a uma no ritmo do áudio: setup reformado pronto, \"10k seguidores\", palco de palestra, viagem, cantinho do café. Trocar pelas imagens que fizerem sentido pra você.",
+          "feito": false
+        },
+        {
+          "inicio": 12,
+          "fim": 16,
+          "cena": "Você abre os olhos, sorri pra câmera e acena de leve. Texto na tela: \"sem me comparar com ninguém ✨\"",
           "feito": false
         }
       ],
       "data": "2026-12-30",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -7185,13 +7203,19 @@
       "scenes": [
         {
           "inicio": 0,
-          "fim": 0,
-          "cena": "",
+          "fim": 7,
+          "cena": "Selfie no setup, você sorrindo pra câmera, gesticulando leve no ritmo do áudio da trend (usar o áudio original da referência). Sem fala, só o texto na tela entrando: \"nossa, eu realmente AMO maquiagem… virei engenheira de software\"",
+          "feito": false
+        },
+        {
+          "inicio": 7,
+          "fim": 12,
+          "cena": "Você aponta pra tela do código atrás de você e dá de ombros, rindo. Texto na tela continua; fecha com você voltando a digitar. Alternativa se preferir: trocar maquiagem por \"reforma de setup\" (amarra com o Diário de Reforma).",
           "feito": false
         }
       ],
       "data": "2026-12-28",
-      "status": "pesquisar",
+      "status": "roteiro_ia",
       "plataformas": [
         "ig",
         "tt",
@@ -11073,5 +11097,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-28T00:40:34.717Z"
+  "_updatedAt": "2026-12-28T11:41:39.000Z"
 }
