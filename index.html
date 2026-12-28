@@ -3444,7 +3444,24 @@ function captureExtraData(data) {
   extraRemoteData = extra;
   try { localStorage.setItem(EXTRA_DATA_KEY, JSON.stringify(extra)); } catch (e) {}
 }
-let ghFileSha   = null;   // sha do último arquivo lido/gravado (necessário pro GitHub aceitar updates)
+let ghFileSha   = null;   // sha-base: versão remota da qual o estado local partiu
+const BASE_SHA_KEY = 'content-manager-base-sha-v1';
+const BASE_UPDATED_KEY = 'content-manager-base-updated-at-v1';
+const CONFLICT_BACKUP_KEY = 'content-manager-conflict-backup-v1';
+function getBaseSha() { return localStorage.getItem(BASE_SHA_KEY) || null; }
+function setBaseVersion(sha, updatedAt) {
+  ghFileSha = sha || null;
+  if (sha) localStorage.setItem(BASE_SHA_KEY, sha); else localStorage.removeItem(BASE_SHA_KEY);
+  if (updatedAt) localStorage.setItem(BASE_UPDATED_KEY, updatedAt);
+}
+function localIsDirty() {
+  if (ghPendingSave) return true;
+  const localTs = getLocalTimestamp(), baseTs = localStorage.getItem(BASE_UPDATED_KEY);
+  return !!(localTs && baseTs && new Date(localTs) > new Date(baseTs));
+}
+function backupLocalBeforeRemoteWins() {
+  try { localStorage.setItem(CONFLICT_BACKUP_KEY, JSON.stringify(collectAllData())); } catch (e) {}
+}
 let ghSyncTimer = null;
 let ghIsSyncing = false;
 let ghPendingSave = false;
@@ -3618,7 +3635,7 @@ async function pullFromGitHub(silent) {
     if (token) headers['Authorization'] = 'token ' + token;
     const res = await fetch(ghApiUrl(), { headers, cache: 'no-store' });
     if (res.status === 404) {
-      ghFileSha = null;
+      setBaseVersion(null, null);
       setSyncStatus(getGhToken() ? 'warn' : 'offline', 'Nenhum dado na nuvem ainda');
       return false;
     }
@@ -3636,44 +3653,40 @@ async function pullFromGitHub(silent) {
     }
     if (!res.ok) { setSyncStatus('error', `Erro da nuvem (HTTP ${res.status}) — usando dados locais`); return false; }
     const json = await res.json();
-    ghFileSha = json.sha;
     const raw = b64DecodeUnicode(json.content.replace(/\n/g, ''));
     const data = JSON.parse(raw);
-
-    // Só aceita os dados da nuvem se eles forem realmente mais recentes que
-    // os locais. Isso evita que um data.json antigo/incompleto apague dados
-    // que só existem neste aparelho (ex: nunca sincronizados ainda).
-    const hasLocalData = (posts && posts.length) || (partners && partners.length) || (collaborations && collaborations.length) || (lectures && lectures.length) ||
-      (guidelines && guidelines.length) || (brainstormNotes && brainstormNotes.length) ||
-      (analyticsOverrides && Object.keys(analyticsOverrides).length) ||
-      (analyticsGoals && Object.keys(analyticsGoals).length);
-    const localTs  = getLocalTimestamp();
-    const remoteTs = data._updatedAt;
-    const remoteIsNewer = remoteTs && localTs && new Date(remoteTs) > new Date(localTs);
-
-    // Só preserva o local quando existe uma marcação de horário local (localTs) —
-    // ou seja, quando já temos prova de que este aparelho salvou algo em algum momento.
-    // Sem localTs (primeiro acesso num aparelho novo, ex: tablet), não há prova de que
-    // os dados locais (que podem ser só os valores padrão de exemplo) sejam mais recentes
-    // que a nuvem — nesse caso sempre confiamos na nuvem, senão dados cadastrados em
-    // outro aparelho (como palestras) nunca chegariam aqui.
-    if (hasLocalData && localTs && !remoteIsNewer) {
-      // Dados locais são iguais/mais novos (ou não dá pra saber) — preserva o local.
-      if (getGhToken()) {
-        setSyncStatus('warn', 'Dados locais preservados — enviando pra nuvem…');
-        scheduleCloudSync();
-      } else {
-        setSyncStatus('offline', 'Dados locais preservados (nuvem desatualizada)');
-      }
-      return false;
+    const baseSha = getBaseSha();
+    // Remoto mudou desde a base local (ou aba antiga sem base registrada):
+    // a nuvem vence. Nunca adotar o SHA novo mantendo o estado local antigo,
+    // senão o próximo salvamento sobrescreve a versão nova com a antiga.
+    if (!baseSha || json.sha !== baseSha) {
+      const hadLocalChanges = localIsDirty() || (!baseSha && !!getLocalTimestamp());
+      if (hadLocalChanges) backupLocalBeforeRemoteWins();
+      ghPendingSave = false;
+      setBaseVersion(json.sha, data._updatedAt || new Date().toISOString());
+      applyRemoteData(data);
+      localStorage.setItem(LOCAL_UPDATED_KEY, localStorage.getItem(BASE_UPDATED_KEY));
+      updateSyncPushButton();
+      setSyncStatus('ok', hadLocalChanges
+        ? 'Versão nova carregada da nuvem — alterações locais antigas não foram enviadas (backup guardado neste aparelho)'
+        : 'Sincronizado ✓');
+      return true;
     }
-
-    applyRemoteData(data);
-    setSyncStatus('ok', 'Sincronizado ✓');
-    return true;
+    // Remoto igual à base: alterações locais pendentes descendem dele e
+    // podem ser enviadas com segurança pelo botão Atualizar.
+    ghFileSha = json.sha;
+    if (!localIsDirty()) {
+      setBaseVersion(json.sha, data._updatedAt || localStorage.getItem(BASE_UPDATED_KEY));
+      applyRemoteData(data);
+      localStorage.setItem(LOCAL_UPDATED_KEY, localStorage.getItem(BASE_UPDATED_KEY));
+      updateSyncPushButton();
+      setSyncStatus('ok', 'Sincronizado ✓');
+      return true;
+    }
+    updateSyncPushButton();
+    setSyncStatus('warn', 'Alterações pendentes — clique em "Atualizar" pra enviar');
+    return false;
   } catch (e) {
-    // TypeError de fetch geralmente é falha de rede/DNS/bloqueio (ex: bloqueador
-    // de conteúdo barrando api.github.com), diferente de um erro de resposta HTTP.
     if (e instanceof TypeError) {
       setSyncStatus('offline', 'Sem conexão com a nuvem (rede ou bloqueador de conteúdo) — usando dados locais');
     } else {
@@ -3742,7 +3755,28 @@ async function pushToGitHub() {
   const btn = document.getElementById('sync-push-btn');
   if (btn) btn.classList.add('pushing');
   try {
-    const payload = JSON.stringify(collectAllData(), null, 2);
+    // Antes de enviar, confirma que o remoto continua sendo a base local.
+    // Se outra aba/automação salvou depois, não sobrescreve: carrega a
+    // versão nova e descarta o envio do estado antigo (com backup local).
+    const baseSha = getBaseSha() || ghFileSha;
+    const checkRes = await fetch(ghApiUrl(), { headers: { 'Accept': 'application/vnd.github+json', 'Authorization': 'token ' + token }, cache: 'no-store' });
+    if (checkRes.ok) {
+      const checkJson = await checkRes.json();
+      if (!baseSha || checkJson.sha !== baseSha) {
+        backupLocalBeforeRemoteWins();
+        ghPendingSave = false;
+        await pullFromGitHub(true);
+        setSyncStatus('warn', 'Havia uma versão mais nova na nuvem — ela foi carregada e o estado antigo não foi enviado');
+        return;
+      }
+      ghFileSha = checkJson.sha;
+    } else if (checkRes.status !== 404) {
+      ghPendingSave = true;
+      setSyncStatus('error', 'Não deu pra confirmar a versão da nuvem — envio cancelado pra não sobrescrever');
+      return;
+    }
+    const payloadData = collectAllData();
+    const payload = JSON.stringify(payloadData, null, 2);
     const body = {
       message: 'Atualiza dados — ' + new Date().toISOString(),
       content: b64EncodeUnicode(payload),
@@ -3755,10 +3789,12 @@ async function pushToGitHub() {
       body: JSON.stringify(body),
     });
     if (res.status === 409) {
-      // conflito: outro aparelho salvou antes. Recarrega e avisa.
+      // conflito: outro aparelho salvou antes. Recarrega a versão nova sem
+      // reenviar o estado antigo.
+      backupLocalBeforeRemoteWins();
+      ghPendingSave = false;
       await pullFromGitHub(true);
-      ghPendingSave = true;
-      setSyncStatus('warn', 'Conflito — dados recarregados, tente salvar de novo');
+      setSyncStatus('warn', 'Conflito — versão mais nova carregada, estado antigo não foi enviado');
       return;
     }
     if (res.status === 401 || res.status === 403) {
@@ -3768,7 +3804,8 @@ async function pushToGitHub() {
     }
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const json = await res.json();
-    ghFileSha = json.content.sha;
+    setBaseVersion(json.content.sha, payloadData._updatedAt);
+    localStorage.setItem(LOCAL_UPDATED_KEY, payloadData._updatedAt);
     setSyncStatus('ok', 'Sincronizado às ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }));
   } catch (e) {
     ghPendingSave = true;
