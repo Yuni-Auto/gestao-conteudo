@@ -5248,7 +5248,12 @@
       ],
       "plataformasDatas": null,
       "plataformasStatus": null,
-      "inspiracoes": [],
+      "inspiracoes": [
+        {
+          "creator": "",
+          "link": "https://vt.tiktok.com/ZSGWPFuPA/"
+        }
+      ],
       "parceiroId": null,
       "dificuldade": ""
     },
