@@ -6745,7 +6745,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-08",
+      "data": "2027-01-15",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6783,7 +6783,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-08",
+      "data": "2027-01-22",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6821,7 +6821,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-15",
+      "data": "2027-01-29",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6859,7 +6859,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-22",
+      "data": "2027-02-05",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6897,7 +6897,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-29",
+      "data": "2027-02-12",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6935,7 +6935,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-05",
+      "data": "2027-02-19",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6973,7 +6973,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-12",
+      "data": "2027-02-26",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7023,7 +7023,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-31",
+      "data": "2027-01-01",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -7065,7 +7065,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-19",
+      "data": "2027-03-05",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7103,7 +7103,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-26",
+      "data": "2027-03-12",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7141,7 +7141,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-05",
+      "data": "2027-03-19",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7183,7 +7183,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-12",
+      "data": "2027-03-26",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7227,7 +7227,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-02",
+      "data": "2027-01-08",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -7265,7 +7265,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-19",
+      "data": "2027-04-02",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7303,7 +7303,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-26",
+      "data": "2027-04-09",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7341,7 +7341,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-02",
+      "data": "2027-04-16",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7379,7 +7379,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-09",
+      "data": "2027-04-23",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7417,7 +7417,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-16",
+      "data": "2027-04-30",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -11300,5 +11300,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-29T12:39:20.000Z"
+  "_updatedAt": "2026-12-29T12:41:30.000Z"
 }
