@@ -7046,7 +7046,7 @@
           "feito": false
         }
       ],
-      "data": "2026-12-31",
+      "data": "2027-01-01",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -11714,5 +11714,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-29T12:48:14.000Z"
+  "_updatedAt": "2026-12-29T12:49:22.638Z"
 }
