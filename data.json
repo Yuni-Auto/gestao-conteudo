@@ -7469,7 +7469,7 @@
       "titulo": "[carousel] Fofocas da Tech da Semana — 31/12",
       "desc": "Card fixo de quinta. Notícias que a Alessandra mandar guardar no chat de notícias entram aqui, com título e link, pra virar a edição da semana. Gerar quinta de manhã no template dela do Canva, postar 18h IG + LinkedIn só após aprovação. Sem notícia guardada/aprovada na semana, não gerar edição.\n\nNotícias da edição (guardadas/aprovadas por ela):\n1) 28/12, postada no Radar Tech — Hackers usaram ChatGPT, Gemini, Claude e Grok em golpe de US$ 400 milhões. https://guiadeti.com.br/noticias/investigacao-relata-uso-de-ia-em-golpe-com-criptomoedas/\n2) 28/12, postada no Radar Tech — Google coloca travas no Gemini para ele não ajudar a quebrar criptografia. https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n3) 29/12, guardada por ela, sem postar — Falhas de segurança quase quadruplicam em dezembro — e sobra trabalho pra quem defende. https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "data": "2026-12-31",
-      "status": "ideia",
+      "status": "design",
       "plataformas": [
         "ig",
         "li"
@@ -11737,5 +11737,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-29T13:13:02.095Z"
+  "_updatedAt": "2026-12-29T15:11:19.922Z"
 }
