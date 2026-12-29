@@ -5222,7 +5222,7 @@
       "id": 130,
       "titulo": "[reels] Trend \"Visão da mulher que não teve medo de TI 2026\"",
       "desc": "Trend/meme de sexta",
-      "data": "2026-12-30",
+      "data": "2026-12-29",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -5247,9 +5247,9 @@
         }
       ],
       "plataformasDatas": {
-        "ig": "2026-12-30",
-        "tt": "2026-12-30",
-        "yt": "2026-12-30"
+        "ig": "2026-12-29",
+        "tt": "2026-12-29",
+        "yt": "2026-12-29"
       },
       "plataformasStatus": {
         "ig": "em_teste",
@@ -7023,7 +7023,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-01",
+      "data": "2026-12-31",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -11300,5 +11300,5 @@
       5
     ]
   },
-  "_updatedAt": "2026-12-29T03:35:43.647Z"
+  "_updatedAt": "2026-12-29T12:34:14.849Z"
 }
