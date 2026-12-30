@@ -7877,6 +7877,44 @@
       "serie": "Fofocas da Tech",
       "plataformasStatus": {},
       "plataformasDatas": {}
+    },
+    {
+      "id": 196,
+      "titulo": "[reels] Perdendo os traços de estudante de jornalismo",
+      "desc": "Trend reserva para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-05-07",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@gabipedro.s",
+          "link": "https://www.instagram.com/share/GEE5t5jGe"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
