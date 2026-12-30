@@ -7869,6 +7869,44 @@
       "serie": "Fofocas da Tech",
       "plataformasStatus": {},
       "plataformasDatas": {}
+    },
+    {
+      "id": 196,
+      "titulo": "[reels] Estava no documento, você não leu?",
+      "desc": "Trend para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-05-07",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@juliasanttinha.jus",
+          "link": "https://www.instagram.com/reel/DfDCPswphGR/?cnvx=MTdjdThwb3d3YW96cA=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
