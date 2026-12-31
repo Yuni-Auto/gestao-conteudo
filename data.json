@@ -5151,7 +5151,7 @@
       "id": 127,
       "titulo": "[reels] Aprendendo na prática: O que é uma API?",
       "desc": "Série Aprendendo na prática — ep. 3",
-      "data": "2027-01-04",
+      "data": "2027-02-09",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -8114,6 +8114,33 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 202,
+      "titulo": "[reels] Aprendendo na prática: reCAPTCHA",
+      "desc": "Série Aprendendo na prática — uso do reCAPTCHA. Vídeo gravado pela Alessandra.",
+      "data": "2027-01-04",
+      "status": "editando",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "formato": "Reels",
+      "requiredTags": [
+        "slot8"
+      ],
+      "scenes": [],
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": "Aprendendo na prática",
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "inspiracoes": [],
+      "parceiroId": null,
+      "dificuldade": "3"
     }
   ],
   "partners": [
