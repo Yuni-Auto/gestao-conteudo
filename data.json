@@ -8141,6 +8141,44 @@
       "inspiracoes": [],
       "parceiroId": null,
       "dificuldade": "3"
+    },
+    {
+      "id": 203,
+      "titulo": "[reels] Desistir não é uma opção, primeiro eu surto e depois faço acontecer",
+      "desc": "Trend reserva para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-06-18",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@jaqueline.silva3",
+          "link": "https://www.instagram.com/reel/DfmnBUQOlTu/?jplx=eGVjZ2E1MW80Njg3"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
