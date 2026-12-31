@@ -5020,7 +5020,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-01-04",
+      "data": "2027-01-12",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -5151,7 +5151,7 @@
       "id": 127,
       "titulo": "[reels] Aprendendo na prática: O que é uma API?",
       "desc": "Série Aprendendo na prática — ep. 3",
-      "data": "2027-01-12",
+      "data": "2027-01-04",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -8067,6 +8067,44 @@
         {
           "creator": "@itsbetulg",
           "link": "https://www.instagram.com/reel/DewspzQITp-/?evlk=MW83c2RnNzVnZWt6MQ=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
+    },
+    {
+      "id": 201,
+      "titulo": "[reels] Future AI engineer ❌ Full-time error generator ✅",
+      "desc": "Trend reserva para fazer quando ela não conseguir fazer o conteúdo do dia. Link de referência no campo de inspirações; adaptar com as palavras dela.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-06-11",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@anushkaa_patil45",
+          "link": "https://www.instagram.com/reel/DfHot7go3DH/?gwpx=MTVhdGRhOHB2eTZ5Yw=="
         }
       ],
       "requiredTags": [],
