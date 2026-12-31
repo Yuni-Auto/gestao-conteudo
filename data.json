@@ -8331,6 +8331,82 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 208,
+      "titulo": "[reels] \"Nossa amiga, você sumiu\" — eu no off",
+      "desc": "Trend reserva de sexta, fim da fila. No vídeo de referência o texto na tela diz \"Nossa amiga, você sumiu.\" / \"Eu no off:\", com áudio de humor sobre trabalhar muitas horas pegando freelas pra ganhar um dinheiro a mais; adaptar com as palavras dela pra rotina dev. Link de referência no campo de inspirações.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-07-16",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@luonzifit",
+          "link": "https://www.instagram.com/reel/DfAwBonhT7D/?fqnt=MWhwcW5hN3V2M2Z2cA=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
+    },
+    {
+      "id": 209,
+      "titulo": "[reels] eu: 🎀✨💖💅 meu gosto musical: 😡🤬🔥",
+      "desc": "Trend reserva de sexta, fim da fila. No vídeo de referência o texto na tela contrasta \"eu: 🎀✨💖💅🦋🌸👠🫶\" com \"meu gosto musical: 😡🤬🎤🔥💣\"; adaptar com as palavras dela. Link de referência no campo de inspirações.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-07-23",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@jayfeitosaa",
+          "link": "https://www.instagram.com/reel/DbOE48cyCdE/?hvrq=bm03Zmt1NGZxdDcx"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
