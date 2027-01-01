@@ -12,9 +12,9 @@
         "Dump do mês (último domingo)",
         "Diário de Reforma (terceiro sábado)"
       ],
-      "domingo": "Inspiração: Tecnologia que Inspira quinzenal (substitui a segunda daquela semana)",
-      "regra": "Maximo 4 posts/semana; um pilar por dia: seg Educacional (estagio mensal substitui), qua Pratica Aprendendo na pratica (Entrevistador mensal substitui), qui Autoridade Fofocas, sab Inspiracao trend (teste); domingo quinzenal Tecnologia que Inspira substitui a segunda. Mensais Dump/Diario substituem slot, nunca somam alem de 4; quando colidem com a trend de sabado, vao para a sexta liberada.",
-      "sabado": "Inspiração: trend/humor de dev (teste a partir de jan/2027, para espaçar da Fofocas de quinta)"
+      "domingo": "Inspiração: Tecnologia que Inspira quinzenal",
+      "regra": "Maximo 4 posts/semana; um pilar por dia: seg Educacional, qua Pratica, qui Autoridade Fofocas sempre preenchidos (adiantar proximo do pilar ou reserva/ideia do pilar se vazio); sab Inspiracao trend nas semanas sem domingo/mensal extra; domingo quinzenal Tecnologia que Inspira. Mensais substituem slot, nunca somam alem de 4.",
+      "sabado": "Inspiração: trend/humor de dev (teste; nas semanas com Tecnologia que Inspira no domingo, a trend cede para manter maximo 4 e a fila avanca para o proximo sabado livre)"
     },
     "horarioFeed": "18:00 (pico 18h-21h seg-sex, America/Sao_Paulo)",
     "pilares": [
@@ -2252,7 +2252,7 @@
           "feito": false
         }
       ],
-      "data": null,
+      "data": "2027-09-08",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -2278,7 +2278,7 @@
       "dificuldade": "2",
       "pilar": "Prática",
       "objetivo": "conexão",
-      "serie": null
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 58,
@@ -3156,7 +3156,7 @@
           "feito": false
         }
       ],
-      "data": "2027-12-11",
+      "data": null,
       "status": "gravando",
       "plataformas": [
         "ig",
@@ -4419,7 +4419,7 @@
         }
       ],
       "scenes": [],
-      "data": null,
+      "data": "2027-03-22",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -4482,7 +4482,7 @@
           "feito": false
         }
       ],
-      "data": "2027-09-04",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -4584,7 +4584,7 @@
           "feito": false
         }
       ],
-      "data": "2027-10-02",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -4853,7 +4853,7 @@
           "feito": false
         }
       ],
-      "data": "2027-09-11",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -4912,7 +4912,7 @@
         }
       ],
       "scenes": [],
-      "data": null,
+      "data": "2027-05-05",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -4929,7 +4929,7 @@
       "eventoId": null,
       "pilar": "Prática",
       "objetivo": "saves",
-      "serie": null
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 123,
@@ -4969,7 +4969,7 @@
           "feito": false
         }
       ],
-      "data": null,
+      "data": "2027-03-08",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5033,7 +5033,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-01-12",
+      "data": "2027-01-11",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -5164,7 +5164,7 @@
       "id": 127,
       "titulo": "[reels] Aprendendo na prática: O que é uma API?",
       "desc": "Série Aprendendo na prática — ep. 3",
-      "data": "2027-02-09",
+      "data": "2027-02-08",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5411,7 +5411,7 @@
           "feito": false
         }
       ],
-      "data": "2027-11-06",
+      "data": null,
       "status": "editando",
       "plataformas": [
         "ig",
@@ -5434,7 +5434,7 @@
       "id": 135,
       "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
       "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
-      "data": "2027-07-31",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5566,7 +5566,7 @@
       "id": 137,
       "titulo": "[reels] Prompts que eu realmente uso no front-end",
       "desc": "IA prática no dia a dia. Sua versão com seu stack (Angular / React / TypeScript): 3-4 prompts reais para revisar código, organizar ideias e acelerar processo — mostrar antes/depois do código. Não é 'gerar qualquer coisa', é acelerar revisão.",
-      "data": null,
+      "data": "2027-02-10",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5621,7 +5621,7 @@
       "eventoId": null,
       "pilar": "Prática",
       "objetivo": "saves",
-      "serie": null
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 138,
@@ -5749,7 +5749,7 @@
       "id": 140,
       "titulo": "[reels] Promessas de dev que eu não caio",
       "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
-      "data": "2027-08-07",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5871,7 +5871,7 @@
       "id": 142,
       "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
       "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
-      "data": "2027-10-09",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6165,7 +6165,7 @@
       "id": 147,
       "titulo": "[reels] POV: falei “dá pra automatizar rapidinho” e virei refém da IA",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: @jacquetech fez 511 likes nesse reel de humor sobre automação com IA, bem acima da média dela na semana (293 likes em 14 posts; comentários baixos, 2 — o alcance veio do compartilhamento/identificação, não da conversa). Views/saves/shares não são retornados pela API para perfis de terceiros; números são os públicos (likes/comentários). Adaptação pra Alessandra (não copiar o texto original): POV front-end — “era só um script pra organizar minhas ideias de conteúdo” e a tela vai empilhando o que ela já usa de verdade (gestor de conteúdo, roteiros, canais, planilha de métricas), até virar “relaxa, é a IA fazendo coisa de IA”. Fechar com pergunta: “qual automação sua saiu do controle?”. Humor dev + IA no dia a dia, formato que já funciona no @nast.dev.",
-      "data": "2027-08-14",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -6202,7 +6202,7 @@
       "id": 148,
       "titulo": "[carousel] Sou ruim em lógica de programação: 3 sites visuais pra destravar",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: foi o post mais curtido da @jacquetech na semana — 644 likes e 28 comentários, 2,2x a média dela (293 likes em 14 posts). O gancho é a dor declarada (“sou ruim em lógica”) + lista curta de sites visuais + CTA de palavra-chave nos comentários. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: carrossel educacional no seu tom — capa com a dor, 1 site por slide com print e “pra que serve” em 1 frase (visualização animada de algoritmos, diagramas de estruturas de dados, referência rápida), fechando com CTA “comenta LÓGICA que eu mando os links” (automação ManyChat no padrão dela). Conferir os sites/links antes de postar e trocar qualquer um que não estiver no ar. Não repetir a lista sem testar: mostrar um exemplo que ela usaria (ex.: visualizar uma busca num array).",
-      "data": null,
+      "data": "2027-02-22",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -6275,7 +6275,7 @@
       "id": 150,
       "titulo": "[reels] A nuvem tem endereço: o que é um data center, sem complicar",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: reel mais curtido da @grazi.tech na semana — 207 likes e 8 comentários (média dela: 161 likes em 4 posts). Conceito difícil explicado simples com analogia (“biblioteca de informações”) e gancho direto. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: série educacional dela — “você salva a foto ‘na nuvem’, mas ela mora num prédio de verdade”: analogia própria (ex.: nuvem = alugar um quarto num prédio gigante de computadores), 3 cortes curtos, exemplo do dia a dia de front-end (onde o site dela “mora” quando faz deploy). Fechar com “qual conceito você quer que eu descomplique?”. Combina com o pilar Educacional de 2027.",
-      "data": null,
+      "data": "2027-01-13",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -6304,7 +6304,7 @@
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null,
-      "pilar": "Educacional",
+      "pilar": "Prática",
       "objetivo": "saves",
       "serie": "Aprendendo na prática"
     },
@@ -6312,7 +6312,7 @@
       "id": 151,
       "titulo": "[carousel] AGENTS.md sem bagunça: como eu organizo instruções pra IA no front-end",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que entrou: único post próprio da @kipperdev na semana (465 likes, 7 comentários em conta de 163 mil seguidores — sem baseline semanal pra chamar de viral; entrou pelo tema, não pelo número). O original traz 5 dicas de Codex, incluindo AGENTS.md curto e instruções em camadas por módulo. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: carrossel prático com o fluxo real dela (Angular/TypeScript) — o que vai no arquivo de instruções da raiz (comandos, padrões), o que vai por módulo (auth, checkout), um exemplo antes/depois de resposta da IA e o erro de encher o arquivo de regra que ninguém lê. CTA de save: “salva pra montar o seu”. Conferir limites/nomes de arquivo da ferramenta que ela usa antes de afirmar qualquer número.",
-      "data": null,
+      "data": "2027-04-07",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -6342,7 +6342,7 @@
       "eventoId": null,
       "pilar": "Prática",
       "objetivo": "saves",
-      "serie": null
+      "serie": "Aprendendo na prática"
     },
     {
       "id": 152,
@@ -6543,7 +6543,7 @@
           "feito": false
         }
       ],
-      "data": "2027-12-04",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig"
@@ -6812,7 +6812,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-30",
+      "data": "2027-02-20",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6850,7 +6850,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-06",
+      "data": "2027-03-06",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6888,7 +6888,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-13",
+      "data": "2027-03-20",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6926,7 +6926,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-20",
+      "data": "2027-04-03",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6964,7 +6964,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-27",
+      "data": "2027-04-17",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7002,7 +7002,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-06",
+      "data": "2027-05-01",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7040,7 +7040,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-13",
+      "data": "2027-05-15",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7149,7 +7149,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-20",
+      "data": "2027-06-12",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7187,7 +7187,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-27",
+      "data": "2027-06-26",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7225,7 +7225,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-03",
+      "data": "2027-07-10",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7267,7 +7267,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-10",
+      "data": "2027-08-07",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7311,7 +7311,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-23",
+      "data": "2027-02-06",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -7349,7 +7349,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-17",
+      "data": "2027-09-04",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7387,7 +7387,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-24",
+      "data": "2027-10-02",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7425,7 +7425,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-01",
+      "data": "2027-12-11",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7463,7 +7463,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-08",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7501,7 +7501,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-15",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7953,7 +7953,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-22",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7991,7 +7991,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-29",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8029,7 +8029,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-05",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8067,7 +8067,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-12",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8105,7 +8105,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-19",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8143,7 +8143,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-26",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8208,7 +8208,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-03",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8284,7 +8284,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-16",
+      "data": "2027-01-23",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8322,7 +8322,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-10",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8398,7 +8398,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-17",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8436,7 +8436,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-24",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8549,7 +8549,7 @@
       "serie": "Entrevistador"
     },
     {
-      "data": "2027-10-23",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -8587,7 +8587,7 @@
           "feito": false
         }
       ],
-      "data": null,
+      "data": "2027-01-25",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8739,9 +8739,9 @@
     },
     {
       "id": 220,
-      "titulo": "[reels] Aprendendo na prática — 10/02",
+      "titulo": "[reels] Aprendendo na prática — 06/10",
       "desc": "Tema do reservatório a definir.",
-      "data": null,
+      "data": "2027-10-06",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -8751,7 +8751,7 @@
       "formato": "Reels",
       "requiredTags": [],
       "scenes": [],
-      "pilar": "Educacional",
+      "pilar": "Prática",
       "objetivo": "saves",
       "serie": "Aprendendo na prática",
       "carouselLegenda": "",
@@ -8765,9 +8765,9 @@
     },
     {
       "id": 221,
-      "titulo": "[reels] Aprendendo na prática — 17/02",
+      "titulo": "[reels] Aprendendo na prática — 03/11",
       "desc": "Tema do reservatório a definir.",
-      "data": null,
+      "data": "2027-11-03",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -8777,7 +8777,7 @@
       "formato": "Reels",
       "requiredTags": [],
       "scenes": [],
-      "pilar": "Educacional",
+      "pilar": "Prática",
       "objetivo": "saves",
       "serie": "Aprendendo na prática",
       "carouselLegenda": "",
@@ -9155,7 +9155,7 @@
       "id": 236,
       "titulo": "[reels] Diário de Reforma — 02/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-02-19",
+      "data": "2027-02-17",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9181,7 +9181,7 @@
       "id": 237,
       "titulo": "[carrossel] Dump do mês — 03/2027",
       "desc": "Dump mensal.",
-      "data": "2027-03-26",
+      "data": "2027-03-24",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9206,7 +9206,7 @@
       "id": 238,
       "titulo": "[reels] Diário de Reforma — 03/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-03-19",
+      "data": "2027-03-17",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9726,7 +9726,7 @@
       "id": 258,
       "titulo": "[carousel] Programas de estágio Abril/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-04-07",
+      "data": "2027-04-05",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9855,7 +9855,7 @@
       "id": 263,
       "titulo": "[carrossel] Dump do mês — 04/2027",
       "desc": "Dump mensal.",
-      "data": "2027-04-23",
+      "data": "2027-04-21",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9880,7 +9880,7 @@
       "id": 264,
       "titulo": "[reels] Diário de Reforma — 04/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-04-16",
+      "data": "2027-04-14",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9906,7 +9906,7 @@
       "id": 265,
       "titulo": "[carousel] Programas de estágio Maio/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-05-05",
+      "data": "2027-05-03",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10135,7 +10135,7 @@
       "id": 274,
       "titulo": "[carrossel] Dump do mês — 05/2027",
       "desc": "Dump mensal.",
-      "data": "2027-05-30",
+      "data": "2027-05-29",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10160,7 +10160,7 @@
       "id": 275,
       "titulo": "[reels] Diário de Reforma — 05/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-05-14",
+      "data": "2027-05-12",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10261,9 +10261,9 @@
     },
     {
       "id": 279,
-      "titulo": "[reels] Aprendendo na prática — 16/06",
+      "titulo": "[reels] Aprendendo na prática — 19/04",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-04-19",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10287,9 +10287,9 @@
     },
     {
       "id": 280,
-      "titulo": "[reels] Aprendendo na prática — 23/06",
+      "titulo": "[reels] Aprendendo na prática — 17/05",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-05-17",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10441,7 +10441,7 @@
       "id": 286,
       "titulo": "[carrossel] Dump do mês — 06/2027",
       "desc": "Dump mensal.",
-      "data": "2027-06-27",
+      "data": "2027-06-23",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10466,7 +10466,7 @@
       "id": 287,
       "titulo": "[reels] Diário de Reforma — 06/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-06-18",
+      "data": "2027-06-16",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10515,9 +10515,9 @@
     },
     {
       "id": 289,
-      "titulo": "[reels] Educacional — 26/07",
+      "titulo": "[reels] Educacional — 24/05",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-05-24",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10567,9 +10567,9 @@
     },
     {
       "id": 291,
-      "titulo": "[reels] Aprendendo na prática — 14/07",
+      "titulo": "[reels] Aprendendo na prática — 31/05",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-05-31",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10593,9 +10593,9 @@
     },
     {
       "id": 292,
-      "titulo": "[reels] Aprendendo na prática — 21/07",
+      "titulo": "[reels] Aprendendo na prática — 14/06",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-06-14",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10772,7 +10772,7 @@
       "id": 299,
       "titulo": "[carrossel] Dump do mês — 07/2027",
       "desc": "Dump mensal.",
-      "data": "2027-07-25",
+      "data": "2027-07-21",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10797,7 +10797,7 @@
       "id": 300,
       "titulo": "[reels] Diário de Reforma — 07/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-07-16",
+      "data": "2027-07-14",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10846,9 +10846,9 @@
     },
     {
       "id": 302,
-      "titulo": "[reels] Educacional — 09/08",
+      "titulo": "[reels] Educacional — 28/06",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-06-28",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10898,9 +10898,9 @@
     },
     {
       "id": 304,
-      "titulo": "[reels] Educacional — 23/08",
+      "titulo": "[reels] Educacional — 12/07",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-07-12",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11207,7 +11207,7 @@
       "id": 316,
       "titulo": "[carousel] Programas de estágio Setembro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-09-08",
+      "data": "2027-09-06",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11256,9 +11256,9 @@
     },
     {
       "id": 318,
-      "titulo": "[reels] Educacional — 20/09",
+      "titulo": "[reels] Educacional — 19/07",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-07-19",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11334,9 +11334,9 @@
     },
     {
       "id": 321,
-      "titulo": "[reels] Aprendendo na prática — 08/09",
+      "titulo": "[reels] Aprendendo na prática — 26/07",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-07-26",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11616,7 +11616,7 @@
       "id": 332,
       "titulo": "[carousel] Programas de estágio Outubro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-10-06",
+      "data": "2027-10-04",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11639,9 +11639,9 @@
     },
     {
       "id": 333,
-      "titulo": "[reels] Educacional — 11/10",
+      "titulo": "[reels] Educacional — 09/08",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-08-09",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11667,7 +11667,7 @@
       "id": 334,
       "titulo": "[reels] Educacional — 18/10",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": null,
+      "data": "2027-10-18",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11717,9 +11717,9 @@
     },
     {
       "id": 336,
-      "titulo": "[reels] Aprendendo na prática — 06/10",
+      "titulo": "[reels] Aprendendo na prática — 29/11",
       "desc": "Tema a definir.",
-      "data": null,
+      "data": "2027-11-29",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11923,7 +11923,7 @@
       "id": 344,
       "titulo": "[carrossel] Dump do mês — 10/2027",
       "desc": "Dump mensal.",
-      "data": "2027-10-31",
+      "data": "2027-10-30",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11974,7 +11974,7 @@
       "id": 346,
       "titulo": "[carousel] Programas de estágio Novembro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-11-03",
+      "data": "2027-11-01",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12307,7 +12307,7 @@
       "id": 359,
       "titulo": "[carrossel] Dump do mês — 11/2027",
       "desc": "Dump mensal.",
-      "data": "2027-11-28",
+      "data": "2027-11-27",
       "status": "ideia",
       "plataformas": [
         "ig",
