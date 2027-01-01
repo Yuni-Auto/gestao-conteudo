@@ -8484,6 +8484,81 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 211,
+      "titulo": "[reels] Angular ou React: qual escolher em 2027?",
+      "desc": "Origem: Brainstorm Board (nota 15: \"Qual é a diferença entre Angular vs React\"). Pilar: Técnica + Educacional. Dia sugerido: segunda educacional, 18h.\nHook: \"Angular ou React? A resposta não é qual é melhor, é qual combina com o seu momento.\"\nEstrutura: o que cada um é em 1 frase → onde cada um aparece no mercado → curva de aprendizado → minha escolha e por quê → pergunta pra audiência.\nCTA: comenta qual você usa (ou quer aprender) e salva pra decidir depois.",
+      "scenes": [],
+      "pilar": "Técnica",
+      "objetivo": "saves",
+      "serie": null
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 212,
+      "titulo": "[reels] Entrevistador: \"Poderia me explicar inner source e dar um exemplo?\"",
+      "desc": "Origem: Brainstorm Board (nota 9: \"Na entrevista: Poderia me explicar inner-source e dar um exemplo\"). Pilar: Educacional + Prática. Dia sugerido: quarta, formato Entrevistador, 18h.\nHook: a pergunta da entrevista já abre o vídeo — \"Poderia me explicar inner source e dar um exemplo?\"\nEstrutura: pergunta → explicação simples (open source dentro da empresa) → exemplo prático de banco/empresa grande → frase pronta pra responder na entrevista.\nCTA: salva pra revisar antes da sua próxima entrevista.",
+      "scenes": [],
+      "pilar": "Educacional",
+      "objetivo": "saves",
+      "serie": null
+    },
+    {
+      "data": "",
+      "status": "ideia",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "formato": "Reels",
+      "inspiracoes": [],
+      "carouselLegenda": "",
+      "slides": [],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "id": 213,
+      "titulo": "[reels] Coisas sobre mim que explicam por que eu fui parar em TI",
+      "desc": "Origem: Brainstorm Board (nota 3: \"Coisas sobre mim que explicam por que eu fui parar ne TI\"). Pilar: Inspiração/autoral. Dia sugerido: quarta quinzenal do quadro de frente pra câmera, 18h — possível episódio de estreia do quadro.\nHook: \"Eu não escolhi TI do nada, olha os sinais.\"\nEstrutura: 3 ou 4 fatos meus, um por corte, ligando cada um com a engenheira que eu virei → fechamento: \"e você, como foi parar na sua área?\"\nCTA: comenta como você foi parar na sua área.",
+      "scenes": [],
+      "pilar": "Inspiração",
+      "objetivo": "conexão",
+      "serie": null
     }
   ],
   "partners": [
@@ -9758,14 +9833,6 @@
       "rot": 0
     },
     {
-      "id": 3,
-      "text": "Coisas sobre mim que explicam por que eu fui parar ne TI ",
-      "x": 106,
-      "y": 96,
-      "color": "coral",
-      "rot": 2.6
-    },
-    {
       "id": 6,
       "text": "Meus gastos mensais para me manter atualizada na TI",
       "x": 662.046875,
@@ -9790,14 +9857,6 @@
       "rot": 2.4
     },
     {
-      "id": 9,
-      "text": "Na entrevista: Poderia me explicar inner-source e dar um exemplo",
-      "x": 982.96484375,
-      "y": 500.640625,
-      "color": "purple",
-      "rot": 2.9
-    },
-    {
       "id": 10,
       "text": "Comparativo do Angular 16 com Angular 21",
       "x": 141.5625,
@@ -9820,14 +9879,6 @@
       "y": 271.05859375,
       "color": "gray",
       "rot": -0.8
-    },
-    {
-      "id": 15,
-      "text": "Qual é a diferença entre Angular vs React",
-      "x": 418.54296875,
-      "y": 625.544921875,
-      "color": "coral",
-      "rot": -0.7
     },
     {
       "id": 16,
