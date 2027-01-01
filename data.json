@@ -1719,8 +1719,8 @@
       "dificuldade": "3",
       "analyticsByPlatform": {
         "ig": {
-          "views": 1048,
-          "reach": 393,
+          "views": 1127,
+          "reach": 428,
           "followers": 0,
           "comments": 1,
           "reposts": 4,
@@ -5325,8 +5325,8 @@
       "dificuldade": "2",
       "analyticsByPlatform": {
         "ig": {
-          "views": 879,
-          "reach": 292,
+          "views": 892,
+          "reach": 294,
           "comments": 2,
           "reposts": 3,
           "sends": 0,
@@ -5370,7 +5370,7 @@
       "dificuldade": "3",
       "analyticsByPlatform": {
         "ig": {
-          "views": 1842,
+          "views": 1848,
           "reach": 1448,
           "followers": 0,
           "comments": 5,
@@ -5967,13 +5967,13 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 638,
-          "reach": 251,
+          "views": 992,
+          "reach": 387,
           "followers": 0,
-          "comments": 4,
+          "comments": 6,
           "reposts": 3,
-          "sends": 2,
-          "saves": 9
+          "sends": 6,
+          "saves": 14
         }
       },
       "pilar": null,
@@ -6473,7 +6473,18 @@
       "dificuldade": "4",
       "pilar": null,
       "objetivo": null,
-      "serie": null
+      "serie": null,
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1057,
+          "reach": 662,
+          "followers": 1,
+          "comments": 6,
+          "reposts": 7,
+          "sends": 1,
+          "saves": 4
+        }
+      }
     },
     {
       "id": 154,
@@ -6668,7 +6679,18 @@
       "pilar": "Autoridade",
       "objetivo": "conversão",
       "serie": "Fofocas da Tech",
-      "dificuldade": "3"
+      "dificuldade": "3",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 471,
+          "reach": 186,
+          "followers": 0,
+          "comments": 2,
+          "reposts": 4,
+          "sends": 0,
+          "saves": 3
+        }
+      }
     },
     {
       "id": 157,
@@ -7087,7 +7109,18 @@
       "eventoId": null,
       "pilar": "Inspiração",
       "objetivo": "descoberta",
-      "serie": "Trend"
+      "serie": "Trend",
+      "analyticsByPlatform": {
+        "ig": {
+          "views": 1660,
+          "reach": 1357,
+          "followers": 1,
+          "comments": 0,
+          "reposts": 31,
+          "sends": 2,
+          "saves": 14
+        }
+      }
     },
     {
       "id": 168,
@@ -9296,12 +9329,12 @@
         "clicks": 4
       },
       "Dez 26": {
-        "seguidores": 8615,
-        "views": 11768,
-        "alcance": 5161,
-        "eng": 1098,
-        "conteudo": 2,
-        "clicks": 2
+        "seguidores": 8584,
+        "views": 25213,
+        "alcance": 11507,
+        "eng": 2328,
+        "conteudo": 8,
+        "clicks": 8
       }
     },
     "tt": {
