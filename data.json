@@ -3156,7 +3156,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-12-11",
       "status": "gravando",
       "plataformas": [
         "ig",
@@ -4482,7 +4482,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-09-04",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -4584,7 +4584,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-10-02",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -4853,7 +4853,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-09-11",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5411,7 +5411,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-11-06",
       "status": "editando",
       "plataformas": [
         "ig",
@@ -5434,7 +5434,7 @@
       "id": 135,
       "titulo": "[reels] Acontece, parte 2 — Trabalha com TI, né?",
       "desc": "Parte 2 do formato campeão do @nast.dev. Evidência (últimos 90 dias, 06/12/2026): 'Acontece' teve 134.738 Views, 93,3% de não seguidores, 981 Shares e 666 Reposts. Ideia: hook 'Trabalha com TI, né? Então conserta minha impressora.' / mãe: 'minha filha faz TI' — 'Mãe, eu faço front-end. Eu faço site, não milagre.'",
-      "data": "",
+      "data": "2027-07-31",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5749,7 +5749,7 @@
       "id": 140,
       "titulo": "[reels] Promessas de dev que eu não caio",
       "desc": "Lista no formato 'propagandas que eu não caio' — alto potencial de comentário (a inspiração teve 659 comentários). Exemplos: 'aprenda a programar em 7 dias', 'IA vai substituir dev', 'só precisa de um curso'. Fechar pedindo nos comentários qual promessa a pessoa já caiu.",
-      "data": "",
+      "data": "2027-08-07",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -5871,7 +5871,7 @@
       "id": 142,
       "titulo": "[reels] Cadê as meninas da tecnologia? — rotina + apoio",
       "desc": "Rotina de engenheira de software + apelo para mulheres em tech se apoiarem. Conecta com seu papel de embaixadora @womakersgram. Formato vlog curto de rotina (casa, trajeto, escritório), legenda de apoio.",
-      "data": "",
+      "data": "2027-10-09",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6165,7 +6165,7 @@
       "id": 147,
       "titulo": "[reels] POV: falei “dá pra automatizar rapidinho” e virei refém da IA",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: @jacquetech fez 511 likes nesse reel de humor sobre automação com IA, bem acima da média dela na semana (293 likes em 14 posts; comentários baixos, 2 — o alcance veio do compartilhamento/identificação, não da conversa). Views/saves/shares não são retornados pela API para perfis de terceiros; números são os públicos (likes/comentários). Adaptação pra Alessandra (não copiar o texto original): POV front-end — “era só um script pra organizar minhas ideias de conteúdo” e a tela vai empilhando o que ela já usa de verdade (gestor de conteúdo, roteiros, canais, planilha de métricas), até virar “relaxa, é a IA fazendo coisa de IA”. Fechar com pergunta: “qual automação sua saiu do controle?”. Humor dev + IA no dia a dia, formato que já funciona no @nast.dev.",
-      "data": "",
+      "data": "2027-08-14",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -6543,7 +6543,7 @@
           "feito": false
         }
       ],
-      "data": "",
+      "data": "2027-12-04",
       "status": "roteiro_ia",
       "plataformas": [
         "ig"
@@ -8549,7 +8549,7 @@
       "serie": "Entrevistador"
     },
     {
-      "data": "",
+      "data": "2027-10-23",
       "status": "ideia",
       "plataformas": [
         "ig",
