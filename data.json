@@ -14,7 +14,7 @@
         "Diário de Reforma (terceiro sábado)"
       ],
       "domingo": "Tecnologia que Inspira quinzenal",
-      "regra": "Maximo 4 posts/semana; domingo quinzenal e mensais substituem um slot da semana, nunca somam"
+      "regra": "Maximo 4 posts/semana; um slot educacional por semana (seg educacional/estagio OU qua Aprendendo/Entrevistador, nunca os dois); qui Fofocas sempre; sex trend sempre; domingo quinzenal Tecnologia que Inspira substitui a segunda"
     },
     "horarioFeed": "18:00 (pico 18h-21h seg-sex, America/Sao_Paulo)",
     "pilares": [
@@ -1909,7 +1909,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-03-29",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -2288,7 +2288,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-05-17",
+      "data": "2027-05-19",
       "status": "design",
       "plataformas": [
         "ig"
@@ -2673,7 +2673,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-05-31",
+      "data": "2027-06-02",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -4414,7 +4414,7 @@
         }
       ],
       "scenes": [],
-      "data": "2027-04-26",
+      "data": null,
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -5805,7 +5805,7 @@
       "id": 141,
       "titulo": "[reels] Aprendendo na prática: array vs Set — conceitos que confundem",
       "desc": "Série 'Aprendendo na prática' — conceito difícil explicado simples. Adaptar o crash course da inspiração (Python: list vs tuple, set vs dict) para JS/TS: array vs Set, == vs ===, let vs const ou map vs forEach. Formato curto, com exemplo de código na tela.",
-      "data": "2027-01-20",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6270,7 +6270,7 @@
       "id": 150,
       "titulo": "[reels] A nuvem tem endereço: o que é um data center, sem complicar",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: reel mais curtido da @grazi.tech na semana — 207 likes e 8 comentários (média dela: 161 likes em 4 posts). Conceito difícil explicado simples com analogia (“biblioteca de informações”) e gancho direto. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra: série educacional dela — “você salva a foto ‘na nuvem’, mas ela mora num prédio de verdade”: analogia própria (ex.: nuvem = alugar um quarto num prédio gigante de computadores), 3 cortes curtos, exemplo do dia a dia de front-end (onde o site dela “mora” quando faz deploy). Fechar com “qual conceito você quer que eu descomplique?”. Combina com o pilar Educacional de 2027.",
-      "data": "2027-02-03",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -7915,7 +7915,7 @@
       "id": 195,
       "titulo": "[carousel] Fofocas da Tech da Semana — 07/01",
       "desc": "Card fixo de quinta. Notícias que a Alessandra mandar guardar no chat de notícias entram aqui, com título e link, pra virar a edição da semana. Gerar quinta de manhã no template dela do Canva, postar 18h IG + LinkedIn só após aprovação. Sem notícia guardada/aprovada na semana, não gerar edição.",
-      "data": null,
+      "data": "2027-01-07",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -8469,7 +8469,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-10",
+      "data": null,
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8494,7 +8494,7 @@
       "serie": "Trend"
     },
     {
-      "data": "2027-03-08",
+      "data": "2027-03-10",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -8788,7 +8788,7 @@
       "id": 222,
       "titulo": "[reels] Aprendendo na prática — 03/03",
       "desc": "Tema do reservatório a definir.",
-      "data": "2027-03-03",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9721,7 +9721,7 @@
       "id": 258,
       "titulo": "[carousel] Programas de estágio Abril/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-04-05",
+      "data": "2027-04-07",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9901,7 +9901,7 @@
       "id": 265,
       "titulo": "[carousel] Programas de estágio Maio/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-05-03",
+      "data": "2027-05-05",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10232,7 +10232,7 @@
       "id": 278,
       "titulo": "[reels] Aprendendo na prática — 09/06",
       "desc": "Tema a definir.",
-      "data": "2027-06-09",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10512,7 +10512,7 @@
       "id": 289,
       "titulo": "[reels] Educacional — 26/07",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-07-26",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10538,7 +10538,7 @@
       "id": 290,
       "titulo": "[reels] Aprendendo na prática — 07/07",
       "desc": "Tema a definir.",
-      "data": "2027-07-07",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10843,7 +10843,7 @@
       "id": 302,
       "titulo": "[reels] Educacional — 09/08",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-08-09",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10947,7 +10947,7 @@
       "id": 306,
       "titulo": "[reels] Aprendendo na prática — 04/08",
       "desc": "Tema a definir.",
-      "data": "2027-08-04",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10999,7 +10999,7 @@
       "id": 308,
       "titulo": "[reels] Aprendendo na prática — 18/08",
       "desc": "Tema a definir.",
-      "data": "2027-08-18",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11202,7 +11202,7 @@
       "id": 316,
       "titulo": "[carousel] Programas de estágio Setembro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-09-06",
+      "data": "2027-09-08",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11279,7 +11279,7 @@
       "id": 319,
       "titulo": "[reels] Educacional — 27/09",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-09-27",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11305,7 +11305,7 @@
       "id": 320,
       "titulo": "[reels] Aprendendo na prática — 01/09",
       "desc": "Tema a definir.",
-      "data": "2027-09-01",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11331,7 +11331,7 @@
       "id": 321,
       "titulo": "[reels] Aprendendo na prática — 08/09",
       "desc": "Tema a definir.",
-      "data": "2027-09-08",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11357,7 +11357,7 @@
       "id": 322,
       "titulo": "[reels] Aprendendo na prática — 15/09",
       "desc": "Tema a definir.",
-      "data": "2027-09-15",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11611,7 +11611,7 @@
       "id": 332,
       "titulo": "[carousel] Programas de estágio Outubro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-10-04",
+      "data": "2027-10-06",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11662,7 +11662,7 @@
       "id": 334,
       "titulo": "[reels] Educacional — 18/10",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-10-18",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11688,7 +11688,7 @@
       "id": 335,
       "titulo": "[reels] Educacional — 25/10",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-10-25",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11714,7 +11714,7 @@
       "id": 336,
       "titulo": "[reels] Aprendendo na prática — 06/10",
       "desc": "Tema a definir.",
-      "data": "2027-10-06",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -11969,7 +11969,7 @@
       "id": 346,
       "titulo": "[carousel] Programas de estágio Novembro/2027",
       "desc": "Estágio mensal: só programas aprovados/postados em Cursos & Vagas, verificar oficial; quinzenal só se abrir vaga boa.",
-      "data": "2027-11-01",
+      "data": "2027-11-03",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12046,7 +12046,7 @@
       "id": 349,
       "titulo": "[reels] Educacional — 22/11",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-11-22",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12072,7 +12072,7 @@
       "id": 350,
       "titulo": "[reels] Educacional — 29/11",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-11-29",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12098,7 +12098,7 @@
       "id": 351,
       "titulo": "[reels] Aprendendo na prática — 03/11",
       "desc": "Tema a definir.",
-      "data": "2027-11-03",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12124,7 +12124,7 @@
       "id": 352,
       "titulo": "[reels] Aprendendo na prática — 10/11",
       "desc": "Tema a definir.",
-      "data": "2027-11-10",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12404,7 +12404,7 @@
       "id": 363,
       "titulo": "[reels] Educacional — 27/12",
       "desc": "Tema educacional salvável a definir (conceito difícil simples).",
-      "data": "2027-12-27",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12456,7 +12456,7 @@
       "id": 365,
       "titulo": "[reels] Aprendendo na prática — 08/12",
       "desc": "Tema a definir.",
-      "data": "2027-12-08",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -12508,7 +12508,7 @@
       "id": 367,
       "titulo": "[reels] Aprendendo na prática — 22/12",
       "desc": "Tema a definir.",
-      "data": "2027-12-22",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -16593,5 +16593,5 @@
       5
     ]
   },
-  "_updatedAt": "2027-01-01T23:31:12.825321Z"
+  "_updatedAt": "2027-01-01T20:38:00-03:00"
 }
