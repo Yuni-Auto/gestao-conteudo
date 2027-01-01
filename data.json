@@ -8407,6 +8407,44 @@
       "pilar": "Inspiração",
       "objetivo": "descoberta",
       "serie": "Trend"
+    },
+    {
+      "id": 210,
+      "titulo": "[reels] Como você sobreviveu a 2026? Um amigo me ajudou…",
+      "desc": "Trend de humor/fé para domingo 10/01/2027 (exceção dela: este domingo fica Tecnologia que Inspira). No vídeo de referência ela pergunta como sobreviveu a 2026, responde que um amigo ajudou e corta pra Jesus sorrindo; adaptar com as palavras dela. Link de referência no campo de inspirações.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "2027-01-10",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@giftsdaisa",
+          "link": "https://www.instagram.com/reel/DhRUOWANCg_/?jplx=c2lqd25rZGsyOGQz"
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "1",
+      "eventoId": null,
+      "pilar": "Inspiração",
+      "objetivo": "descoberta",
+      "serie": "Trend"
     }
   ],
   "partners": [
