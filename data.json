@@ -6,7 +6,6 @@
       "segunda": "Educacional (estágio mensal substitui a segunda educacional)",
       "quarta": "Prática: Aprendendo na prática (Entrevistador mensal substitui)",
       "quinta": "Autoridade: Fofocas da Tech semanal (Instagram + LinkedIn Nast Dev, sem TikTok)",
-      "sexta": "Inspiração: trend/humor de dev",
       "mensais": [
         "Carrossel de estágio (primeira segunda)",
         "Entrevistador (última quarta)",
@@ -14,7 +13,8 @@
         "Diário de Reforma (terceiro sábado)"
       ],
       "domingo": "Inspiração: Tecnologia que Inspira quinzenal (substitui a segunda daquela semana)",
-      "regra": "Maximo 4 posts/semana; um pilar por dia: seg Educacional (estagio mensal substitui), qua Pratica Aprendendo na pratica (Entrevistador mensal substitui), qui Autoridade Fofocas, sex Inspiracao trend; domingo quinzenal Tecnologia que Inspira substitui a segunda. Mensais Dump/Diario substituem slot, nunca somam alem de 4."
+      "regra": "Maximo 4 posts/semana; um pilar por dia: seg Educacional (estagio mensal substitui), qua Pratica Aprendendo na pratica (Entrevistador mensal substitui), qui Autoridade Fofocas, sab Inspiracao trend (teste); domingo quinzenal Tecnologia que Inspira substitui a segunda. Mensais Dump/Diario substituem slot, nunca somam alem de 4; quando colidem com a trend de sabado, vao para a sexta liberada.",
+      "sabado": "Inspiração: trend/humor de dev (teste a partir de jan/2027, para espaçar da Fofocas de quinta)"
     },
     "horarioFeed": "18:00 (pico 18h-21h seg-sex, America/Sao_Paulo)",
     "pilares": [
@@ -55,6 +55,11 @@
         "nome": "Tecnologia que Inspira",
         "descricao": "Grandes criadores em universo paralelo protagonizado por pessoas pretas",
         "grade": "domingo quinzenal"
+      },
+      {
+        "nome": "Trend",
+        "descricao": "Trend/humor de dev adaptado com as palavras dela",
+        "grade": "sábado (teste, para espaçar da Fofocas de quinta)"
       }
     ],
     "canaisCuradoria": "Cursos & Vagas, Eventos Tech e Radar Tech como frente de distribuicao; Alessandra aprova antes de postar",
@@ -99,7 +104,7 @@
         "pilar": "Inspiração",
         "objetivo": "descoberta",
         "frequencia": "oportunista (só com trend quente)",
-        "grade": "sexta extra"
+        "grade": "sábado (teste)"
       },
       {
         "key": "slot5",
@@ -6807,7 +6812,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-29",
+      "data": "2027-01-30",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -6845,7 +6850,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-05",
+      "data": "2027-02-06",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6883,7 +6888,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-12",
+      "data": "2027-02-13",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6921,7 +6926,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-19",
+      "data": "2027-02-20",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6959,7 +6964,7 @@
           "feito": false
         }
       ],
-      "data": "2027-02-26",
+      "data": "2027-02-27",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -6997,7 +7002,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-05",
+      "data": "2027-03-06",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7035,7 +7040,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-12",
+      "data": "2027-03-13",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7144,7 +7149,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-19",
+      "data": "2027-03-20",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7182,7 +7187,7 @@
           "feito": false
         }
       ],
-      "data": "2027-03-26",
+      "data": "2027-03-27",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7220,7 +7225,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-02",
+      "data": "2027-04-03",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7262,7 +7267,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-09",
+      "data": "2027-04-10",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7306,7 +7311,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-22",
+      "data": "2027-01-23",
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -7344,7 +7349,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-16",
+      "data": "2027-04-17",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7382,7 +7387,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-23",
+      "data": "2027-04-24",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7420,7 +7425,7 @@
           "feito": false
         }
       ],
-      "data": "2027-04-30",
+      "data": "2027-05-01",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7458,7 +7463,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-07",
+      "data": "2027-05-08",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7496,7 +7501,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-14",
+      "data": "2027-05-15",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7948,7 +7953,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-21",
+      "data": "2027-05-22",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -7986,7 +7991,7 @@
           "feito": false
         }
       ],
-      "data": "2027-05-28",
+      "data": "2027-05-29",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8024,7 +8029,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-04",
+      "data": "2027-06-05",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8062,7 +8067,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-11",
+      "data": "2027-06-12",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8100,7 +8105,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-18",
+      "data": "2027-06-19",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8138,7 +8143,7 @@
           "feito": false
         }
       ],
-      "data": "2027-06-25",
+      "data": "2027-06-26",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8203,7 +8208,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-02",
+      "data": "2027-07-03",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8279,7 +8284,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-15",
+      "data": "2027-01-16",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8317,7 +8322,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-09",
+      "data": "2027-07-10",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8355,7 +8360,7 @@
           "feito": false
         }
       ],
-      "data": "2027-01-08",
+      "data": "2027-01-09",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8393,7 +8398,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-16",
+      "data": "2027-07-17",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -8431,7 +8436,7 @@
           "feito": false
         }
       ],
-      "data": "2027-07-23",
+      "data": "2027-07-24",
       "status": "pesquisar",
       "plataformas": [
         "ig",
@@ -9150,7 +9155,7 @@
       "id": 236,
       "titulo": "[reels] Diário de Reforma — 02/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-02-20",
+      "data": "2027-02-19",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9176,7 +9181,7 @@
       "id": 237,
       "titulo": "[carrossel] Dump do mês — 03/2027",
       "desc": "Dump mensal.",
-      "data": "2027-03-27",
+      "data": "2027-03-26",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9201,7 +9206,7 @@
       "id": 238,
       "titulo": "[reels] Diário de Reforma — 03/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-03-20",
+      "data": "2027-03-19",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9850,7 +9855,7 @@
       "id": 263,
       "titulo": "[carrossel] Dump do mês — 04/2027",
       "desc": "Dump mensal.",
-      "data": "2027-04-24",
+      "data": "2027-04-23",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -9875,7 +9880,7 @@
       "id": 264,
       "titulo": "[reels] Diário de Reforma — 04/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-04-17",
+      "data": "2027-04-16",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10155,7 +10160,7 @@
       "id": 275,
       "titulo": "[reels] Diário de Reforma — 05/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-05-15",
+      "data": "2027-05-14",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10461,7 +10466,7 @@
       "id": 287,
       "titulo": "[reels] Diário de Reforma — 06/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-06-19",
+      "data": "2027-06-18",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -10792,7 +10797,7 @@
       "id": 300,
       "titulo": "[reels] Diário de Reforma — 07/2027",
       "desc": "Narrado mensal, gancho no primeiro frame.",
-      "data": "2027-07-17",
+      "data": "2027-07-16",
       "status": "ideia",
       "plataformas": [
         "ig",
@@ -16593,5 +16598,5 @@
       5
     ]
   },
-  "_updatedAt": "2027-01-01T20:42:00-03:00"
+  "_updatedAt": "2027-01-01T20:46:30-03:00"
 }
