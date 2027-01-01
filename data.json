@@ -8559,6 +8559,43 @@
       "pilar": "Inspiração",
       "objetivo": "conexão",
       "serie": null
+    },
+    {
+      "id": 214,
+      "titulo": "[reels] A bolha da IA no mundo corporativo",
+      "desc": "Ideia de conteúdo enviada pela Alessandra em 01/01/2027, em pesquisar e sem data (não é trend). Referência: @eu.babilima falando da bolha da IA no mundo corporativo pelo ciclo do hype do Gartner — expectativas infladas de que a IA substitua pessoas, vale da desilusão e previsão de recontratações em 2027. Adaptar com as palavras e a vivência dela como engenheira; verificar as fontes/dados antes de roteirizar. Link de referência no campo de inspirações.",
+      "carouselLegenda": "",
+      "slides": [],
+      "scenes": [
+        {
+          "inicio": 0,
+          "fim": 0,
+          "cena": "",
+          "feito": false
+        }
+      ],
+      "data": "",
+      "status": "pesquisar",
+      "plataformas": [
+        "ig",
+        "tt"
+      ],
+      "plataformasDatas": null,
+      "plataformasStatus": null,
+      "formato": "Reels",
+      "inspiracoes": [
+        {
+          "creator": "@eu.babilima",
+          "link": "https://www.instagram.com/reel/Dfp96SNuOPD/?cnvx=MTdqdHAxY2JoeTR5dA=="
+        }
+      ],
+      "requiredTags": [],
+      "parceiroId": null,
+      "dificuldade": "2",
+      "eventoId": null,
+      "pilar": "Educacional",
+      "objetivo": "conexão",
+      "serie": null
     }
   ],
   "partners": [
