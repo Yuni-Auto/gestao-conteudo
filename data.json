@@ -3487,7 +3487,7 @@
         }
       ],
       "scenes": [],
-      "data": null,
+      "data": "2027-01-06",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -5028,7 +5028,7 @@
         }
       ],
       "scenes": [],
-      "data": null,
+      "data": "2027-01-12",
       "status": "criado_ia",
       "plataformas": [
         "ig",
@@ -5107,7 +5107,7 @@
       "id": 126,
       "titulo": "[reels] Aprendendo na prática: O que é Back-end?",
       "desc": "Série Aprendendo na prática — ep. 2",
-      "data": "2027-01-13",
+      "data": null,
       "status": "roteiro_ia",
       "plataformas": [
         "ig",
@@ -7915,7 +7915,7 @@
       "id": 195,
       "titulo": "[carousel] Fofocas da Tech da Semana — 07/01",
       "desc": "Card fixo de quinta. Notícias que a Alessandra mandar guardar no chat de notícias entram aqui, com título e link, pra virar a edição da semana. Gerar quinta de manhã no template dela do Canva, postar 18h IG + LinkedIn só após aprovação. Sem notícia guardada/aprovada na semana, não gerar edição.",
-      "data": "2027-01-07",
+      "data": null,
       "status": "ideia",
       "plataformas": [
         "ig",
