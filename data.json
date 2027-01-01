@@ -7056,14 +7056,20 @@
         }
       ],
       "data": "2026-12-31",
-      "status": "roteiro_ia",
+      "status": "publicada",
       "plataformas": [
         "ig",
         "tt",
         "yt"
       ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
+      "plataformasDatas": {
+        "ig": "2026-12-31",
+        "tt": "2027-01-01"
+      },
+      "plataformasStatus": {
+        "ig": "publicada",
+        "tt": "programada"
+      },
       "formato": "Reels",
       "inspiracoes": [
         {
