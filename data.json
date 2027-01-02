@@ -268,13 +268,13 @@
       "dificuldade": "2",
       "analyticsByPlatform": {
         "ig": {
-          "views": 1419,
-          "reach": 63,
+          "views": 1432,
+          "reach": 73,
           "followers": 0,
           "comments": 3,
           "reposts": 3,
           "sends": 0,
-          "saves": 4
+          "saves": 3
         }
       },
       "carouselLegenda": "",
@@ -798,13 +798,13 @@
       "dificuldade": 3,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1445,
-          "reach": 667,
+          "views": 1448,
+          "reach": 669,
           "followers": 0,
           "comments": 1,
           "reposts": 4,
           "sends": 0,
-          "saves": 17
+          "saves": 16
         }
       },
       "pilar": null,
@@ -1006,13 +1006,13 @@
       "dificuldade": "2",
       "analyticsByPlatform": {
         "ig": {
-          "views": 8959,
-          "reach": 384,
+          "views": 8964,
+          "reach": 389,
           "followers": 7,
           "comments": 10,
           "reposts": 5,
           "sends": 6,
-          "saves": 34
+          "saves": 33
         }
       },
       "plataformasDatas": null,
@@ -1091,13 +1091,13 @@
       "dificuldade": "4",
       "analyticsByPlatform": {
         "ig": {
-          "views": 23570,
-          "reach": 3847,
+          "views": 23618,
+          "reach": 3861,
           "followers": 299,
-          "comments": 533,
+          "comments": 531,
           "reposts": 24,
-          "sends": 1700,
-          "saves": 1600
+          "sends": 1726,
+          "saves": 1636
         }
       },
       "pilar": null,
@@ -1665,13 +1665,13 @@
       "dificuldade": 4,
       "analyticsByPlatform": {
         "ig": {
-          "views": 6591,
-          "reach": 3394,
+          "views": 6599,
+          "reach": 3400,
           "followers": 12,
-          "comments": 47,
+          "comments": 46,
           "reposts": 8,
           "sends": 273,
-          "saves": 235
+          "saves": 233
         }
       },
       "pilar": null,
@@ -1732,8 +1732,8 @@
       "dificuldade": "3",
       "analyticsByPlatform": {
         "ig": {
-          "views": 1127,
-          "reach": 428,
+          "views": 1128,
+          "reach": 429,
           "followers": 0,
           "comments": 1,
           "reposts": 4,
@@ -1985,13 +1985,13 @@
       "dificuldade": "1",
       "analyticsByPlatform": {
         "ig": {
-          "views": 121815,
-          "reach": 73405,
-          "followers": 63,
-          "comments": 152,
-          "reposts": 587,
-          "sends": 852,
-          "saves": 507
+          "views": 140274,
+          "reach": 84656,
+          "followers": 71,
+          "comments": 170,
+          "reposts": 695,
+          "sends": 1018,
+          "saves": 632
         }
       },
       "requiredTags": [
@@ -2403,13 +2403,13 @@
       },
       "analyticsByPlatform": {
         "ig": {
-          "views": 7080,
-          "reach": 4581,
+          "views": 6522,
+          "reach": 4624,
           "followers": 30,
-          "comments": 25,
+          "comments": 23,
           "reposts": 11,
           "sends": 14,
-          "saves": 37
+          "saves": 36
         }
       },
       "requiredTags": [
@@ -2573,13 +2573,13 @@
       "dificuldade": 4,
       "analyticsByPlatform": {
         "ig": {
-          "views": 4334,
-          "reach": 2131,
+          "views": 4350,
+          "reach": 2139,
           "followers": 4,
-          "comments": 49,
+          "comments": 47,
           "reposts": 9,
           "sends": 69,
-          "saves": 112
+          "saves": 110
         }
       },
       "pilar": null,
@@ -2781,13 +2781,13 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1242,
-          "reach": 466,
+          "views": 1405,
+          "reach": 524,
           "followers": 0,
           "comments": 7,
           "reposts": 3,
           "sends": 1,
-          "saves": 6
+          "saves": 7
         }
       },
       "pilar": null,
@@ -2847,13 +2847,13 @@
       "eventoId": 1,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1324,
-          "reach": 498,
+          "views": 1348,
+          "reach": 511,
           "followers": 1,
-          "comments": 4,
+          "comments": 3,
           "reposts": 6,
           "sends": 1,
-          "saves": 5
+          "saves": 4
         }
       },
       "requiredTags": [
@@ -2986,7 +2986,7 @@
       "parceiroId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 693,
+          "views": 694,
           "reach": 361,
           "followers": 0,
           "comments": 9,
@@ -3288,13 +3288,13 @@
       "dificuldade": 3,
       "analyticsByPlatform": {
         "ig": {
-          "views": 2081,
-          "reach": 1646,
+          "views": 1999,
+          "reach": 1684,
           "followers": 1,
           "comments": 1,
           "reposts": 7,
           "sends": 0,
-          "saves": 3
+          "saves": 2
         }
       },
       "pilar": null,
@@ -3343,10 +3343,10 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1342,
-          "reach": 783,
+          "views": 1119,
+          "reach": 795,
           "followers": 3,
-          "comments": 19,
+          "comments": 14,
           "reposts": 5,
           "sends": 10,
           "saves": 18
@@ -3393,13 +3393,13 @@
       "dificuldade": "2",
       "analyticsByPlatform": {
         "ig": {
-          "views": 695,
-          "reach": 360,
+          "views": 947,
+          "reach": 511,
           "followers": 0,
           "comments": 0,
-          "reposts": 2,
-          "sends": 1,
-          "saves": 7
+          "reposts": 3,
+          "sends": 2,
+          "saves": 9
         }
       },
       "pilar": null,
@@ -3446,13 +3446,13 @@
       "dificuldade": "1",
       "analyticsByPlatform": {
         "ig": {
-          "views": 0,
-          "reach": 0,
+          "views": 1578,
+          "reach": 556,
           "followers": 1,
           "comments": 12,
           "reposts": 0,
           "sends": 1,
-          "saves": 0
+          "saves": 3
         }
       },
       "pilar": null,
@@ -3556,8 +3556,8 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1302,
-          "reach": 966,
+          "views": 1304,
+          "reach": 969,
           "followers": 0,
           "comments": 6,
           "reposts": 4,
@@ -3602,13 +3602,13 @@
       "dificuldade": "4",
       "analyticsByPlatform": {
         "ig": {
-          "views": 5436,
-          "reach": 2933,
+          "views": 5480,
+          "reach": 2952,
           "followers": 18,
-          "comments": 62,
+          "comments": 61,
           "reposts": 9,
-          "sends": 218,
-          "saves": 160
+          "sends": 219,
+          "saves": 157
         }
       },
       "pilar": null,
@@ -3786,13 +3786,13 @@
       "dificuldade": "4",
       "analyticsByPlatform": {
         "ig": {
-          "views": 76,
-          "reach": 942,
-          "followers": 0,
-          "comments": 12,
+          "views": 2106,
+          "reach": 1086,
+          "followers": 2,
+          "comments": 14,
           "reposts": 3,
-          "sends": 28,
-          "saves": 30
+          "sends": 32,
+          "saves": 32
         }
       },
       "pilar": null,
@@ -3872,13 +3872,13 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 2595,
-          "reach": 1959,
+          "views": 2572,
+          "reach": 1967,
           "followers": 3,
-          "comments": 2,
+          "comments": 1,
           "reposts": 5,
           "sends": 1,
-          "saves": 6
+          "saves": 5
         }
       },
       "pilar": null,
@@ -4096,13 +4096,13 @@
       "eventoId": 6,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1480,
-          "reach": 1023,
+          "views": 1487,
+          "reach": 1031,
           "followers": 0,
           "comments": 9,
           "reposts": 4,
           "sends": 2,
-          "saves": 9
+          "saves": 8
         }
       },
       "pilar": null,
@@ -4368,13 +4368,13 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 39,
-          "reach": 319,
+          "views": 1172,
+          "reach": 413,
           "followers": 0,
           "comments": 2,
-          "reposts": 3,
+          "reposts": 4,
           "sends": 3,
-          "saves": 4
+          "saves": 5
         }
       },
       "pilar": null,
@@ -5095,13 +5095,13 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 468,
-          "reach": 409,
+          "views": 528,
+          "reach": 449,
           "followers": 0,
           "comments": 4,
-          "reposts": 3,
-          "sends": 2,
-          "saves": 6
+          "reposts": 4,
+          "sends": 3,
+          "saves": 10
         }
       },
       "pilar": null,
@@ -5338,7 +5338,7 @@
       "dificuldade": "2",
       "analyticsByPlatform": {
         "ig": {
-          "views": 892,
+          "views": 894,
           "reach": 294,
           "comments": 2,
           "reposts": 3,
@@ -5980,8 +5980,8 @@
       "eventoId": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 992,
-          "reach": 387,
+          "views": 993,
+          "reach": 389,
           "followers": 0,
           "comments": 6,
           "reposts": 3,
@@ -6489,8 +6489,8 @@
       "serie": null,
       "analyticsByPlatform": {
         "ig": {
-          "views": 1057,
-          "reach": 662,
+          "views": 1059,
+          "reach": 664,
           "followers": 1,
           "comments": 6,
           "reposts": 7,
@@ -6695,8 +6695,8 @@
       "dificuldade": "3",
       "analyticsByPlatform": {
         "ig": {
-          "views": 471,
-          "reach": 186,
+          "views": 476,
+          "reach": 187,
           "followers": 0,
           "comments": 2,
           "reposts": 4,
@@ -7125,8 +7125,8 @@
       "serie": "Trend",
       "analyticsByPlatform": {
         "ig": {
-          "views": 1660,
-          "reach": 1357,
+          "views": 1704,
+          "reach": 1402,
           "followers": 1,
           "comments": 0,
           "reposts": 31,
@@ -13608,7 +13608,7 @@
       },
       "Dez 26": {
         "seguidores": 8584,
-        "views": 25213,
+        "views": 25214,
         "alcance": 11507,
         "eng": 2328,
         "conteudo": 8,
