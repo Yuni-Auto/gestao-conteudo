@@ -1533,9 +1533,74 @@
 
     .guideline-input-label { width: 110px; }
   }
+  /* ── Login ── */
+  body.locked .shell, body.locked .modal-overlay { display: none !important; }
+  .login-screen { display: none; position: fixed; inset: 0; z-index: 1000; background: var(--bg); align-items: center; justify-content: center; padding: 20px; overflow-y: auto; }
+  body.locked .login-screen { display: flex; }
+  .login-card { width: 100%; max-width: 400px; margin: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; }
+  .login-brand { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+  .login-sub { font-size: 13.5px; color: var(--text-2); line-height: 1.5; margin-bottom: 20px; }
+  .login-card label.login-label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+  .login-card .form-input { font-size: 16px; padding: 11px 12px; }
+  .login-field { position: relative; }
+  .login-card .login-field .form-input { padding-right: 48px; }
+  .login-eye { position: absolute; top: 0; right: 0; width: 46px; height: 100%; display: flex; align-items: center; justify-content: center; background: none; border: 0; border-radius: 7px; color: var(--text-2); cursor: pointer; }
+  .login-eye:hover { color: #5b50c8; }
+  .login-eye:focus-visible { outline: 2px solid #5b50c8; outline-offset: -3px; }
+  .login-field input::-ms-reveal { display: none; }
+  .login-keep { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); margin-top: 16px; cursor: pointer; }
+  .login-keep input { width: 18px; height: 18px; }
+  .login-btn { width: 100%; justify-content: center; padding: 12px; font-size: 14.5px; margin-top: 18px; }
+  .login-btn:disabled { opacity: .6; cursor: default; }
+  .login-error { font-size: 13px; color: #b5223a; line-height: 1.45; margin-top: 12px; }
+  .login-error:empty { display: none; }
+  .login-link { display: block; width: 100%; background: none; border: 0; color: #5b50c8; font: inherit; font-size: 13px; margin-top: 14px; padding: 8px; cursor: pointer; }
+  .login-help { font-size: 12.5px; color: var(--text-2); line-height: 1.55; margin-top: 8px; }
+  .login-help summary { cursor: pointer; color: #5b50c8; }
+  .login-help ol { margin: 8px 0 0 18px; }
+  .login-form[hidden], .login-link[hidden] { display: none; }
 </style>
 </head>
-<body>
+<body class="locked">
+<div class="login-screen" id="login-screen">
+  <div class="login-card">
+    <div class="login-brand">✦ Content Studio</div>
+
+    <form class="login-form" id="login-form" onsubmit="submitLogin(event)">
+      <p class="login-sub">Digite sua senha pra entrar.</p>
+      <input type="text" name="username" autocomplete="username" value="content-studio" style="display:none" tabindex="-1" aria-hidden="true">
+      <label class="login-label" for="login-pass">Senha</label>
+      <div class="login-field"><input class="form-input" type="password" id="login-pass" autocomplete="current-password" required><button class="login-eye" type="button" aria-label="Mostrar senha" aria-pressed="false" aria-controls="login-pass" onclick="toggleSecret(this)"></button></div>
+      <label class="login-keep"><input type="checkbox" id="login-keep"> Manter conectada neste aparelho</label>
+      <div class="login-error" id="login-error" role="alert"></div>
+      <button class="btn btn-primary login-btn" id="login-btn" type="submit">Entrar</button>
+      <button class="login-link" type="button" onclick="showLoginSetup(true)">Esqueci a senha ou troquei o token</button>
+    </form>
+
+    <form class="login-form" id="setup-form" onsubmit="submitSetup(event)" hidden>
+      <p class="login-sub">Primeiro acesso neste aparelho. Cole o token do GitHub uma vez e crie sua senha.</p>
+      <input type="text" name="username" autocomplete="username" value="content-studio" style="display:none" tabindex="-1" aria-hidden="true">
+      <label class="login-label" for="setup-token">Token do GitHub</label>
+      <div class="login-field"><input class="form-input" type="password" id="setup-token" autocomplete="off" placeholder="github_pat_…" required><button class="login-eye" type="button" aria-label="Mostrar token" aria-pressed="false" aria-controls="setup-token" onclick="toggleSecret(this)"></button></div>
+      <details class="login-help"><summary>Como criar o token</summary>
+        <ol>
+          <li>GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
+          <li>Resource owner: <strong id="setup-owner"></strong>.</li>
+          <li>Only select repositories: <strong id="setup-repo"></strong>.</li>
+          <li>Permissions → Contents → Read and write.</li>
+        </ol>
+      </details>
+      <label class="login-label" for="setup-pass">Crie uma senha (mínimo 10 caracteres)</label>
+      <div class="login-field"><input class="form-input" type="password" id="setup-pass" autocomplete="new-password" minlength="10" required><button class="login-eye" type="button" aria-label="Mostrar senha" aria-pressed="false" aria-controls="setup-pass" onclick="toggleSecret(this)"></button></div>
+      <label class="login-label" for="setup-pass2">Repita a senha</label>
+      <div class="login-field"><input class="form-input" type="password" id="setup-pass2" autocomplete="new-password" minlength="10" required><button class="login-eye" type="button" aria-label="Mostrar senha repetida" aria-pressed="false" aria-controls="setup-pass2" onclick="toggleSecret(this)"></button></div>
+      <label class="login-keep"><input type="checkbox" id="setup-keep"> Manter conectada neste aparelho</label>
+      <div class="login-error" id="setup-error" role="alert"></div>
+      <button class="btn btn-primary login-btn" id="setup-btn" type="submit">Salvar e entrar</button>
+      <button class="login-link" type="button" id="setup-back" onclick="showLoginSetup(false)">Voltar</button>
+    </form>
+  </div>
+</div>
 <div class="shell">
   <button class="mobile-menu-btn" id="mobile-menu-btn" onclick="toggleSidebar()" aria-label="Abrir menu">☰</button>
   <div class="sidebar-backdrop" id="sidebar-backdrop" onclick="closeSidebar()"></div>
@@ -2241,12 +2306,8 @@
         <div style="font-size:13px; color:var(--text-2); background:var(--bg); border:1px solid var(--border); border-radius:7px; padding:8px 11px;" id="sync-repo-label">—</div>
       </div>
       <div class="form-group">
-        <div class="form-label">Personal Access Token</div>
-        <input type="password" class="form-input" id="sync-token-input" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" autocomplete="off">
-        <div style="font-size:11.5px; color:var(--text-3); margin-top:6px; line-height:1.5;">
-          Sem token, os dados só são lidos (funciona em qualquer aparelho). Com token, este aparelho também consegue salvar mudanças na nuvem. O token fica guardado apenas no navegador deste aparelho — cole-o de novo em cada um.<br><br>
-          Pra criar: GitHub → Settings → Developer settings → Personal access tokens → Fine-grained token → dê acesso de leitura/escrita (Contents) só ao repositório <strong id="sync-repo-label2">gestao-conteudo</strong>.
-        </div>
+        <div class="form-label">Acesso</div>
+        <div style="font-size:12px; color:var(--text-2); line-height:1.5;">Os dados ficam em um repositório privado. Neste aparelho, o token fica criptografado com a sua senha. "Sair" também apaga a cópia dos dados guardada aqui.</div>
       </div>
       <div class="form-group" style="margin-bottom:0;">
         <div class="form-label">Status</div>
@@ -2271,11 +2332,10 @@
       </div>
     </div>
     <div class="modal-footer">
-      <button class="btn" onclick="clearGhTokenFromModal()">Remover token</button>
+      <button class="btn" onclick="logout()">Sair</button>
       <div class="modal-actions">
-        <button class="btn" onclick="closeSyncModal()">Cancelar</button>
+        <button class="btn" onclick="closeSyncModal()">Fechar</button>
         <button class="btn" onclick="manualSyncNow()">Sincronizar agora</button>
-        <button class="btn btn-primary" onclick="saveGhTokenFromModal()">Salvar</button>
       </div>
     </div>
   </div>
@@ -3416,18 +3476,17 @@
 
 <script>
 /* ─── GitHub Cloud Sync ─────────────────────────────────────────────────────
-   Dados ficam salvos em um arquivo JSON dentro do repositório do GitHub.
-   Leitura: pública, sem token (funciona em qualquer aparelho).
-   Escrita: precisa de um Personal Access Token, salvo só no localStorage
-   deste aparelho (Settings > Sincronização).
+   Dados ficam em um arquivo JSON dentro de um repositório PRIVADO do GitHub.
+   Leitura e escrita exigem um token. O token é guardado criptografado com a
+   senha de login (PBKDF2 + AES-GCM) e só fica aberto durante a sessão.
    ─────────────────────────────────────────────────────────────────────── */
 const GH_CONFIG = {
   owner:  'Yuni-Auto',
-  repo:   'gestao-conteudo',
+  repo:   'gestao-conteudo-dados', // repositório PRIVADO
   branch: 'main',
   path:   'data.json',
 };
-const GH_TOKEN_KEY = 'gh-sync-token-v1';
+const GH_TOKEN_KEY = 'gh-sync-token-v1'; // formato antigo (texto puro), apagado ao abrir
 // Guarda quando os dados LOCAIS foram alterados pela última vez, pra nunca
 // deixar um data.json antigo/incompleto da nuvem sobrescrever dados locais mais novos.
 const LOCAL_UPDATED_KEY = 'content-manager-local-updated-at-v1';
@@ -3475,8 +3534,136 @@ function getLocalTimestamp()   { return localStorage.getItem(LOCAL_UPDATED_KEY) 
 function ghApiUrl() {
   return `https://api.github.com/repos/${GH_CONFIG.owner}/${GH_CONFIG.repo}/contents/${GH_CONFIG.path}?ref=${GH_CONFIG.branch}`;
 }
-function getGhToken()   { return localStorage.getItem(GH_TOKEN_KEY) || ''; }
-function setGhToken(t)  { if (t) localStorage.setItem(GH_TOKEN_KEY, t); else localStorage.removeItem(GH_TOKEN_KEY); }
+/* ─── Login ────────────────────────────────────────────────────────────── */
+const AUTH_VAULT_KEY = 'gh-auth-vault-v1';     // token criptografado com a senha
+const AUTH_SESSION_KEY = 'gh-auth-session-v1'; // token aberto: sessionStorage, ou localStorage com "manter conectada"
+const AUTH_ITERATIONS = 600000;
+localStorage.removeItem(GH_TOKEN_KEY);
+let ghToken = sessionStorage.getItem(AUTH_SESSION_KEY) || localStorage.getItem(AUTH_SESSION_KEY) || '';
+function getGhToken() { return ghToken; }
+
+const bytesToB64 = bytes => btoa(String.fromCharCode(...bytes));
+const b64ToBytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+async function deriveAuthKey(password, salt, iterations) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations }, base,
+    { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function sealToken(token, password) {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await deriveAuthKey(password, salt, AUTH_ITERATIONS);
+  const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(token));
+  localStorage.setItem(AUTH_VAULT_KEY, JSON.stringify({
+    salt: bytesToB64(salt), iv: bytesToB64(iv), ct: bytesToB64(new Uint8Array(ct)), iterations: AUTH_ITERATIONS,
+  }));
+}
+async function openVault(password) {
+  const v = JSON.parse(localStorage.getItem(AUTH_VAULT_KEY));
+  const key = await deriveAuthKey(password, b64ToBytes(v.salt), v.iterations);
+  const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64ToBytes(v.iv) }, key, b64ToBytes(v.ct));
+  return new TextDecoder().decode(plain);
+}
+
+/* Devolve '' se o token serve; senão, a mensagem de erro. Recusa repositório
+   público, pra os dados nunca voltarem a ficar expostos por engano. */
+async function checkToken(token) {
+  const headers = { 'Accept': 'application/vnd.github+json', 'Authorization': 'token ' + token };
+  const repoName = `${GH_CONFIG.owner}/${GH_CONFIG.repo}`;
+  try {
+    const repoRes = await fetch(`https://api.github.com/repos/${repoName}`, { headers, cache: 'no-store' });
+    if (repoRes.status === 401) return 'Token inválido ou expirado.';
+    if (repoRes.status === 404) return `Esse token não tem acesso a ${repoName}, ou o repositório ainda não existe.`;
+    if (!repoRes.ok) return `O GitHub respondeu com erro ${repoRes.status}. Tente de novo daqui a pouco.`;
+    if (!(await repoRes.json()).private) return `${repoName} está público. Deixe o repositório privado antes de entrar.`;
+    const fileRes = await fetch(ghApiUrl(), { headers, cache: 'no-store' });
+    if (fileRes.status === 404) return `Não achei o ${GH_CONFIG.path} em ${repoName}. Envie o arquivo pra lá e tente de novo.`;
+    if (!fileRes.ok) return 'O token não consegue ler os arquivos. Confira a permissão Contents: Read and write.';
+    return '';
+  } catch (e) { return 'Sem conexão com o GitHub. Confira a internet e tente de novo.'; }
+}
+
+const EYE_PATH = '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>';
+function setSecretVisible(btn, visible) {
+  const input = document.getElementById(btn.getAttribute('aria-controls'));
+  input.type = visible ? 'text' : 'password';
+  input.autocapitalize = 'none';
+  input.spellcheck = false;
+  btn.setAttribute('aria-pressed', String(visible));
+  btn.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${EYE_PATH}${visible ? '<path d="M3 3l18 18"/>' : ''}</svg>`;
+}
+function toggleSecret(btn) { setSecretVisible(btn, btn.getAttribute('aria-pressed') !== 'true'); }
+function hideAllSecrets() { document.querySelectorAll('.login-eye').forEach(btn => setSecretVisible(btn, false)); }
+hideAllSecrets();
+
+function showLoginSetup(setup) {
+  hideAllSecrets();
+  document.getElementById('setup-form').hidden = !setup;
+  document.getElementById('login-form').hidden = setup;
+  document.getElementById('setup-back').hidden = !localStorage.getItem(AUTH_VAULT_KEY);
+  document.getElementById('setup-owner').textContent = GH_CONFIG.owner;
+  document.getElementById('setup-repo').textContent = GH_CONFIG.repo;
+  document.getElementById(setup ? 'setup-token' : 'login-pass').focus();
+}
+function startSession(token, keep) {
+  ghToken = token;
+  (keep ? localStorage : sessionStorage).setItem(AUTH_SESSION_KEY, token);
+  hideAllSecrets();
+  document.querySelectorAll('.login-field input').forEach(el => { el.value = ''; });
+  enterApp();
+}
+async function submitLogin(ev) {
+  ev.preventDefault();
+  const btn = document.getElementById('login-btn'), err = document.getElementById('login-error');
+  err.textContent = ''; btn.disabled = true; btn.textContent = 'Entrando…';
+  try {
+    const token = await openVault(document.getElementById('login-pass').value);
+    startSession(token, document.getElementById('login-keep').checked);
+  } catch (e) {
+    err.textContent = 'Senha incorreta.';
+    document.getElementById('login-pass').select();
+  } finally { btn.disabled = false; btn.textContent = 'Entrar'; }
+}
+async function submitSetup(ev) {
+  ev.preventDefault();
+  const btn = document.getElementById('setup-btn'), err = document.getElementById('setup-error');
+  const token = document.getElementById('setup-token').value.trim();
+  const pass = document.getElementById('setup-pass').value;
+  err.textContent = '';
+  if (pass !== document.getElementById('setup-pass2').value) { err.textContent = 'As senhas não são iguais.'; return; }
+  btn.disabled = true; btn.textContent = 'Conferindo…';
+  try {
+    const problem = await checkToken(token);
+    if (problem) { err.textContent = problem; return; }
+    await sealToken(token, pass);
+    startSession(token, document.getElementById('setup-keep').checked);
+  } catch (e) {
+    err.textContent = 'Não deu pra salvar o acesso neste navegador.';
+  } finally { btn.disabled = false; btn.textContent = 'Salvar e entrar'; }
+}
+/* Sai e apaga a cópia local dos dados. O token criptografado fica, pra a
+   próxima entrada pedir só a senha. */
+async function logout() {
+  if (ghIsSyncing) { alert('Espere a sincronização terminar antes de sair.'); return; }
+  if (localIsDirty()) {
+    await pushToGitHub();
+    if (localIsDirty() && !confirm('Não deu pra enviar suas últimas alterações. Sair mesmo assim vai APAGAR essas alterações. Continuar?')) return;
+  }
+  const conflict = localStorage.getItem(CONFLICT_BACKUP_KEY);
+  if (conflict) {
+    if (confirm('Existe uma versão antiga guardada por conflito de sincronização. Quer baixar antes de sair? (Cancelar = sair sem baixar)')) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([conflict], { type: 'application/json' }));
+      a.download = 'content-manager-backup-conflito.json';
+      a.click();
+      await new Promise(done => setTimeout(done, 500));
+    }
+  }
+  Object.keys(localStorage).filter(k => k.startsWith('content-manager-')).forEach(k => localStorage.removeItem(k));
+  localStorage.removeItem(AUTH_SESSION_KEY);
+  sessionStorage.removeItem(AUTH_SESSION_KEY);
+  location.reload();
+}
 
 function b64EncodeUnicode(str) {
   return btoa(encodeURIComponent(str).replace(/%([0-9A-F]{2})/g, (m, p1) => String.fromCharCode('0x' + p1)));
@@ -3626,7 +3813,7 @@ function applyRemoteData(data) {
   localStorage.setItem(LOCAL_UPDATED_KEY, data._updatedAt || new Date().toISOString());
 }
 
-/* Busca o arquivo de dados no GitHub. Funciona sem token (repo público). */
+/* Busca o arquivo de dados no GitHub (repositório privado, exige token). */
 async function pullFromGitHub(silent) {
   if (!silent) setSyncStatus('syncing', 'Carregando da nuvem…');
   try {
@@ -3634,6 +3821,7 @@ async function pullFromGitHub(silent) {
     const token = getGhToken();
     if (token) headers['Authorization'] = 'token ' + token;
     const res = await fetch(ghApiUrl(), { headers, cache: 'no-store' });
+    if (res.status === 401) { setSyncStatus('error', 'Token expirado — saia e use "Esqueci a senha ou troquei o token"'); return false; }
     if (res.status === 404) {
       setBaseVersion(null, null);
       setSyncStatus(getGhToken() ? 'warn' : 'offline', 'Nenhum dado na nuvem ainda');
@@ -3818,23 +4006,10 @@ async function pushToGitHub() {
 }
 
 function openSyncModal() {
-  document.getElementById('sync-token-input').value = getGhToken();
   document.getElementById('sync-repo-label').textContent = `${GH_CONFIG.owner}/${GH_CONFIG.repo} (${GH_CONFIG.branch})`;
   document.getElementById('sync-modal').classList.add('open');
 }
 function closeSyncModal() { document.getElementById('sync-modal').classList.remove('open'); }
-function saveGhTokenFromModal() {
-  const val = document.getElementById('sync-token-input').value.trim();
-  setGhToken(val);
-  closeSyncModal();
-  if (val) pullFromGitHub(false).then(() => { if (!ghFileSha) pushToGitHub(); });
-  else setSyncStatus('offline', 'Somente leitura (sem token)');
-}
-function clearGhTokenFromModal() {
-  setGhToken('');
-  document.getElementById('sync-token-input').value = '';
-  setSyncStatus('offline', 'Somente leitura (sem token)');
-}
 function manualSyncNow() { pullFromGitHub(false); }
 
 /* ─── Backup manual (arquivo .json local) ──────────────────────────────── */
@@ -4424,6 +4599,7 @@ function notifyPostsDue(items) {
   alert(title + '\n\n' + body);
 }
 function checkPostTimeAlerts() {
+  if (!getGhToken()) return;
   const items = getPostsDueNow();
   const visible = renderPostarBanners(items);
   if (visible.length) setTimeout(() => notifyPostsDue(visible), 0);
@@ -4877,6 +5053,7 @@ function sendBrowserNotification(tasks) {
    — ou na hora, se "force" for usado pelo botão de teste — e só depois do
    horário configurado. */
 function checkProductionTasksNow(force) {
+  if (!getGhToken()) return;
   const tasks = getTodayProductionTasks();
   renderNotifBanner(tasks);
   if (!notifSettings.enabled && !force) return;
@@ -8066,24 +8243,7 @@ const DELIVERABLE_TYPES = [
 
 /* ─── Parceiros: dados e persistência ────────────────────────────────────── */
 const PARTNERS_STORAGE_KEY = 'content-manager-partners-v1';
-const defaultPartners = [
-  {
-    id: 1,
-    marca: 'Rocketseat',
-    status: 'progresso',
-    link: '',
-    dataInicio: '2026-06-27',
-    dataFinal: '2026-09-27',
-    comissao: 10,
-    pagamento: 400,
-    plataformas: ['ig'],
-    formatos: ['Reels', 'Carousel', 'Story'],
-    fmtQty: { Reels: 1, Carousel: 1, Story: 1 },
-    linkedPosts: [],
-    notas: 'Acesso completo e gratuito à plataforma.\nPagamento fixo mensal: R$ 400,00.\nComissão 5–10% para Rocketseat ONE e formações.\nComissão 3% para FTR.\n1 conteúdo no feed (carrossel ou reels) + 1 combo de stories/mês.\nLink na bio e destaques.\nContrato: 3 meses com possibilidade de renovação.',
-  },
-  { id: 2, marca: 'Womakers Code', status: 'progresso', link: '', dataInicio: '2026-01-01', dataFinal: '2026-12-31', comissao: 0, plataformas: [], formatos: [], fmtQty: {}, linkedPosts: [], notas: '' },
-];
+const defaultPartners = [];
 function migratePartnerDeliverables(p) {
   // apenas garante que fmtQty existe; não sobrescreve com schema antigo
   if (!p.fmtQty || typeof p.fmtQty !== 'object') p.fmtQty = {};
@@ -11914,9 +12074,11 @@ try {
   }
 } catch (e) {}
 
-/* Ao abrir: renderiza instantâneo com cache local, depois busca a versão mais
-   recente no GitHub (funciona sem token; token só é necessário pra salvar). */
-if (!getGhToken()) setSyncStatus('offline', 'Somente leitura (sem token)');
+/* Depois do login: mostra o cache local na hora e busca a versão mais recente
+   no repositório privado. */
+function enterApp() {
+document.body.classList.remove('locked');
+renderAll();
 updateSyncPushButton();
 armEndOfDaySync(); // garante o envio automático no fim do dia mesmo sem novas edições depois de aberto
 pullFromGitHub(false).then(() => {
@@ -11928,6 +12090,9 @@ pullFromGitHub(false).then(() => {
   renderLectureNotifBanner(getUpcomingLecture());
   renderHome();
 });
+}
+if (getGhToken()) enterApp();
+else showLoginSetup(!localStorage.getItem(AUTH_VAULT_KEY));
 
 </script>
 </body>
