@@ -6277,8 +6277,8 @@
       "id": 149,
       "titulo": "[reels] Meu mantra de dev pra 2027",
       "desc": "Origem: rotina viral-concorrentes 13/12/2026. Por que funcionou: post mais curtido da @dib.codes na semana — 1.244 likes (média dela: 848 em 3 posts), formato simples de mantra de fim de ano falado pra câmera, sem produção pesada. Views/saves/shares não são retornados pela API para terceiros. Adaptação pra Alessandra (texto 100% dela, não o da Dib): mantra de 2027 conectado à meta dos 10k e à virada autoral do perfil — ex.: “que os dias de métrica baixa não me façam duvidar, e os de viral não me façam copiar os outros; quero construir a front-end que eu quero ser”. Gravar em um take, texto na tela frase a frase, fechar pedindo o mantra de quem assiste nos comentários. Janela ideal: última semana de dezembro / primeira de janeiro.",
-      "data": "",
-      "status": "ideia",
+      "data": "2027-01-01",
+      "status": "publicada",
       "plataformas": [
         "ig",
         "tt"
@@ -6300,15 +6300,20 @@
           "feito": false
         }
       ],
-      "plataformasDatas": null,
-      "plataformasStatus": null,
+      "plataformasDatas": {
+        "ig": "2027-01-01"
+      },
+      "plataformasStatus": {
+        "ig": "publicada"
+      },
       "requiredTags": [],
       "parceiroId": null,
       "dificuldade": "2",
       "eventoId": null,
       "pilar": "Inspiração",
       "objetivo": "conexão",
-      "serie": null
+      "serie": null,
+      "analyticsParcial": true
     },
     {
       "id": 150,
@@ -13652,6 +13657,17 @@
         "eng": 2328,
         "conteudo": 8,
         "clicks": 8
+      },
+      "Jan 27": {
+        "seguidores": 8578,
+        "views": 284,
+        "alcance": 188,
+        "eng": 27,
+        "conteudo": 1,
+        "clicks": 0,
+        "parcial": true,
+        "atualizadoEm": "2027-01-01",
+        "nota": "Snapshot parcial 01/01/2027 21h15: Views/Viewers/Content interactions do dia; mantra postado pela Alessandra ainda nao refletido na API de posts"
       }
     },
     "tt": {
@@ -16614,5 +16630,5 @@
       5
     ]
   },
-  "_updatedAt": "2027-01-01T20:46:30-03:00"
+  "_updatedAt": "2027-01-02T00:15:34.994Z"
 }
