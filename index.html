@@ -1585,8 +1585,8 @@
       <details class="login-help"><summary>Como criar o token</summary>
         <ol>
           <li>GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
-          <li>Resource owner: <strong id="setup-owner"></strong>.</li>
-          <li>Only select repositories: <strong id="setup-repo"></strong>.</li>
+          <li>Resource owner: a conta dona do repositório dos dados.</li>
+          <li>Only select repositories: só o repositório privado dos dados.</li>
           <li>Permissions → Contents → Read and write.</li>
         </ol>
       </details>
@@ -3573,11 +3573,11 @@ async function checkToken(token) {
   try {
     const repoRes = await fetch(`https://api.github.com/repos/${repoName}`, { headers, cache: 'no-store' });
     if (repoRes.status === 401) return 'Token inválido ou expirado.';
-    if (repoRes.status === 404) return `Esse token não tem acesso a ${repoName}, ou o repositório ainda não existe.`;
+    if (repoRes.status === 404) return 'Esse token não tem acesso aos dados. Confira as permissões dele no GitHub.';
     if (!repoRes.ok) return `O GitHub respondeu com erro ${repoRes.status}. Tente de novo daqui a pouco.`;
-    if (!(await repoRes.json()).private) return `${repoName} está público. Deixe o repositório privado antes de entrar.`;
+    if (!(await repoRes.json()).private) return 'O repositório dos dados está público. Deixe como privado antes de entrar.';
     const fileRes = await fetch(ghApiUrl(), { headers, cache: 'no-store' });
-    if (fileRes.status === 404) return `Não achei o ${GH_CONFIG.path} em ${repoName}. Envie o arquivo pra lá e tente de novo.`;
+    if (fileRes.status === 404) return 'Não achei o arquivo de dados. Confira se ele foi enviado e tente de novo.';
     if (!fileRes.ok) return 'O token não consegue ler os arquivos. Confira a permissão Contents: Read and write.';
     return '';
   } catch (e) { return 'Sem conexão com o GitHub. Confira a internet e tente de novo.'; }
@@ -3601,8 +3601,6 @@ function showLoginSetup(setup) {
   document.getElementById('setup-form').hidden = !setup;
   document.getElementById('login-form').hidden = setup;
   document.getElementById('setup-back').hidden = !localStorage.getItem(AUTH_VAULT_KEY);
-  document.getElementById('setup-owner').textContent = GH_CONFIG.owner;
-  document.getElementById('setup-repo').textContent = GH_CONFIG.repo;
   document.getElementById(setup ? 'setup-token' : 'login-pass').focus();
 }
 function startSession(token, keep) {
