@@ -4,7 +4,6 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Content Manager</title>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -6039,7 +6038,13 @@ function gcalToggleVisibility(){
 }
 
 /* ---- Reconexão automática ao abrir a página ---- */
-(function gcalInit(){
+/* Só roda depois do login (chamada em enterApp): antes disso, nem o script do
+   Google é carregado. */
+function gcalInit(){
+  const gis = document.createElement('script');
+  gis.src = 'https://accounts.google.com/gsi/client';
+  gis.async = true;
+  document.head.appendChild(gis);
   gcalUpdateVisibilityBtn();
   const remembered = Object.keys(gcalLoadAccountsMeta());
   if(gcalCfg.clientId && remembered.length>0){
@@ -6047,7 +6052,7 @@ function gcalToggleVisibility(){
   } else {
     gcalUpdateStatusPill();
   }
-})();
+}
 
 /* ─── Day calendar ──────────────────────────────────────────────────────── */
 function getDayAnchor(offset) {
@@ -12076,6 +12081,7 @@ try {
    no repositório privado. */
 function enterApp() {
 document.body.classList.remove('locked');
+gcalInit();
 renderAll();
 updateSyncPushButton();
 armEndOfDaySync(); // garante o envio automático no fim do dia mesmo sem novas edições depois de aberto
