@@ -1,7 +1,7 @@
 {
   "estrategia": {
     "atualizadaEm": "2027-01-01",
-    "metaPrincipal": "10.000 seguidores no @nast.dev ate dezembro/2027 (+115/mes liquido; marcos ~9.000 mar/2027 e ~9.500 jul-ago/2027)",
+    "metaPrincipal": "10.000 seguidores no @nast.dev ate dezembro/2027 (base 8.584 em 01/01/2027, faltam 1.416, +118/mes liquido; marcos 9.000 mar/2027 e 9.500 jul-ago/2027)",
     "gradeSemanal": {
       "segunda": "Educacional (estágio mensal substitui a segunda educacional)",
       "quarta": "Prática: Aprendendo na prática (Entrevistador mensal substitui)",
@@ -251,6 +251,45 @@
       "temasCandidatosNota": "Sugestões, ainda não aprovados pela Alessandra.",
       "regra": "Nenhuma submissão sem aprovação explícita da Alessandra do texto final.",
       "acompanhamento": "Acompanhamento mensal de prazos ativo."
+    },
+    "metas2027": {
+      "atualizadaEm": "2027-01-01",
+      "instagram": {
+        "seguidores": 10000,
+        "prazo": "2027-12",
+        "baseSnapshot": 8584,
+        "baseData": "2027-01-01",
+        "faltam": 1416,
+        "ritmoMensalLiquido": 118,
+        "marcos": [
+          {
+            "quando": "2027-03",
+            "target": 9000
+          },
+          {
+            "quando": "2027-07/08",
+            "target": 9500
+          },
+          {
+            "quando": "2027-12",
+            "target": 10000
+          }
+        ],
+        "viewsBaseMensal": 50000,
+        "viewsMesViral": 150000,
+        "viewersMensal": 20000,
+        "contentInteractionsMensal": 3500
+      },
+      "tiktok": {
+        "seguidores": 1500,
+        "prazo": "2027-12"
+      },
+      "youtube": {
+        "inscritos": 100,
+        "prazo": "2027-12"
+      },
+      "linkedin": "a definir pela Alessandra",
+      "nota": "Metas 2026 preservadas em analyticsGoals como historico."
     }
   },
   "posts": [
@@ -13835,7 +13874,7 @@
           "target": 10000,
           "period": "annual",
           "prazo": "2027-12",
-          "ritmoMensalLiquido": 115,
+          "ritmoMensalLiquido": 118,
           "marcos": [
             {
               "quando": "2027-03",
@@ -13849,13 +13888,16 @@
               "quando": "2027-12",
               "target": 10000
             }
-          ]
+          ],
+          "baseSnapshot": 8584,
+          "baseData": "2027-01-01",
+          "faltam": 1416
         },
         "views": {
           "target": 50000,
           "period": "monthly",
           "viralTarget": 150000,
-          "nota": "base mensal; 150 mil e meta de mes com reel viral (ex. Acontece, 133,8 mil Views)"
+          "nota": "Views base 50 mil/mes; 150 mil e meta de mes com reel viral"
         },
         "alcance": {
           "target": 20000,
@@ -13934,32 +13976,6 @@
     },
     "li": {
       "2026": {
-        "seguidores": {
-          "target": 3000,
-          "period": "annual"
-        },
-        "views": {
-          "target": 150,
-          "period": "monthly"
-        },
-        "alcance": {
-          "target": 35,
-          "period": "monthly"
-        },
-        "eng": {
-          "target": 50,
-          "period": "monthly"
-        },
-        "conteudo": {
-          "target": 2,
-          "period": "monthly"
-        },
-        "clicks": {
-          "target": 1,
-          "period": "monthly"
-        }
-      },
-      "2027": {
         "seguidores": {
           "target": 3000,
           "period": "annual"
